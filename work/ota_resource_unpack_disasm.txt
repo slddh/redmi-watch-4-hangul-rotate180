@@ -1,0 +1,792 @@
+00067224 push.w     {r4, r5, r6, r7, r8, sb, sl, fp, lr}
+00067228 sub.w      sp, sp, #0x364
+0006722c mov        sl, r0
+0006722e bl         #0x2f388
+00067232 ldr        r7, [pc, #0x28c] ; literal[674c0]=3c017df8
+00067234 ldr        r2, [r0]
+00067236 ldr        r1, [pc, #0x28c] ; literal[674c4]=3c0121d3 b'[%d] start unpacket only_fw:%d\n'
+00067238 movs       r0, #4
+0006723a mov        r3, sl
+0006723c bl         #0x33064
+00067240 ldrb       r3, [r7, #4]
+00067242 mov        r4, r7
+00067244 orr        r3, r3, #8
+00067248 strb       r3, [r7, #4]
+0006724a bl         #0x670e8
+0006724e movs       r1, #1
+00067250 ldr        r0, [pc, #0x274] ; literal[674c8]=3c0121f3 b'/data/ota/b621_ota.bin'
+00067252 bl         #0x4a30e
+00067256 subs       r5, r0, #0
+00067258 bge        #0x67270
+0006725a bl         #0x2f388
+0006725e str        r5, [sp]
+00067260 ldr        r2, [r0]
+00067262 ldr        r3, [pc, #0x264] ; literal[674c8]=3c0121f3 b'/data/ota/b621_ota.bin'
+00067264 movs       r0, #4
+00067266 ldr        r1, [pc, #0x264] ; literal[674cc]=3c01220a b'[%d] open %s error %d\n'
+00067268 bl         #0x33064
+0006726c movs       r6, #0
+0006726e b          #0x672c2
+00067270 movs       r6, #0
+00067272 movs       r3, #2
+00067274 movs       r2, #0
+00067276 ldr.w      sb, [r7, #8]
+0006727a str        r6, [r7, #0x28]
+0006727c str        r3, [sp]
+0006727e movs       r3, #0
+00067280 bl         #0x4a020
+00067284 mov        r8, r0
+00067286 movs       r2, #0
+00067288 movs       r3, #0
+0006728a mov        r0, r5
+0006728c str        r6, [sp]
+0006728e bl         #0x4a020
+00067292 ldr        r3, [r7, #8]
+00067294 sub.w      r8, r8, r3
+00067298 bl         #0x2f388
+0006729c mov        r3, r8
+0006729e ldr        r2, [r0]
+000672a0 ldr        r1, [pc, #0x22c] ; literal[674d0]=3c012221 b'[%d] ota packet file size: %d\n'
+000672a2 movs       r0, #4
+000672a4 bl         #0x33064
+000672a8 cmp.w      r8, #0x8b
+000672ac bgt        #0x672cc
+000672ae bl         #0x2f388
+000672b2 ldr        r1, [pc, #0x220] ; literal[674d4]=3c012240 b'[%d] size error\n'
+000672b4 ldr        r2, [r0]
+000672b6 movs       r0, #4
+000672b8 bl         #0x33064
+000672bc mov        r0, r5
+000672be bl         #0x4946c
+000672c2 mov        r0, r6
+000672c4 add.w      sp, sp, #0x364
+000672c8 pop.w      {r4, r5, r6, r7, r8, sb, sl, fp, pc}
+000672cc str        r6, [sp]
+000672ce ldr        r2, [r7, #8]
+000672d0 mov        r3, r6
+000672d2 mov        r0, r5
+000672d4 bl         #0x4a020
+000672d8 movs       r2, #0x50
+000672da mov        r0, r5
+000672dc add        r1, sp, #0x30
+000672de bl         #0x4a656
+000672e2 cmp        r0, #0x50
+000672e4 mov        r7, r0
+000672e6 beq        #0x672fa
+000672e8 bl         #0x2f388
+000672ec mov        r3, r7
+000672ee ldr        r2, [r0]
+000672f0 ldr        r1, [pc, #0x1e4] ; literal[674d8]=3c012251 b'[%d] read error(%d)\n'
+000672f2 movs       r0, #4
+000672f4 bl         #0x33064
+000672f8 b          #0x672bc
+000672fa bl         #0x2f388
+000672fe ldr        r3, [sp, #0x7c]
+00067300 ldr        r1, [pc, #0x1d8] ; literal[674dc]=3c012266 b'[%d] unpacket [%lx] version:%s opt:%x file_num:%d fw size:%ld file size:%ld\n'
+00067302 str        r3, [sp, #0x10]
+00067304 ldr        r3, [sp, #0x78]
+00067306 str        r3, [sp, #0xc]
+00067308 ldrh.w     r3, [sp, #0x76]
+0006730c str        r3, [sp, #8]
+0006730e ldrb.w     r3, [sp, #0x75]
+00067312 str        r3, [sp, #4]
+00067314 add        r3, sp, #0x34
+00067316 str        r3, [sp]
+00067318 ldr        r2, [r0]
+0006731a ldr        r3, [sp, #0x30]
+0006731c movs       r0, #4
+0006731e bl         #0x33064
+00067322 ldr        r2, [sp, #0x30]
+00067324 ldr        r3, [pc, #0x1b8] ; literal[674e0]=7e5a5a5a
+00067326 cmp        r2, r3
+00067328 beq        #0x67336
+0006732a bl         #0x2f388
+0006732e ldr        r3, [sp, #0x30]
+00067330 ldr        r2, [r0]
+00067332 ldr        r1, [pc, #0x1b0] ; literal[674e4]=3c0122b3 b'[%d] packet head error(0x%lx)\n'
+00067334 b          #0x672f2
+00067336 ldrb.w     r3, [sp, #0x75]
+0006733a lsls       r0, r3, #0x1e
+0006733c bpl        #0x6734a
+0006733e ldrb       r3, [r4, #4]
+00067340 orr        r3, r3, #0x80
+00067344 strb       r3, [r4, #4]
+00067346 bl         #0x670e8
+0006734a ldrb.w     r3, [sp, #0x75]
+0006734e lsls       r1, r3, #0x1d
+00067350 bpl        #0x673e0
+00067352 ldrb       r3, [r4, #5]
+00067354 orr        r3, r3, #1
+00067358 strb       r3, [r4, #5]
+0006735a bl         #0x670e8
+0006735e ldrb.w     r3, [sp, #0x75]
+00067362 lsls       r3, r3, #0x1c
+00067364 bpl        #0x67372
+00067366 ldrb       r3, [r4, #5]
+00067368 orr        r3, r3, #2
+0006736c strb       r3, [r4, #5]
+0006736e bl         #0x670e8
+00067372 ldrd       r2, r3, [sp, #0x78]
+00067376 cmp.w      sl, #0
+0006737a it         ne
+0006737c movne      r3, r2
+0006737e str        r3, [r4, #0x24]
+00067380 add.w      r3, sb, #0x50
+00067384 str        r3, [sp, #0x1c]
+00067386 movs       r3, #0
+00067388 str        r3, [sp, #0x28]
+0006738a ldr        r2, [sp, #0x28]
+0006738c ldrh.w     r3, [sp, #0x76]
+00067390 cmp        r3, r2
+00067392 ble        #0x6746e
+00067394 movs       r3, #0
+00067396 movs       r7, #0
+00067398 ldr.w      fp, [r4, #8]
+0006739c str        r3, [sp]
+0006739e ldr        r3, [sp, #0x1c]
+000673a0 mov        r0, r5
+000673a2 mov        r6, r3
+000673a4 mov        r2, r3
+000673a6 mov        r3, r7
+000673a8 bl         #0x4a020
+000673ac cmp        r7, r1
+000673ae it         eq
+000673b0 cmpeq      r6, r0
+000673b2 mov        r8, r0
+000673b4 mov        sb, r1
+000673b6 beq        #0x673ec
+000673b8 bl         #0x2f388
+000673bc strd       r8, sb, [sp]
+000673c0 ldr        r1, [pc, #0x124] ; literal[674e8]=3c0122d2 b'[%d] parse seek body error(%lld)\n'
+000673c2 ldr        r2, [r0]
+000673c4 movs       r0, #4
+000673c6 bl         #0x33064
+000673ca bl         #0x2f388
+000673ce ldr        r1, [pc, #0x11c] ; literal[674ec]=3c0126c6 b'[%d] unpacket_body_parse error\n'
+000673d0 ldr        r2, [r0]
+000673d2 movs       r0, #4
+000673d4 bl         #0x33064
+000673d8 mov        r0, r5
+000673da bl         #0x4946c
+000673de b          #0x6726c
+000673e0 lsls       r2, r3, #0x1b
+000673e2 bpl        #0x6735e
+000673e4 ldrb       r3, [r4, #5]
+000673e6 orr        r3, r3, #4
+000673ea b          #0x67358
+000673ec movs       r2, #0x80
+000673ee mov        r0, r5
+000673f0 add        r1, sp, #0xe0
+000673f2 bl         #0x4a656
+000673f6 cmp        r0, #0x80
+000673f8 mov        r6, r0
+000673fa beq        #0x6740e
+000673fc bl         #0x2f388
+00067400 mov        r3, r6
+00067402 ldr        r2, [r0]
+00067404 ldr        r1, [pc, #0xe8] ; literal[674f0]=3c0122f4 b'[%d] parse read error(%d)\n'
+00067406 movs       r0, #4
+00067408 bl         #0x33064
+0006740c b          #0x673ca
+0006740e bl         #0x2f388
+00067412 ldr        r3, [sp, #0xe8]
+00067414 add        r6, sp, #0xec
+00067416 str        r3, [sp, #8]
+00067418 ldr        r3, [sp, #0xe4]
+0006741a str        r6, [sp, #0xc]
+0006741c str        r3, [sp, #4]
+0006741e ldrh.w     r3, [sp, #0xe2]
+00067422 ldr        r1, [pc, #0xd0] ; literal[674f4]=3c01230f b'[%d] body type:%d opt:0x%x offset:%lu file_size:%lu buf[%s]\n'
+00067424 str        r3, [sp]
+00067426 ldr        r2, [r0]
+00067428 ldrh.w     r3, [sp, #0xe0]
+0006742c movs       r0, #4
+0006742e bl         #0x33064
+00067432 ldrh.w     r3, [sp, #0xe2]
+00067436 lsls       r7, r3, #0x19
+00067438 bpl        #0x6745a
+0006743a cmp.w      sl, #0
+0006743e bne        #0x6748c
+00067440 bl         #0x2f388
+00067444 ldr        r1, [pc, #0xb0] ; literal[674f8]=3c01234c b'[%d] skip fw\n'
+00067446 ldr        r2, [r0]
+00067448 movs       r0, #4
+0006744a bl         #0x33064
+0006744e ldr        r3, [sp, #0x1c]
+00067450 adds       r3, #0x80
+00067452 str        r3, [sp, #0x1c]
+00067454 ldr        r3, [sp, #0x28]
+00067456 adds       r3, #1
+00067458 b          #0x67388
+0006745a cmp.w      sl, #0
+0006745e beq        #0x6748c
+00067460 bl         #0x2f388
+00067464 ldr        r1, [pc, #0x94] ; literal[674fc]=3c01235a b'[%d] fw unpacket over!\n'
+00067466 ldr        r2, [r0]
+00067468 movs       r0, #4
+0006746a bl         #0x33064
+0006746e mov        r0, r5
+00067470 bl         #0x4946c
+00067474 movs       r1, #0x64
+00067476 ldrb       r0, [r4, #0x14]
+00067478 bl         #0x671d0
+0006747c ldrb       r3, [r4, #4]
+0006747e movs       r6, #1
+00067480 bfc        r3, #3, #1
+00067484 strb       r3, [r4, #4]
+00067486 bl         #0x670e8
+0006748a b          #0x672c2
+0006748c movs       r3, #0
+0006748e ldr        r2, [sp, #0xe4]
+00067490 str        r3, [sp]
+00067492 add        r2, fp
+00067494 mov        r0, r5
+00067496 strb.w     r3, [sp, #0x15f]
+0006749a str        r2, [sp, #0xe4]
+0006749c bl         #0x4a020
+000674a0 movs       r3, #0
+000674a2 ldr        r2, [sp, #0xe4]
+000674a4 cmp        r1, r3
+000674a6 it         eq
+000674a8 cmpeq      r0, r2
+000674aa mov        r8, r0
+000674ac mov        sb, r1
+000674ae beq        #0x67504
+000674b0 bl         #0x2f388
+000674b4 strd       r8, sb, [sp]
+000674b8 ldr        r1, [pc, #0x44] ; literal[67500]=3c012372 b'[%d] parse seek error(%lld)\n'
+000674ba ldr        r2, [r0]
+000674bc b          #0x673c4
+000674be nop        
+000674c0 ldrb       r0, [r7, #0x17]
+000674c2 subs       r4, #1
+000674c4 movs       r1, #0xd3
+000674c6 subs       r4, #1
+000674c8 movs       r1, #0xf3
+000674ca subs       r4, #1
+000674cc movs       r2, #0xa
+000674ce subs       r4, #1
+000674d0 movs       r2, #0x21
+000674d2 subs       r4, #1
+000674d4 movs       r2, #0x40
+000674d6 subs       r4, #1
+000674d8 movs       r2, #0x51
+000674da subs       r4, #1
+000674dc movs       r2, #0x66
+000674de subs       r4, #1
+000674e0 ldrh       r2, [r3, r1]
+000674e2 ldrb       r2, [r3, #0x19]
+000674e4 movs       r2, #0xb3
+000674e6 subs       r4, #1
+000674e8 movs       r2, #0xd2
+000674ea subs       r4, #1
+000674ec movs       r6, #0xc6
+000674ee subs       r4, #1
+000674f0 movs       r2, #0xf4
+000674f2 subs       r4, #1
+000674f4 movs       r3, #0xf
+000674f6 subs       r4, #1
+000674f8 movs       r3, #0x4c
+000674fa subs       r4, #1
+000674fc movs       r3, #0x5a
+000674fe subs       r4, #1
+00067500 movs       r3, #0x72
+00067502 subs       r4, #1
+00067504 ldrh.w     r3, [sp, #0xe2]
+00067508 lsls       r0, r3, #0x1e
+0006750a bpl        #0x67512
+0006750c mov        r0, r6
+0006750e bl         #0x66bfc
+00067512 ldrh.w     r3, [sp, #0xe2]
+00067516 lsls       r1, r3, #0x1d
+00067518 bpl        #0x67528
+0006751a add        r0, sp, #0x160
+0006751c mov        r1, r6
+0006751e bl         #0x66adc
+00067522 add        r0, sp, #0x160
+00067524 bl         #0x66f30
+00067528 ldrh.w     r3, [sp, #0xe2]
+0006752c lsls       r2, r3, #0x1c
+0006752e bpl        #0x67536
+00067530 mov        r0, r6
+00067532 bl         #0x66bd8
+00067536 ldrh.w     r3, [sp, #0xe2]
+0006753a lsls       r3, r3, #0x1b
+0006753c bpl        #0x675ec
+0006753e ldrd       r8, fp, [sp, #0xe4]
+00067542 mov        r0, r6
+00067544 bl         #0x66bd8
+00067548 bl         #0x2f388
+0006754c mov        r3, r6
+0006754e ldr        r2, [r0]
+00067550 ldr        r1, [pc, #0x2b8] ; literal[6780c]=3c01238f b'[%d] file save %s\n'
+00067552 movs       r0, #4
+00067554 bl         #0x33064
+00067558 mov.w      r2, #0x124
+0006755c movs       r1, #0x27
+0006755e mov        r0, r6
+00067560 bl         #0x4a30e
+00067564 subs       r7, r0, #0
+00067566 bge        #0x67586
+00067568 bl         #0x2f388
+0006756c str        r7, [sp]
+0006756e ldr        r2, [r0]
+00067570 mov        r3, r6
+00067572 movs       r0, #4
+00067574 ldr        r1, [pc, #0x298] ; literal[67810]=3c0123a2 b'[%d] open %s error(%d)\n'
+00067576 bl         #0x33064
+0006757a bl         #0x2f388
+0006757e ldr        r1, [pc, #0x294] ; literal[67814]=3c01246f b'[%d] ota_unpacket_file_save error %s\n'
+00067580 ldr        r2, [r0]
+00067582 add        r3, sp, #0xec
+00067584 b          #0x67406
+00067586 mov.w      sb, #0
+0006758a movs       r6, #0
+0006758c mov        r2, r8
+0006758e mov        r3, sb
+00067590 mov        r0, r5
+00067592 str        r6, [sp]
+00067594 bl         #0x4a020
+00067598 mov        r2, r0
+0006759a mov        r3, r1
+0006759c cmp        sb, r1
+0006759e it         eq
+000675a0 cmpeq      r8, r0
+000675a2 strd       r2, r3, [sp, #0x20]
+000675a6 beq        #0x675c6
+000675a8 bl         #0x2f388
+000675ac ldrd       r2, r3, [sp, #0x20]
+000675b0 strd       r2, r3, [sp]
+000675b4 ldr        r1, [pc, #0x260] ; literal[67818]=3c0123ba b'[%d] seek start_address error(%lld)\n'
+000675b6 ldr        r2, [r0]
+000675b8 movs       r0, #4
+000675ba bl         #0x33064
+000675be mov        r0, r7
+000675c0 bl         #0x4946c
+000675c4 b          #0x6757a
+000675c6 mov.w      r0, #0x19000
+000675ca bl         #0x3485c
+000675ce mov        r8, r0
+000675d0 cmp        r0, #0
+000675d2 beq        #0x676a8
+000675d4 movs       r3, #0x64
+000675d6 udiv       r3, fp, r3
+000675da str        r3, [sp, #0x20]
+000675dc cmp        fp, r6
+000675de bhi        #0x676b8
+000675e0 mov        r0, r7
+000675e2 bl         #0x4946c
+000675e6 mov        r0, r8
+000675e8 bl         #0x34848
+000675ec ldrh.w     r3, [sp, #0xe2]
+000675f0 lsls       r7, r3, #0x19
+000675f2 bpl        #0x67632
+000675f4 ldrh.w     r0, [sp, #0xe0]
+000675f8 cmp        r0, #7
+000675fa bhi        #0x67632
+000675fc movs       r6, #0x90
+000675fe ldr        r3, [r4, #0x20]
+00067600 movs       r2, #0x80
+00067602 mla        r0, r6, r0, r3
+00067606 movs       r1, #0
+00067608 adds       r0, #1
+0006760a bl         #0x32f8a
+0006760e ldr        r3, [r4, #0x20]
+00067610 ldrh.w     r0, [sp, #0xe0]
+00067614 add        r1, sp, #0xec
+00067616 mla        r0, r6, r0, r3
+0006761a adds       r0, #1
+0006761c bl         #0x66adc
+00067620 movs       r3, #1
+00067622 ldrh.w     r2, [sp, #0xe0]
+00067626 lsls       r3, r2
+00067628 ldrh       r2, [r4, #0xc]
+0006762a orrs       r3, r2
+0006762c strh       r3, [r4, #0xc]
+0006762e bl         #0x670e8
+00067632 ldrh.w     r3, [sp, #0xe2]
+00067636 lsls       r6, r3, #0x18
+00067638 bpl        #0x67650
+0006763a ldrh.w     r2, [sp, #0xe0]
+0006763e cmp        r2, #7
+00067640 bhi        #0x67650
+00067642 movs       r3, #1
+00067644 lsls       r3, r2
+00067646 ldrh       r2, [r4, #0x10]
+00067648 orrs       r3, r2
+0006764a strh       r3, [r4, #0x10]
+0006764c bl         #0x670e8
+00067650 ldrh.w     r3, [sp, #0xe2]
+00067654 lsls       r0, r3, #0x1b
+00067656 bpl.w      #0x678dc
+0006765a ldrb       r3, [r4, #5]
+0006765c lsls       r1, r3, #0x1f
+0006765e bpl.w      #0x6776e
+00067662 bl         #0x2f388
+00067666 ldr        r1, [pc, #0x1b4] ; literal[6781c]=3c012495 b'[%d] start diff recover:%s\n'
+00067668 ldr        r2, [r0]
+0006766a add        r3, sp, #0xec
+0006766c movs       r0, #4
+0006766e bl         #0x33064
+00067672 ldr        r1, [pc, #0x1ac] ; literal[67820]=3c0124b1 b'/data/ota'
+00067674 add        r0, sp, #0xec
+00067676 bl         #0x32dea
+0006767a cmp        r0, #0
+0006767c beq        #0x6775c
+0006767e adds       r0, #9
+00067680 movs       r1, #0x80
+00067682 ldr        r2, [pc, #0x1a0] ; literal[67824]=3c0049b2 b'%s%s'
+00067684 ldr        r3, [pc, #0x1a0] ; literal[67828]=3c0047df b'/system'
+00067686 str        r0, [sp]
+00067688 add        r0, sp, #0x260
+0006768a bl         #0x2fdc4
+0006768e bl         #0x2f388
+00067692 ldr        r1, [pc, #0x198] ; literal[6782c]=3c0124bb b'[%d] diff error\n'
+00067694 ldr        r2, [r0]
+00067696 movs       r0, #4
+00067698 bl         #0x33064
+0006769c bl         #0x2f388
+000676a0 ldr        r1, [pc, #0x18c] ; literal[67830]=3c0124ee b'[%d] diff recover %s error\n'
+000676a2 ldr        r2, [r0]
+000676a4 add        r3, sp, #0xec
+000676a6 b          #0x67406
+000676a8 bl         #0x2f388
+000676ac ldr        r1, [pc, #0x184] ; literal[67834]=3c0123df b'[%d] unpacket malloc failed\n'
+000676ae ldr        r2, [r0]
+000676b0 movs       r0, #4
+000676b2 bl         #0x33064
+000676b6 b          #0x675be
+000676b8 add.w      r3, r6, #0x19000
+000676bc cmp        fp, r3
+000676be ite        hi
+000676c0 movhi.w    r2, #0x19000
+000676c4 subls.w    r2, fp, r6
+000676c8 mov        r1, r8
+000676ca mov        r0, r5
+000676cc str        r2, [sp, #0x2c]
+000676ce bl         #0x4a656
+000676d2 subs.w     sb, r0, #0
+000676d6 ldr        r2, [sp, #0x2c]
+000676d8 bgt        #0x67706
+000676da str        r2, [sp, #0x1c]
+000676dc bl         #0x2f388
+000676e0 mov        r3, r6
+000676e2 ldr        r2, [sp, #0x1c]
+000676e4 ldr        r1, [pc, #0x150] ; literal[67838]=3c0123fc b'[%d] read file error: offset=%d, %d != %d\n'
+000676e6 strd       sb, r2, [sp]
+000676ea ldr        r2, [r0]
+000676ec movs       r0, #4
+000676ee bl         #0x33064
+000676f2 mov        r0, r7
+000676f4 bl         #0x4946c
+000676f8 add        r0, sp, #0xec
+000676fa bl         #0x66bd8
+000676fe mov        r0, r8
+00067700 bl         #0x34848
+00067704 b          #0x6757a
+00067706 mov        r2, sb
+00067708 mov        r1, r8
+0006770a mov        r0, r7
+0006770c bl         #0x66d40
+00067710 cmp        sb, r0
+00067712 beq        #0x6772a
+00067714 str        r0, [sp, #0x1c]
+00067716 bl         #0x2f388
+0006771a ldr        r3, [sp, #0x1c]
+0006771c str.w      sb, [sp, #4]
+00067720 str        r3, [sp]
+00067722 ldr        r2, [r0]
+00067724 mov        r3, r6
+00067726 ldr        r1, [pc, #0x114] ; literal[6783c]=3c012427 b'[%d] write file error: offset=%d, %ld != %d\n'
+00067728 b          #0x676ec
+0006772a ldr        r3, [pc, #0x114] ; literal[67840]=3afb7e91
+0006772c add        r6, sb
+0006772e muls       r3, r6, r3
+00067730 add.w      r3, r3, #0x344000
+00067734 ror.w      r3, r3, #0xe
+00067738 cmp.w      r3, #0x1a2
+0006773c bhi.w      #0x675dc
+00067740 bl         #0x2f388
+00067744 ldr        r3, [sp, #0x20]
+00067746 ldr        r1, [pc, #0xfc] ; literal[67844]=3c012454 b'[%d] write %d/%ld (%ld%%)\n'
+00067748 udiv       r3, r6, r3
+0006774c strd       fp, r3, [sp]
+00067750 mov        r3, r6
+00067752 ldr        r2, [r0]
+00067754 movs       r0, #4
+00067756 bl         #0x33064
+0006775a b          #0x675dc
+0006775c bl         #0x2f388
+00067760 ldr        r1, [pc, #0xe4] ; literal[67848]=3c0124cc b'[%d] diff get old file error(%s)\n'
+00067762 ldr        r2, [r0]
+00067764 add        r3, sp, #0xec
+00067766 movs       r0, #4
+00067768 bl         #0x33064
+0006776c b          #0x6769c
+0006776e lsls       r2, r3, #0x1d
+00067770 bpl.w      #0x678dc
+00067774 ldr        r0, [pc, #0xd4] ; literal[6784c]=3c01250a b'/data/ota/ota_temp.bin'
+00067776 add        r1, sp, #0xec
+00067778 bl         #0x66d94
+0006777c cbnz       r0, #0x6779a
+0006777e bl         #0x2f388
+00067782 ldr        r1, [pc, #0xcc] ; literal[67850]=3c012521 b'[%d] file copy error (%s)\n'
+00067784 ldr        r2, [r0]
+00067786 add        r3, sp, #0xec
+00067788 movs       r0, #4
+0006778a bl         #0x33064
+0006778e bl         #0x2f388
+00067792 ldr        r1, [pc, #0xc0] ; literal[67854]=3c012606 b'[%d] uncompress %s error\n'
+00067794 ldr        r2, [r0]
+00067796 add        r3, sp, #0xec
+00067798 b          #0x67406
+0006779a add        r0, sp, #0xec
+0006779c bl         #0x66bd8
+000677a0 bl         #0x2f388
+000677a4 add        r3, sp, #0xec
+000677a6 ldr        r2, [r0]
+000677a8 ldr        r1, [pc, #0xac] ; literal[67858]=3c01253c b'[%d] start uncompress:%s\n'
+000677aa movs       r0, #4
+000677ac bl         #0x33064
+000677b0 movs       r2, #0x80
+000677b2 add        r1, sp, #0xec
+000677b4 add        r0, sp, #0x1e0
+000677b6 bl         #0x33000
+000677ba add        r0, sp, #0x1e0
+000677bc bl         #0x2f3ec
+000677c0 mov.w      r1, #0x100
+000677c4 ldr        r3, [pc, #0x84] ; literal[6784c]=3c01250a b'/data/ota/ota_temp.bin'
+000677c6 ldr        r2, [pc, #0x94] ; literal[6785c]=3c012556 b'unzip -o %s -d %s'
+000677c8 str        r0, [sp]
+000677ca add        r0, sp, #0x260
+000677cc bl         #0x2fdc4
+000677d0 bl         #0x2f388
+000677d4 ldr        r1, [pc, #0x88] ; literal[67860]=3c011ea0 b'[%d] %s\n'
+000677d6 ldr        r2, [r0]
+000677d8 add        r3, sp, #0x260
+000677da movs       r0, #4
+000677dc bl         #0x33064
+000677e0 add        r0, sp, #0x260
+000677e2 bl         #0x38114
+000677e6 mov        r6, r0
+000677e8 cmp        r0, #0
+000677ea beq        #0x6786c
+000677ec bl         #0x2f388
+000677f0 mov        r3, r6
+000677f2 ldr        r2, [r0]
+000677f4 ldr        r1, [pc, #0x6c] ; literal[67864]=3c012568 b'[%d] UnCompress error(%d)\n'
+000677f6 movs       r0, #4
+000677f8 bl         #0x33064
+000677fc bl         #0x2f388
+00067800 ldr        r1, [pc, #0x64] ; literal[67868]=3c012583 b'[%d] uncompress error\n'
+00067802 ldr        r2, [r0]
+00067804 movs       r0, #4
+00067806 bl         #0x33064
+0006780a b          #0x6778e
+0006780c movs       r3, #0x8f
+0006780e subs       r4, #1
+00067810 movs       r3, #0xa2
+00067812 subs       r4, #1
+00067814 movs       r4, #0x6f
+00067816 subs       r4, #1
+00067818 movs       r3, #0xba
+0006781a subs       r4, #1
+0006781c movs       r4, #0x95
+0006781e subs       r4, #1
+00067820 movs       r4, #0xb1
+00067822 subs       r4, #1
+00067824 ldr        r1, [pc, #0x2c8] ; literal[67af0]=46236802
+00067826 subs       r4, #0
+00067828 blxns      fp
+0006782a subs       r4, #0
+0006782c movs       r4, #0xbb
+0006782e subs       r4, #1
+00067830 movs       r4, #0xee
+00067832 subs       r4, #1
+00067834 movs       r3, #0xdf
+00067836 subs       r4, #1
+00067838 movs       r3, #0xfc
+0006783a subs       r4, #1
+0006783c movs       r4, #0x27
+0006783e subs       r4, #1
+00067840 ldrb       r1, [r2, #0x1a]
+00067842 subs       r2, #0xfb
+00067844 movs       r4, #0x54
+00067846 subs       r4, #1
+00067848 movs       r4, #0xcc
+0006784a subs       r4, #1
+0006784c movs       r5, #0xa
+0006784e subs       r4, #1
+00067850 movs       r5, #0x21
+00067852 subs       r4, #1
+00067854 movs       r6, #6
+00067856 subs       r4, #1
+00067858 movs       r5, #0x3c
+0006785a subs       r4, #1
+0006785c movs       r5, #0x56
+0006785e subs       r4, #1
+00067860 subs       r0, r4, #2
+00067862 subs       r4, #1
+00067864 movs       r5, #0x68
+00067866 subs       r4, #1
+00067868 movs       r5, #0x83
+0006786a subs       r4, #1
+0006786c add        r1, sp, #0x80
+0006786e add        r0, sp, #0xec
+00067870 bl         #0x4ab84
+00067874 cbnz       r0, #0x67878
+00067876 ldr        r6, [sp, #0x98]
+00067878 ldr        r3, [r4, #0x28]
+0006787a ldr        r2, [r4, #0x24]
+0006787c add        r3, r6
+0006787e cmp        r3, r2
+00067880 str        r3, [r4, #0x28]
+00067882 bls        #0x6789c
+00067884 bl         #0x2f388
+00067888 ldr        r3, [r4, #0x24]
+0006788a ldr        r1, [pc, #0x14c] ; literal[679d8]=3c01259a b'[%d] warning: unpacket size=%ld > total_size=%ld\n'
+0006788c str        r3, [sp]
+0006788e ldr        r3, [r4, #0x28]
+00067890 ldr        r2, [r0]
+00067892 movs       r0, #4
+00067894 bl         #0x33064
+00067898 ldr        r3, [r4, #0x24]
+0006789a str        r3, [r4, #0x28]
+0006789c bl         #0x2f388
+000678a0 ldr        r3, [r4, #0x28]
+000678a2 ldr        r1, [pc, #0x138] ; literal[679dc]=3c0125cc b'[%d] unpacket size(%ld %ld)(%ld %ld)\n'
+000678a4 str        r3, [sp, #8]
+000678a6 ldr        r3, [r4, #0x24]
+000678a8 strd       r6, r3, [sp]
+000678ac mov        r3, r6
+000678ae ldr        r2, [r0]
+000678b0 movs       r0, #4
+000678b2 bl         #0x33064
+000678b6 ldrd       r2, r0, [r4, #0x24]
+000678ba movs       r1, #0x64
+000678bc movs       r3, #0
+000678be umull      r0, r1, r0, r1
+000678c2 bl         #0x5cab8
+000678c6 uxtb       r1, r0
+000678c8 ldrb       r0, [r4, #0x14]
+000678ca bl         #0x671d0
+000678ce bl         #0x2f388
+000678d2 ldr        r1, [pc, #0x10c] ; literal[679e0]=3c0125f2 b'[%d] uncompress ok\n'
+000678d4 ldr        r2, [r0]
+000678d6 movs       r0, #4
+000678d8 bl         #0x33064
+000678dc ldrh.w     r3, [sp, #0xe2]
+000678e0 lsls       r3, r3, #0x1a
+000678e2 bpl.w      #0x6744e
+000678e6 ldrd       r1, r2, [sp, #0xe4]
+000678ea movs       r3, #0
+000678ec add        r2, r1
+000678ee str        r3, [sp]
+000678f0 mov        r0, r5
+000678f2 str        r3, [sp, #0x260]
+000678f4 bl         #0x4a020
+000678f8 movs       r2, #4
+000678fa mov        r0, r5
+000678fc add        r1, sp, #0x260
+000678fe bl         #0x4a656
+00067902 cmp        r0, #4
+00067904 mov        r6, r0
+00067906 add.w      r8, sp, #0xec
+0006790a beq        #0x67920
+0006790c bl         #0x2f388
+00067910 str        r6, [sp]
+00067912 ldr        r2, [r0]
+00067914 mov        r3, r8
+00067916 movs       r0, #4
+00067918 ldr        r1, [pc, #0xc8] ; literal[679e4]=3c012620 b'[%d] read_seek %s error(%d)\n'
+0006791a bl         #0x33064
+0006791e b          #0x673ca
+00067920 ldr        r3, [sp, #0x260]
+00067922 movs       r1, #1
+00067924 mov        r0, r8
+00067926 str        r3, [sp, #0x20]
+00067928 bl         #0x4a30e
+0006792c subs       r7, r0, #0
+0006792e bge        #0x67956
+00067930 bl         #0x2f388
+00067934 str.w      r8, [sp]
+00067938 ldr        r2, [r0]
+0006793a mov        r3, r7
+0006793c mov        r0, r6
+0006793e ldr        r1, [pc, #0xa8] ; literal[679e8]=3c01263d b'[%d] crc open error(%d %s)\n'
+00067940 bl         #0x33064
+00067944 ldr        r0, [pc, #0xa4] ; literal[679ec]=3c00352c b'open'
+00067946 bl         #0x2fed0
+0006794a bl         #0x2f388
+0006794e mov        r3, r8
+00067950 ldr        r2, [r0]
+00067952 ldr        r1, [pc, #0x9c] ; literal[679f0]=3c0126ad b'[%d] crc check %s error\n'
+00067954 b          #0x67406
+00067956 mov.w      r0, #0x19000
+0006795a bl         #0x3485c
+0006795e mov        fp, r0
+00067960 cbnz       r0, #0x6797c
+00067962 mov        r0, r7
+00067964 bl         #0x4946c
+00067968 bl         #0x2f388
+0006796c mov.w      r3, #0x19000
+00067970 ldr        r2, [r0]
+00067972 ldr        r1, [pc, #0x80] ; literal[679f4]=3c012659 b'[%d] crc malloc error(%d)\n'
+00067974 movs       r0, #4
+00067976 bl         #0x33064
+0006797a b          #0x6794a
+0006797c mov.w      r6, #-1
+00067980 mov.w      r2, #0x19000
+00067984 mov        r1, fp
+00067986 mov        r0, r7
+00067988 bl         #0x4a656
+0006798c subs.w     sb, r0, #0
+00067990 ble        #0x679a0
+00067992 mov        r2, r6
+00067994 mov        r1, sb
+00067996 mov        r0, fp
+00067998 bl         #0x2f614
+0006799c mov        r6, r0
+0006799e b          #0x67980
+000679a0 mov        r0, fp
+000679a2 bl         #0x34848
+000679a6 mvns       r6, r6
+000679a8 mov        r0, r7
+000679aa bl         #0x4946c
+000679ae bl         #0x2f388
+000679b2 ldr        r3, [sp, #0x20]
+000679b4 str        r6, [sp, #4]
+000679b6 str        r3, [sp]
+000679b8 ldr        r2, [r0]
+000679ba mov        r3, r8
+000679bc movs       r0, #4
+000679be ldr        r1, [pc, #0x38] ; literal[679f8]=3c012674 b'[%d] crc check %s %08lX %08lX\n'
+000679c0 bl         #0x33064
+000679c4 ldr        r3, [sp, #0x20]
+000679c6 cmp        r3, r6
+000679c8 beq.w      #0x6744e
+000679cc bl         #0x2f388
+000679d0 mov        r3, sb
+000679d2 ldr        r2, [r0]
+000679d4 ldr        r1, [pc, #0x24] ; literal[679fc]=3c012693 b'[%d] crc check error(%d)\n'
+000679d6 b          #0x67974
+000679d8 movs       r5, #0x9a
+000679da subs       r4, #1
+000679dc movs       r5, #0xcc
+000679de subs       r4, #1
+000679e0 movs       r5, #0xf2
+000679e2 subs       r4, #1
+000679e4 movs       r6, #0x20
+000679e6 subs       r4, #1
+000679e8 movs       r6, #0x3d
+000679ea subs       r4, #1
+000679ec adds       r5, #0x2c
+000679ee subs       r4, #0
+000679f0 movs       r6, #0xad
+000679f2 subs       r4, #1
+000679f4 movs       r6, #0x59
+000679f6 subs       r4, #1
+000679f8 movs       r6, #0x74
+000679fa subs       r4, #1
+000679fc movs       r6, #0x93
+000679fe subs       r4, #1

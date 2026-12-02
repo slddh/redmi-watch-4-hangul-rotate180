@@ -1,0 +1,155 @@
+00146d34 push       {r7, lr}
+00146d36 sub        sp, #8
+00146d38 ldr        r3, [pc, #0x38] ; literal[146d74]=20008640
+00146d3a add        r7, sp, #0
+00146d3c ldr        r3, [r3]
+00146d3e str        r3, [r7, #4]
+00146d40 mov.w      r3, #0
+00146d44 bl         #0xffae4
+00146d48 cmp        r0, #2
+00146d4a bne        #0x146d5a
+00146d4c movs       r1, #1
+00146d4e mvn        r3, #0xff
+00146d52 ldr        r0, [pc, #0x24] ; literal[146d78]=3c04ffb6 b'dump:%d\n'
+00146d54 strb       r1, [r3]
+00146d56 bl         #0x14553c
+00146d5a ldr        r3, [pc, #0x18] ; literal[146d74]=20008640
+00146d5c ldr        r2, [r3]
+00146d5e ldr        r3, [r7, #4]
+00146d60 eors       r2, r3
+00146d62 mov.w      r3, #0
+00146d66 beq        #0x146d6c
+00146d68 bl         #0x27c678
+00146d6c movs       r0, #1
+00146d6e adds       r7, #8
+00146d70 mov        sp, r7
+00146d72 pop        {r7, pc}
+00146d74 strh       r0, [r0, #0x32]
+00146d76 movs       r0, #0
+00146d78 vdup.16    d3, d4[1]
+00146d7c push       {r4, r5, r7, lr}
+00146d7e sub        sp, #0x18
+00146d80 ldr        r3, [pc, #0x60] ; literal[146de4]=20008640
+00146d82 add        r7, sp, #0
+00146d84 mov        r4, r1
+00146d86 ldr        r3, [r3]
+00146d88 str        r3, [r7, #0x14]
+00146d8a mov.w      r3, #0
+00146d8e bl         #0xffae4
+00146d92 mov        r5, r0
+00146d94 mov        r0, r4
+00146d96 bl         #0xffae4
+00146d9a mov        r4, r0
+00146d9c movs       r2, #0x10
+00146d9e movs       r1, #0
+00146da0 adds       r0, r7, #4
+00146da2 bl         #0xf8c0c
+00146da6 adds       r0, r7, #4
+00146da8 bl         #0x143ff0
+00146dac uxtb       r3, r4
+00146dae uxtb       r2, r5
+00146db0 ldr        r1, [pc, #0x34] ; literal[146de8]=3c04ffbf b'boot_mode set %d %d\n'
+00146db2 movs       r0, #6
+00146db4 bl         #0x101eb4
+00146db8 adds       r0, r7, #4
+00146dba strb       r5, [r7, #5]
+00146dbc strb       r4, [r7, #6]
+00146dbe bl         #0x143f78
+00146dc2 ldr        r0, [pc, #0x28] ; literal[146dec]=3c052c1b b'OK\r\n'
+00146dc4 bl         #0x14553c
+00146dc8 ldr        r3, [pc, #0x18] ; literal[146de4]=20008640
+00146dca ldr        r2, [r3]
+00146dcc ldr        r3, [r7, #0x14]
+00146dce eors       r2, r3
+00146dd0 mov.w      r3, #0
+00146dd4 beq        #0x146dda
+00146dd6 bl         #0x27c678
+00146dda movs       r0, #1
+00146ddc adds       r7, #0x18
+00146dde mov        sp, r7
+00146de0 pop        {r4, r5, r7, pc}
+00146de2 nop        
+00146de4 strh       r0, [r0, #0x32]
+00146de6 movs       r0, #0
+00146de8 vdup.8     d3, d4[7]
+00146dec cmp        r4, #0x1b
+00146dee subs       r4, #5
+00146df0 push       {r7, lr}
+00146df2 sub        sp, #8
+00146df4 ldr        r3, [pc, #0x34] ; literal[146e2c]=20008640
+00146df6 add        r7, sp, #0
+00146df8 ldr        r0, [pc, #0x34] ; literal[146e30]=3c04ffd4 b'^OTA: start\r\n'
+00146dfa ldr        r3, [r3]
+00146dfc str        r3, [r7, #4]
+00146dfe mov.w      r3, #0
+00146e02 bl         #0x14553c
+00146e06 ldr        r0, [pc, #0x2c] ; literal[146e34]=3c04ffe2 b'reboot 1'
+00146e08 bl         #0x12a6fc
+00146e0c ldr        r0, [pc, #0x28] ; literal[146e38]=3c052c1b b'OK\r\n'
+00146e0e bl         #0x14553c
+00146e12 ldr        r3, [pc, #0x18] ; literal[146e2c]=20008640
+00146e14 ldr        r2, [r3]
+00146e16 ldr        r3, [r7, #4]
+00146e18 eors       r2, r3
+00146e1a mov.w      r3, #0
+00146e1e beq        #0x146e24
+00146e20 bl         #0x27c678
+00146e24 movs       r0, #1
+00146e26 adds       r7, #8
+00146e28 mov        sp, r7
+00146e2a pop        {r7, pc}
+00146e2c strh       r0, [r0, #0x32]
+00146e2e movs       r0, #0
+00146e30 .byte      0xd4, 0xff
+00146e32 subs       r4, #4
+00146e34 .byte      0xe2, 0xff
+00146e36 subs       r4, #4
+00146e38 cmp        r4, #0x1b
+00146e3a subs       r4, #5
+00146e3c push       {r4, r7, lr}
+00146e3e sub        sp, #0xc
+00146e40 ldr        r3, [pc, #0x4c] ; literal[146e90]=20008640
+00146e42 add        r7, sp, #0
+00146e44 ldr        r3, [r3]
+00146e46 str        r3, [r7, #4]
+00146e48 mov.w      r3, #0
+00146e4c mov        r4, r0
+00146e4e cbnz       r0, #0x146e6a
+00146e50 ldr        r0, [pc, #0x40] ; literal[146e94]=3c052c4d b'ERROR\r\n'
+00146e52 bl         #0x14553c
+00146e56 mov        r0, r4
+00146e58 ldr        r3, [pc, #0x34] ; literal[146e90]=20008640
+00146e5a ldr        r2, [r3]
+00146e5c ldr        r3, [r7, #4]
+00146e5e eors       r2, r3
+00146e60 mov.w      r3, #0
+00146e64 beq        #0x146e8a
+00146e66 bl         #0x27c678
+00146e6a bl         #0xffae4
+00146e6e uxtb       r1, r0
+00146e70 ldr        r0, [pc, #0x24] ; literal[146e98]=3c04ffeb b'param:%d\n'
+00146e72 bl         #0x14553c
+00146e76 movs       r0, #0
+00146e78 bl         #0x102400
+00146e7c bl         #0x10020c
+00146e80 ldr        r0, [pc, #0x18] ; literal[146e9c]=3c052c1b b'OK\r\n'
+00146e82 bl         #0x14553c
+00146e86 movs       r0, #1
+00146e88 b          #0x146e58
+00146e8a adds       r7, #0xc
+00146e8c mov        sp, r7
+00146e8e pop        {r4, r7, pc}
+00146e90 strh       r0, [r0, #0x32]
+00146e92 movs       r0, #0
+00146e94 cmp        r4, #0x4d
+00146e96 subs       r4, #5
+00146e98 .byte      0xeb, 0xff
+00146e9a subs       r4, #4
+00146e9c cmp        r4, #0x1b
+00146e9e subs       r4, #5
+00146ea0 push.w     {r4, r5, r6, r7, r8, sb, sl, lr}
+00146ea4 sub.w      sp, sp, #0x270
+00146ea8 ldr        r3, [pc, #0x144] ; literal[146ff0]=20008640
+00146eaa add        r7, sp, #8
+00146eac ldr        r3, [r3]
+00146eae .byte      0xc7, 0xf8

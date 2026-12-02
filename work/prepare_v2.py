@@ -1,0 +1,10 @@
+from pathlib import Path
+s=Path('work/pack_candidate.py').read_text(encoding='utf-8-sig')
+s=s.replace("buf=bytearray(b[:data_start])", "buf=bytearray(b[:data_start]);raw_sizes={0:0,1:0}")
+s=s.replace("buf.extend(v);buf.extend(struct.pack('<I',zlib.crc32(raw)))", "buf.extend(v);buf.extend(struct.pack('<I',zlib.crc32(raw)));raw_sizes[int(r['type'])!=0]+=len(raw)")
+s=s.replace("struct.pack_into('<I',buf,88,len(buf)-base)", "struct.pack_into('<II',buf,base+72,raw_sizes[1],raw_sizes[0])\n struct.pack_into('<I',buf,88,len(buf)-base)")
+s=s.replace('n65_1.6.161_hangul_CANDIDATE.bin.UNVERIFIED_DO_NOT_FLASH','n65_1.6.161_hangul_v2.bin.SIGNATURE_INVALID_DO_NOT_FLASH')
+s=s.replace('候选封包验证.json','v2封包验证.json').replace('OFFLINE_CANDIDATE_ONLY_NOT_FLASHABLE_VERIFIED','OFFLINE_CANDIDATE_SIGNATURE_INVALID')
+s=s.replace("'NOT_VERIFIED_EXPECT_INVALID_IF_COVERED'", "'INVALID_CONFIRMED_RSA2048_SHA256'")
+s=s.replace("'unknown_header_fields':'outer 68..75; inner 72..79 retained unchanged; semantics not established'", "'inner_fw_raw_size':struct.unpack_from('<I',v,base+72)[0],'inner_resource_raw_size':struct.unpack_from('<I',v,base+76)[0],'unknown_header_fields':'outer 68..75 retained unchanged; semantics not established'")
+Path('work/pack_candidate_v2.py').write_text(s,encoding='utf8')

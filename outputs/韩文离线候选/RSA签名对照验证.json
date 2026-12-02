@@ -1,0 +1,39 @@
+{
+  "algorithm": "RSASSA-PKCS1-v1_5",
+  "hash": "SHA-256",
+  "key_bits": 2048,
+  "exponent": 65537,
+  "key_fingerprint_sha256": "cdb2c3e2ddeed7ff9fff8fad7a64968f7d3ff58743624c3512bc253e39ffc973",
+  "public_key_origin": "ASCII hex modulus in original OTA bootstrap, raw OTA component offset 124176; no device keys accessed",
+  "single_bit_mutation_negative_control_pass": true,
+  "results": {
+    "original": {
+      "size": 52606287,
+      "sha256": "9fd4c84674c968640bb5f95c563f5232a4649ebacbab90597adfd74c9351a9c2",
+      "signed_payload_sha256": "41ccd3e9789c4eb4352206c4b3645b90e1dc5ce6634893c2d9d977ee6a2bc555",
+      "signature_valid": true,
+      "signature_length": 256,
+      "signed_range_start": 0,
+      "signed_range_end_exclusive": 52606027
+    },
+    "candidate_v1": {
+      "size": 53627202,
+      "sha256": "f1109cbedb33bdd59d8270b5583e2087dc3bcc76981e80ea8006f487012549b7",
+      "signed_payload_sha256": "b78b75a164c3cc5383957dd5a9eaadee768ef30d04b0d2190e27e5102c42faa8",
+      "signature_valid": false,
+      "signature_length": 256,
+      "signed_range_start": 0,
+      "signed_range_end_exclusive": 53626942
+    },
+    "candidate_v2": {
+      "size": 53627202,
+      "sha256": "ac3d91231a0eb323ec3360cf6cafafa67d8964afd3bc6c1c8c6522d8ad36a311",
+      "signed_payload_sha256": "142df14490b423a76b65949cd3a59dc0b45a8a77c567b09c019f37f29846a57e",
+      "signature_valid": false,
+      "signature_length": 256,
+      "signed_range_start": 0,
+      "signed_range_end_exclusive": 53626942
+    }
+  },
+  "conclusion": "Original signature validates. Both Korean candidates fail signature verification. No private signing key available; CRC changes cannot create manufacturer signature."
+}

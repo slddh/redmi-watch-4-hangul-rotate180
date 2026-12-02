@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-20",
+  "daemon_check": {
+    "command": "daemon status --no-autostart",
+    "exit_code": 0,
+    "daemon_autostart_allowed": false,
+    "device_info_requested": false,
+    "device_key_files_accessed_by_this_script": false,
+    "raw_output_saved": false,
+    "success": true,
+    "error_categories": [],
+    "result": "EXISTING_DAEMON_REPLIED"
+  },
+  "device_connection": "USER_REPORTED_CONNECTED_NOT_INDEPENDENTLY_QUERIED",
+  "storage_query_executed": false,
+  "capacity_bytes": null,
+  "capacity_status": "UNKNOWN",
+  "reason": "v1.1.3 device.refresh.storage returns _deviceStateJson with device identities and system information; snapshot also lacks a dedicated storage field. device.info exposes authentication and identity information. No audited storage-only command or server-side projection was found.",
+  "device_secret_files_read": false,
+  "device_secret_returning_methods_invoked": false,
+  "device_commands_sent_by_this_check": false,
+  "official_source_ref": "26dd89e7ceea153cb6258660790a20e5e4675cb0",
+  "source_files": [
+    "lib/src/command_bus/local_command_bus.dart",
+    "lib/src/device/xiaomi/components/info_system.dart",
+    "lib/src/features/plugins/application/plugin_manager.dart",
+    "lib/src/daemon/daemon_server.dart"
+  ],
+  "source_url": "https://github.com/zxor-org/OronBox/blob/v1.1.3/lib/src/command_bus/local_command_bus.dart"
+}

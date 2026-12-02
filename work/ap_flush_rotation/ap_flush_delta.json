@@ -1,0 +1,103 @@
+{
+  "scope": "Unsigned N65 AP byte corrections. No OTA container or device test.",
+  "v4_package_sha256": "e3ba9a487c44d8fe49b9919c73693a6c3750f51f8e5647dce01a380edbd6d11c",
+  "v5_package_sha256": "74de191cc5da1eedf4e50a6a61f11c205beb94b5e0e8f43641ab84caf71d351d",
+  "base_ap_sha256": "9e5548876c79c43c689745ab0289d1b21b9d087d7aabe993571e9ac8b10e181b",
+  "patched_ap_sha256": "fb3f93bfe608e3637dcfcd7365447e050b6f8d3be2d226cfd1db9593bc5a3088",
+  "preserved_hangul_font_sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882",
+  "v5_wrong_pixels_on_second_frame": 175475,
+  "lvgl_builtin_software_rotation": false,
+  "double_buffer": {
+    "frames": 6,
+    "matching_pixels": 1053000,
+    "bank_sequence": [
+      "A",
+      "B",
+      "A",
+      "B",
+      "A",
+      "B"
+    ]
+  },
+  "single_buffer": {
+    "frames": 6,
+    "matching_pixels": 1053000,
+    "bank_sequence": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+    ]
+  },
+  "guarded_invalid_submissions": [
+    "partial_area",
+    "nonfinal_flush",
+    "wrong_bank",
+    "undersized_buffer",
+    "null_bank",
+    "unaligned_bank"
+  ],
+  "touch_coordinate_samples": 6,
+  "boot_logo_cases": 2,
+  "startup_frame_cases": [
+    {
+      "bits_per_pixel": 16,
+      "stride_pixels": 390,
+      "checked_pixels": 175500
+    },
+    {
+      "bits_per_pixel": 16,
+      "stride_pixels": 398,
+      "checked_pixels": 175500
+    },
+    {
+      "bits_per_pixel": 32,
+      "stride_pixels": 390,
+      "checked_pixels": 175500
+    },
+    {
+      "bits_per_pixel": 32,
+      "stride_pixels": 398,
+      "checked_pixels": 175500
+    }
+  ],
+  "deltas": [
+    {
+      "file": "ap_0x143a3c.rot180.delta",
+      "offset": "0x143a3c",
+      "size": 23040,
+      "before_sha256": "026f3f7af170e0aac7914121b5ec944ed71b6851d1ca60dd7cc604a0633c10b4",
+      "after_sha256": "e0a78f777bb2e37d4792f19ad1ab0ddb271cc52b0edab366c2d5cdf9e9430858"
+    },
+    {
+      "file": "ap_0x13af24.rot180.delta",
+      "offset": "0x13af24",
+      "size": 34560,
+      "before_sha256": "b834a604a33dde531b64f25b081271883d7e2a9b87c297bb77728b218c6ab11b",
+      "after_sha256": "8bd0d386ba19fad645e3f19a4312fa512e913ef1ab64eb95b1fdaf7870b9aa54"
+    },
+    {
+      "file": "ap_0x25ab7c.rot180.delta",
+      "offset": "0x25ab7c",
+      "size": 270,
+      "before_sha256": "dfa1590eb4eeb387f7a2e048eba1da4b7b4468dd5a9c5c7268dde33af6f82888",
+      "after_sha256": "78a8beab715f25784517105554c2258369a9591a65901b789c550c0db0c7cf07"
+    },
+    {
+      "file": "ap_0x55212.rot180.delta",
+      "offset": "0x55212",
+      "size": 8,
+      "before_sha256": "d215b3b8801cb1ead032d98e6ddf783bfe7fe650b03a1498d5cc01fdeb60dccb",
+      "after_sha256": "dcd121bd5adcab2b94c747c8f7e91076239183c1aa3f71821dca9437d395ebad"
+    },
+    {
+      "file": "ap_0x54ef4.rot180.delta",
+      "offset": "0x54ef4",
+      "size": 4,
+      "before_sha256": "cfa045938b57940b57930f97cd7cdf3e1a8c3b1ddb72c2609b95b97c1b1921ed",
+      "after_sha256": "0d9186fb4c449cf4c9d1832a97d119a8a83539297b093f1901095e83bceb6f1d"
+    }
+  ]
+}

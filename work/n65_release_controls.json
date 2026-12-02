@@ -1,0 +1,15 @@
+[
+  {
+    "tag": "firmware-lchz.watch.n65-v1.6.161-009912ec",
+    "body": "欢迎使用 Redmi Watch 4，感谢您的支持。为了一些必要的设备体验优化，我们强烈推荐您升级至此版本。\n\n更新日志：\n1. 修复已知问题",
+    "release_url": "https://github.com/hrk666666/firmware-archives-public/releases/tag/firmware-lchz.watch.n65-v1.6.161-009912ec",
+    "assets": [
+      {
+        "name": "lchz.watch.n65_v1.6.161_full_9fd4c846.bin",
+        "size": 52606287,
+        "digest": "sha256:9fd4c84674c968640bb5f95c563f5232a4649ebacbab90597adfd74c9351a9c2",
+        "browser_download_url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-lchz.watch.n65-v1.6.161-009912ec/lchz.watch.n65_v1.6.161_full_9fd4c846.bin"
+      }
+    ]
+  }
+]

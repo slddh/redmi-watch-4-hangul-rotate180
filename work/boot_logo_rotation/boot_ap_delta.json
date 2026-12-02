@@ -1,0 +1,60 @@
+{
+  "scope": "N65 v4 unsigned AP boot display delta only",
+  "base_v4_sha256": "e3ba9a487c44d8fe49b9919c73693a6c3750f51f8e5647dce01a380edbd6d11c",
+  "base_ap_sha256": "9e5548876c79c43c689745ab0289d1b21b9d087d7aabe993571e9ac8b10e181b",
+  "patched_raw_ap_sha256": "8851eb300f89fc956048eb6ab83593b1f5e11a8362fcbe964f0338a9d4271476",
+  "board_logo_ranges": [
+    {
+      "choice": 0,
+      "width": 256,
+      "height": 90,
+      "raw_ap_offset": "0x143a3c",
+      "length": 23040,
+      "indices_sha256_before": "026f3f7af170e0aac7914121b5ec944ed71b6851d1ca60dd7cc604a0633c10b4",
+      "indices_sha256_after": "e0a78f777bb2e37d4792f19ad1ab0ddb271cc52b0edab366c2d5cdf9e9430858"
+    },
+    {
+      "choice": 1,
+      "width": 384,
+      "height": 90,
+      "raw_ap_offset": "0x13af24",
+      "length": 34560,
+      "indices_sha256_before": "b834a604a33dde531b64f25b081271883d7e2a9b87c297bb77728b218c6ab11b",
+      "indices_sha256_after": "8bd0d386ba19fad645e3f19a4312fa512e913ef1ab64eb95b1fdaf7870b9aa54"
+    }
+  ],
+  "startup_code_range": {
+    "offset": "0x25ab7c",
+    "length": 270,
+    "original_sha256": "dfa1590eb4eeb387f7a2e048eba1da4b7b4468dd5a9c5c7268dde33af6f82888",
+    "replacement_sha256": "710adbd9caf39ee292f448315c0941fe2ecd6d268b643b0e09e0e05693d18c1c",
+    "preserved_submit_offset": "0x25ac8a"
+  },
+  "stock_startup_asset_sha256": "0a7ff22b89f96b155b1524ccc26985edcc15349a82cc13381caf161d3a7511de",
+  "board_logo_screen_replays": 2,
+  "startup_screen_replays": [
+    {
+      "bits_per_pixel": 16,
+      "stride_pixels": 390,
+      "checked_pixels": 175500
+    },
+    {
+      "bits_per_pixel": 16,
+      "stride_pixels": 398,
+      "checked_pixels": 175500
+    },
+    {
+      "bits_per_pixel": 32,
+      "stride_pixels": 390,
+      "checked_pixels": 175500
+    },
+    {
+      "bits_per_pixel": 32,
+      "stride_pixels": 398,
+      "checked_pixels": 175500
+    }
+  ],
+  "unexpected_geometry_skips_drawing": true,
+  "original_submission_and_calling_convention_preserved_in_replay": true,
+  "unsupported_depth_reaches_original_error_handler": true
+}

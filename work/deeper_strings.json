@@ -1,0 +1,3016 @@
+{
+  "ota_boot": [
+    {
+      "offset": 37869,
+      "text": "hal_norflash_get_size"
+    },
+    {
+      "offset": 48895,
+      "text": "group/group_signal.c"
+    },
+    {
+      "offset": 50582,
+      "text": "signal/sig_initialize.c"
+    },
+    {
+      "offset": 50606,
+      "text": "signal/sig_action.c"
+    },
+    {
+      "offset": 50626,
+      "text": "signal/sig_pending.c"
+    },
+    {
+      "offset": 50647,
+      "text": "signal/sig_timedwait.c"
+    },
+    {
+      "offset": 50670,
+      "text": "signal/sig_removependingsignal.c"
+    },
+    {
+      "offset": 50703,
+      "text": "signal/sig_notification.c"
+    },
+    {
+      "offset": 50729,
+      "text": "signal/sig_dispatch.c"
+    },
+    {
+      "offset": 52268,
+      "text": "mtd/mtd_partition.c"
+    },
+    {
+      "offset": 52288,
+      "text": "%s: ERROR: Read beyond the end of the partition"
+    },
+    {
+      "offset": 52337,
+      "text": "%s: ERROR: Write beyond the end of the partition"
+    },
+    {
+      "offset": 52387,
+      "text": "%s: ERROR: Erase beyond the end of the partition"
+    },
+    {
+      "offset": 52692,
+      "text": "%s: ERROR: Failed to allocate memory for the partition device"
+    },
+    {
+      "offset": 52804,
+      "text": "mtd_partition"
+    },
+    {
+      "offset": 53118,
+      "text": "    %s buffer, total %d, pending %d"
+    },
+    {
+      "offset": 57722,
+      "text": "Total Size"
+    },
+    {
+      "offset": 57733,
+      "text": "Total Blks"
+    },
+    {
+      "offset": 58429,
+      "text": "OTA REBOOT happens!!!"
+    },
+    {
+      "offset": 58563,
+      "text": "Remark nosignal boot mode,clear in bqb!!!"
+    },
+    {
+      "offset": 59272,
+      "text": "flash_ota"
+    },
+    {
+      "offset": 59504,
+      "text": "%s: flash_sec_mtd_eraseblock block:%d sector_size:%ld, ret=%d"
+    },
+    {
+      "offset": 59588,
+      "text": "%s: flash_sec_mtd_write addr:%p buf: %p, size:%d, index:%d, ret=%d"
+    },
+    {
+      "offset": 61921,
+      "text": "nsh: %s: Interrupted by signal"
+    },
+    {
+      "offset": 62604,
+      "text": "if=<infile> of=<outfile> [bs=<sectsize>] [count=<sectors>] [skip=<sectors>] [verify]"
+    },
+    {
+      "offset": 62840,
+      "text": "[-t <fstype> [-o <options>] [<block-device>] <mount-point>]"
+    },
+    {
+      "offset": 63073,
+      "text": "umount"
+    },
+    {
+      "offset": 63634,
+      "text": "dd_verify"
+    },
+    {
+      "offset": 64266,
+      "text": "nsh: %s: Could not open %s (is procfs mounted?)"
+    },
+    {
+      "offset": 64422,
+      "text": "%s: ERROR: mount(%s,%s,romfs) failed: %d"
+    },
+    {
+      "offset": 64508,
+      "text": "/proc/fs/mount"
+    },
+    {
+      "offset": 64823,
+      "text": "ota_gui thread run"
+    },
+    {
+      "offset": 65001,
+      "text": "ota_gui progress %lu"
+    },
+    {
+      "offset": 65023,
+      "text": "/system/image/ota/percent.bin"
+    },
+    {
+      "offset": 65053,
+      "text": "/system/image/ota/num1.bin"
+    },
+    {
+      "offset": 65080,
+      "text": "/system/image/ota/num0.bin"
+    },
+    {
+      "offset": 65107,
+      "text": "/system/image/ota/update_ok_zh.bin"
+    },
+    {
+      "offset": 65142,
+      "text": "/system/image/ota/update_ok_ft.bin"
+    },
+    {
+      "offset": 65177,
+      "text": "/system/image/ota/update_ok_en.bin"
+    },
+    {
+      "offset": 65212,
+      "text": "/system/image/ota/updateing_zh.bin"
+    },
+    {
+      "offset": 65247,
+      "text": "/system/image/ota/updateing_ft.bin"
+    },
+    {
+      "offset": 65282,
+      "text": "/system/image/ota/updateing_en.bin"
+    },
+    {
+      "offset": 65317,
+      "text": "ota_gui thread create"
+    },
+    {
+      "offset": 65374,
+      "text": "ota_thread create failed"
+    },
+    {
+      "offset": 65400,
+      "text": "ota_gui"
+    },
+    {
+      "offset": 65408,
+      "text": "/system/image/ota/num2.bin"
+    },
+    {
+      "offset": 65435,
+      "text": "/system/image/ota/num3.bin"
+    },
+    {
+      "offset": 65462,
+      "text": "/system/image/ota/num4.bin"
+    },
+    {
+      "offset": 65489,
+      "text": "/system/image/ota/num5.bin"
+    },
+    {
+      "offset": 65516,
+      "text": "/system/image/ota/num6.bin"
+    },
+    {
+      "offset": 65543,
+      "text": "/system/image/ota/num7.bin"
+    },
+    {
+      "offset": 65570,
+      "text": "/system/image/ota/num8.bin"
+    },
+    {
+      "offset": 65597,
+      "text": "/system/image/ota/num9.bin"
+    },
+    {
+      "offset": 65695,
+      "text": "total progress %ld%%"
+    },
+    {
+      "offset": 65886,
+      "text": "verify start..."
+    },
+    {
+      "offset": 65951,
+      "text": "verify ok!"
+    },
+    {
+      "offset": 66616,
+      "text": "ota start ....."
+    },
+    {
+      "offset": 66658,
+      "text": "**Partition[%s] Total Size:%ld KB Free Size:%ld KB"
+    },
+    {
+      "offset": 66710,
+      "text": "****************Ota start!****************"
+    },
+    {
+      "offset": 66754,
+      "text": "**Software Version ota:[%s] ap:[%s]"
+    },
+    {
+      "offset": 66945,
+      "text": "**Crash Version ota:[%s] ap:[%s]"
+    },
+    {
+      "offset": 80662,
+      "text": "id-kp-codeSigning"
+    },
+    {
+      "offset": 80680,
+      "text": "Code Signing"
+    },
+    {
+      "offset": 80793,
+      "text": "id-kp-OCSPSigning"
+    },
+    {
+      "offset": 80811,
+      "text": "OCSP Signing"
+    },
+    {
+      "offset": 83683,
+      "text": "mount/fs_mount.c"
+    },
+    {
+      "offset": 83950,
+      "text": "%s: ERROR: Filesystem does not support bind"
+    },
+    {
+      "offset": 84043,
+      "text": "nx_mount"
+    },
+    {
+      "offset": 84108,
+      "text": "mount/fs_umount2.c"
+    },
+    {
+      "offset": 84127,
+      "text": "mount/fs_foreachmountpoint.c"
+    },
+    {
+      "offset": 84156,
+      "text": "mount/fs_procfs_mount.c"
+    },
+    {
+      "offset": 84180,
+      "text": "  Filesystem    Size      Used  Available Mounted on"
+    },
+    {
+      "offset": 84289,
+      "text": "  Size     Blocks       Used   Available Mounted on"
+    },
+    {
+      "offset": 84476,
+      "text": "mount_open"
+    },
+    {
+      "offset": 84487,
+      "text": "mount_dup"
+    },
+    {
+      "offset": 84602,
+      "text": "%s: ERROR: romfs_checkmount failed: %d"
+    },
+    {
+      "offset": 84993,
+      "text": "%s: ERROR: omfs_checkmount failed: %d"
+    },
+    {
+      "offset": 85207,
+      "text": "%s: ERROR: Failed to allocate mountpoint structure"
+    },
+    {
+      "offset": 85786,
+      "text": "partitions"
+    },
+    {
+      "offset": 86806,
+      "text": "Waiting,Signal"
+    },
+    {
+      "offset": 87694,
+      "text": "ntotal"
+    },
+    {
+      "offset": 93727,
+      "text": "yaffs: device already mounted"
+    },
+    {
+      "offset": 95524,
+      "text": "yaffs: Verifying object header tags %p obj %p oh %p"
+    },
+    {
+      "offset": 95928,
+      "text": "yaffs/yaffs/yaffs_verify.c"
+    },
+    {
+      "offset": 96274,
+      "text": "yaffs: No object to verify"
+    },
+    {
+      "offset": 97095,
+      "text": "yaffs: yaffs: Mounting %s"
+    },
+    {
+      "offset": 99011,
+      "text": "mount -t procfs \"/proc\""
+    },
+    {
+      "offset": 99035,
+      "text": "mount -t yaffs -o autoformat /dev/nand_system /system"
+    },
+    {
+      "offset": 99089,
+      "text": "mount -t yaffs -o autoformat /dev/nand_data /data"
+    },
+    {
+      "offset": 111672,
+      "text": "nandflash_get_size"
+    },
+    {
+      "offset": 113775,
+      "text": "System pool in shortage! To allocate size %d but free size %d."
+    },
+    {
+      "offset": 116258,
+      "text": "Pkt Total Received [%d]"
+    },
+    {
+      "offset": 121596,
+      "text": "Wrong FLASH_SIZE defined in target.mk!"
+    },
+    {
+      "offset": 121635,
+      "text": "FLASH_SIZE is defined as 0x%x while the actual chip flash size is 0x%x!"
+    },
+    {
+      "offset": 121707,
+      "text": "Please change the FLASH_SIZE in common.mk to 0x%x to enable the OTA feature."
+    },
+    {
+      "offset": 121893,
+      "text": "[%d] ota system reboot"
+    },
+    {
+      "offset": 121935,
+      "text": "[%d] ota_upgrade_target(%d) cb is null(0x%lx, 0x%lx)"
+    },
+    {
+      "offset": 121989,
+      "text": "[%d] ota_upgrade_target start type:%d"
+    },
+    {
+      "offset": 122028,
+      "text": "[%d] ota_upgrade_target failed(%ld) retry(%d)"
+    },
+    {
+      "offset": 122703,
+      "text": "[%d] start unpacket only_fw:%d"
+    },
+    {
+      "offset": 122735,
+      "text": "/data/ota/b621_ota.bin"
+    },
+    {
+      "offset": 122781,
+      "text": "[%d] ota packet file size: %d"
+    },
+    {
+      "offset": 122850,
+      "text": "[%d] unpacket [%lx] version:%s opt:%x file_num:%d fw size:%ld file size:%ld"
+    },
+    {
+      "offset": 123094,
+      "text": "[%d] fw unpacket over!"
+    },
+    {
+      "offset": 123227,
+      "text": "[%d] unpacket malloc failed"
+    },
+    {
+      "offset": 123371,
+      "text": "[%d] ota_unpacket_file_save error %s"
+    },
+    {
+      "offset": 123437,
+      "text": "/data/ota"
+    },
+    {
+      "offset": 123526,
+      "text": "/data/ota/ota_temp.bin"
+    },
+    {
+      "offset": 123670,
+      "text": "[%d] warning: unpacket size=%ld > total_size=%ld"
+    },
+    {
+      "offset": 123720,
+      "text": "[%d] unpacket size(%ld %ld)(%ld %ld)"
+    },
+    {
+      "offset": 123970,
+      "text": "[%d] unpacket_body_parse error"
+    },
+    {
+      "offset": 124019,
+      "text": "[%d] sign malloc failed"
+    },
+    {
+      "offset": 124063,
+      "text": "[%d] sign head read error(%ld %ld)"
+    },
+    {
+      "offset": 124099,
+      "text": "[%d] sign not find 0x%lx"
+    },
+    {
+      "offset": 124152,
+      "text": "[%d] sign verify start"
+    },
+    {
+      "offset": 124742,
+      "text": "[%d] sign verify error(%ld)"
+    },
+    {
+      "offset": 124776,
+      "text": "[%d] sign verify ok"
+    },
+    {
+      "offset": 124797,
+      "text": "[%d] sign verify end"
+    },
+    {
+      "offset": 124830,
+      "text": "[%d] ota start:"
+    },
+    {
+      "offset": 124847,
+      "text": "[%d] ota process start:"
+    },
+    {
+      "offset": 124872,
+      "text": "[%d] start simple unpacket"
+    },
+    {
+      "offset": 124900,
+      "text": "[%d] sign verify failed!"
+    },
+    {
+      "offset": 125092,
+      "text": "[%d] ota get free space error %d"
+    },
+    {
+      "offset": 125234,
+      "text": "[%d] ota_upgrade start 0x%x"
+    },
+    {
+      "offset": 125263,
+      "text": "[%d] ota_upgrade_rollback start 0x%x"
+    },
+    {
+      "offset": 125301,
+      "text": "[%d] ota_upgrade_rollback failed type:%d"
+    },
+    {
+      "offset": 125365,
+      "text": "[%d] ota update failed!"
+    },
+    {
+      "offset": 125390,
+      "text": "/data/ota/vela_ota.bin"
+    },
+    {
+      "offset": 125441,
+      "text": "[%d] ota update success!"
+    },
+    {
+      "offset": 447412,
+      "text": "FLASH_SIZE=0x800000"
+    },
+    {
+      "offset": 447432,
+      "text": "OTA_CODE_OFFSET=0x80000"
+    },
+    {
+      "offset": 447488,
+      "text": "REV_INFO=00b2b58-dirty:nx_bestbsp_ota"
+    }
+  ],
+  "ap": [
+    {
+      "offset": 43725,
+      "text": "hal_norflash_get_size"
+    },
+    {
+      "offset": 412592,
+      "text": "group/group_signal.c"
+    },
+    {
+      "offset": 415188,
+      "text": "signal/sig_initialize.c"
+    },
+    {
+      "offset": 415212,
+      "text": "signal/sig_action.c"
+    },
+    {
+      "offset": 415232,
+      "text": "signal/sig_pending.c"
+    },
+    {
+      "offset": 415256,
+      "text": "signal/sig_timedwait.c"
+    },
+    {
+      "offset": 415280,
+      "text": "signal/sig_removependingsignal.c"
+    },
+    {
+      "offset": 415316,
+      "text": "signal/sig_notification.c"
+    },
+    {
+      "offset": 415344,
+      "text": "signal/sig_dispatch.c"
+    },
+    {
+      "offset": 419956,
+      "text": "mtd/mtd_partition.c"
+    },
+    {
+      "offset": 419976,
+      "text": "%s: ERROR: Read beyond the end of the partition"
+    },
+    {
+      "offset": 420028,
+      "text": "%s: ERROR: Erase beyond the end of the partition"
+    },
+    {
+      "offset": 420156,
+      "text": "%s: ERROR: Write beyond the end of the partition"
+    },
+    {
+      "offset": 420312,
+      "text": "%s: ERROR: Failed to allocate memory for the partition device"
+    },
+    {
+      "offset": 420432,
+      "text": "mtd_partition"
+    },
+    {
+      "offset": 420992,
+      "text": "DOMAIN%d           WAKE         SLEEP         TOTAL"
+    },
+    {
+      "offset": 421828,
+      "text": "    %s buffer, total %d, pending %d"
+    },
+    {
+      "offset": 435980,
+      "text": "[touch_lowhalf]Erase from 0x%06lx > flash size 0x%06zx"
+    },
+    {
+      "offset": 436224,
+      "text": "[touch_lowhalf]Program from 0x%06lx >= flash size 0x%06zx"
+    },
+    {
+      "offset": 436432,
+      "text": "[touch_lowhalf]Calc crc from flash 0x%06lx size %zu"
+    },
+    {
+      "offset": 436740,
+      "text": "[touch_lowhalf]Read to sram from 0x%06lx > flash size 0x%06zx"
+    },
+    {
+      "offset": 437468,
+      "text": "[touch_lowhalf]Program firmware from sram to flash, size %lu"
+    },
+    {
+      "offset": 437532,
+      "text": "[touch_lowhalf]Validate flash data from 0x%06lx size %zu by %s"
+    },
+    {
+      "offset": 437736,
+      "text": "[touch_lowhalf]Crc in flash from 0x%06lx size %zu mismatch 0x%08lx != 0x%08lx"
+    },
+    {
+      "offset": 438376,
+      "text": "[touch_lowhalf]Calc data in flash from 0x%06lx size %zu crc failed %d try to validate by direct readback"
+    },
+    {
+      "offset": 442412,
+      "text": "[HYN][%s]hynitron_firmware_verify_bin_data fail = %d  "
+    },
+    {
+      "offset": 451760,
+      "text": "rotary_peroid_stop"
+    },
+    {
+      "offset": 451780,
+      "text": "rotary_motor_start"
+    },
+    {
+      "offset": 451800,
+      "text": "rotary_motor_params_set"
+    },
+    {
+      "offset": 451824,
+      "text": "rotary_motor_register"
+    },
+    {
+      "offset": 451868,
+      "text": "rotary_timer_start"
+    },
+    {
+      "offset": 451888,
+      "text": "rotary_start"
+    },
+    {
+      "offset": 451904,
+      "text": "rotary_peroid_start"
+    },
+    {
+      "offset": 451924,
+      "text": "rotary_timer_stop"
+    },
+    {
+      "offset": 451972,
+      "text": "rotary_stop"
+    },
+    {
+      "offset": 459668,
+      "text": "signal/sig_signal.c"
+    },
+    {
+      "offset": 462428,
+      "text": "%s: Total:%d, used:%d, free:%d, largest:%d, nused:%d, nfree:%d"
+    },
+    {
+      "offset": 462696,
+      "text": "Total Size"
+    },
+    {
+      "offset": 462708,
+      "text": "Total Blks"
+    },
+    {
+      "offset": 463784,
+      "text": "OTA REBOOT happens!!!"
+    },
+    {
+      "offset": 463920,
+      "text": "Remark nosignal boot mode,clear in bqb!!!"
+    },
+    {
+      "offset": 465164,
+      "text": "%s: %s total_size:%ld"
+    },
+    {
+      "offset": 465336,
+      "text": "bes_partition_init"
+    },
+    {
+      "offset": 465672,
+      "text": "flash_ota"
+    },
+    {
+      "offset": 482544,
+      "text": "nsh: %s: Interrupted by signal"
+    },
+    {
+      "offset": 483368,
+      "text": "if=<infile> of=<outfile> [bs=<sectsize>] [count=<sectors>] [skip=<sectors>] [verify]"
+    },
+    {
+      "offset": 483832,
+      "text": "[-<signal>] <pid>"
+    },
+    {
+      "offset": 484116,
+      "text": "[-t <fstype> [-o <options>] [<block-device>] <mount-point>]"
+    },
+    {
+      "offset": 484780,
+      "text": "umount"
+    },
+    {
+      "offset": 486120,
+      "text": "dd_verify"
+    },
+    {
+      "offset": 487512,
+      "text": "nsh: %s: Could not open %s (is procfs mounted?)"
+    },
+    {
+      "offset": 487684,
+      "text": "%s: ERROR: mount(%s,%s,romfs) failed: %d"
+    },
+    {
+      "offset": 487788,
+      "text": "nsh: %s: Could not open %s/net (is procfs mounted?)"
+    },
+    {
+      "offset": 488016,
+      "text": "/proc/fs/mount"
+    },
+    {
+      "offset": 495416,
+      "text": "shell %d<->%d exited with status %ld, signal %d"
+    },
+    {
+      "offset": 497328,
+      "text": "Total number of received Message:%d/%d"
+    },
+    {
+      "offset": 515496,
+      "text": "[crypto:%d]Sign mdtype=%s, type=%d"
+    },
+    {
+      "offset": 515536,
+      "text": "[crypto:%d]mbedtls_pk_sign returned -0x%04x"
+    },
+    {
+      "offset": 515584,
+      "text": "[crypto:%d]Verify mdtype=%s, type=%d"
+    },
+    {
+      "offset": 515624,
+      "text": "[crypto:%d]rsa verify failed returned -0x%04x"
+    },
+    {
+      "offset": 515776,
+      "text": "ext/src/app_verify.c"
+    },
+    {
+      "offset": 516224,
+      "text": "app_verify_info"
+    },
+    {
+      "offset": 516240,
+      "text": "unzGetGlobalInfo64(app_verify_info->zFile, &zGlobalInfo) == UNZ_OK"
+    },
+    {
+      "offset": 516308,
+      "text": "unzGetCurrentFileInfo64(app_verify_info->zFile, &zFileInfo, fileName, sizeof(path) - strlen(path), NULL, 0, NULL, 0) == UNZ_OK"
+    },
+    {
+      "offset": 516468,
+      "text": "unzOpenCurrentFile(app_verify_info->zFile) == UNZ_OK"
+    },
+    {
+      "offset": 516524,
+      "text": "(res = unzReadCurrentFile(app_verify_info->zFile, (voidp)fileData, fileLength)) >= 0"
+    },
+    {
+      "offset": 516692,
+      "text": "read(fd, &app_block.signature_block.length, 4) > 0"
+    },
+    {
+      "offset": 516744,
+      "text": "(app_block.signature_block.data = malloc(app_block.signature_block.length)) != NULL"
+    },
+    {
+      "offset": 516828,
+      "text": "(read(fd, app_block.signature_block.data, app_block.signature_block.length)) > 0"
+    },
+    {
+      "offset": 517112,
+      "text": "(res = mbedtls_pk_verify(&pk, mbedtls_md_get_type(mdinfo), md, mbedtls_md_get_size(mdinfo), signature->data, signature->length)) == 0"
+    },
+    {
+      "offset": 517248,
+      "text": "signature_info.digests_signatures_algorithm_id == signature_info.signatures_algorithm_id"
+    },
+    {
+      "offset": 517384,
+      "text": "app_block_digest_verification(app_verify_info, &signature_info.one_digest) == 0"
+    },
+    {
+      "offset": 517464,
+      "text": "(res = app_unzip(app_verify_info->zFile, app_verify_info->pkg_path)) == 0"
+    },
+    {
+      "offset": 517540,
+      "text": "(res = verify_block_signature(&signature_info.public_key, &signature_info.signed_data, &signature_info.signatures_content))== 0"
+    },
+    {
+      "offset": 517668,
+      "text": "app_verification(app_verify_info) == 0"
+    },
+    {
+      "offset": 517708,
+      "text": "(app_verify_info->fingerprint = malloc(mbedtls_md_get_size(mdinfo))) != NULL"
+    },
+    {
+      "offset": 517824,
+      "text": "app_verify_info = (app_verify_t *)calloc(1, sizeof(app_verify_t))"
+    },
+    {
+      "offset": 517920,
+      "text": "(app_verify_info->zFile = unzOpen64(app_path)) != NULL"
+    },
+    {
+      "offset": 517976,
+      "text": "unzGetGlobalInfo64(app_verify_info->zFile, &app_verify_info->zGlobalInfo) == UNZ_OK"
+    },
+    {
+      "offset": 518060,
+      "text": "app_verify_info->app_path = strdup(app_path)"
+    },
+    {
+      "offset": 518108,
+      "text": "app_verify_info->pkg_path = strdup(pkg_path)"
+    },
+    {
+      "offset": 518360,
+      "text": "EADDRNOTAVAIL"
+    },
+    {
+      "offset": 521284,
+      "text": "signal"
+    },
+    {
+      "offset": 521412,
+      "text": "libuv/src/unix/signal.c"
+    },
+    {
+      "offset": 554080,
+      "text": "**Partition[%s] Total Size:%ld KB Free Size:%ld KB"
+    },
+    {
+      "offset": 559836,
+      "text": "[%s] %s: total count %lu interval %lu cnt %u"
+    },
+    {
+      "offset": 562504,
+      "text": "[%s] %s: total days-count:%d  "
+    },
+    {
+      "offset": 562960,
+      "text": "[%s] %s: total_cnt %u"
+    },
+    {
+      "offset": 563072,
+      "text": "[%s] %s: total cnt:%d  "
+    },
+    {
+      "offset": 563180,
+      "text": "[%s] %s: total cnt:%d "
+    },
+    {
+      "offset": 563592,
+      "text": "[%s] %s: get date %lu,dist.total_cnt:%u"
+    },
+    {
+      "offset": 566280,
+      "text": "/system/app/vela_ota.bin"
+    },
+    {
+      "offset": 567172,
+      "text": "^OTA: start"
+    },
+    {
+      "offset": 567996,
+      "text": "AT^OTA_UPDATE"
+    },
+    {
+      "offset": 580212,
+      "text": "id-kp-codeSigning"
+    },
+    {
+      "offset": 580232,
+      "text": "Code Signing"
+    },
+    {
+      "offset": 580364,
+      "text": "id-kp-OCSPSigning"
+    },
+    {
+      "offset": 580384,
+      "text": "OCSP Signing"
+    },
+    {
+      "offset": 593488,
+      "text": "       Total space allocated from system = %lu"
+    },
+    {
+      "offset": 593632,
+      "text": "       Total allocated space             = %lu"
+    },
+    {
+      "offset": 593680,
+      "text": "       Total non-inuse space             = %lu"
+    },
+    {
+      "offset": 595824,
+      "text": "-m    mount point to be tested e.g. [%s]"
+    },
+    {
+      "offset": 596472,
+      "text": "Total file size: %llu"
+    },
+    {
+      "offset": 596496,
+      "text": "ERROR: Failed to verify files"
+    },
+    {
+      "offset": 606492,
+      "text": "attempt to assign to const variable '%s'"
+    },
+    {
+      "offset": 612912,
+      "text": "too many results to unpack"
+    },
+    {
+      "offset": 614392,
+      "text": "unsigned overflow"
+    },
+    {
+      "offset": 620324,
+      "text": "db_total_records"
+    },
+    {
+      "offset": 624020,
+      "text": "freetype/builds/nuttx/ftsystem.c"
+    },
+    {
+      "offset": 624056,
+      "text": "FREETYPE_PROPERTIES"
+    },
+    {
+      "offset": 627484,
+      "text": "DesignVector"
+    },
+    {
+      "offset": 627528,
+      "text": "BlendDesignPositions"
+    },
+    {
+      "offset": 627552,
+      "text": "BlendDesignMap"
+    },
+    {
+      "offset": 657484,
+      "text": "flip_sign"
+    },
+    {
+      "offset": 722177,
+      "text": "Idotaccent"
+    },
+    {
+      "offset": 722271,
+      "text": "numbersign"
+    },
+    {
+      "offset": 723009,
+      "text": "dotaccent"
+    },
+    {
+      "offset": 724732,
+      "text": "Dotaccentsmall"
+    },
+    {
+      "offset": 728948,
+      "text": "FrameId,localtime(ms), EventTimestamp(ms), accel_x, accel_y, accel_z, total_steps, delta_steps"
+    },
+    {
+      "offset": 735488,
+      "text": "NxpFwDnld  :Signature Mismatch!!"
+    },
+    {
+      "offset": 738368,
+      "text": "NxpFwDnld  :Signature Mismatch Error received!!"
+    },
+    {
+      "offset": 742852,
+      "text": "NxpHal :%s %d size_total = %d"
+    },
+    {
+      "offset": 771128,
+      "text": "No display created yet. No place to assign the new screen"
+    },
+    {
+      "offset": 771692,
+      "text": "cannot rotate a full refreshed display!"
+    },
+    {
+      "offset": 772000,
+      "text": "draw_buf_rotate"
+    },
+    {
+      "offset": 775756,
+      "text": "lvgl/src/extra/libs/freetype/lv_freetype_outline.c"
+    },
+    {
+      "offset": 776000,
+      "text": "LV_FREETYPE_FONT_DSC_HAS_MAGIC_NUM(dsc)"
+    },
+    {
+      "offset": 776280,
+      "text": "lv_freetype_is_outline_font"
+    },
+    {
+      "offset": 776308,
+      "text": "lv_freetype_outline_cache_drop"
+    },
+    {
+      "offset": 776340,
+      "text": "lv_freetype_outline_cache_lookup"
+    },
+    {
+      "offset": 776376,
+      "text": "lv_freetype_outline_get_scale"
+    },
+    {
+      "offset": 776460,
+      "text": "lv_freetype_outline_lookup"
+    },
+    {
+      "offset": 776488,
+      "text": "lv_freetype_outline_context_create"
+    },
+    {
+      "offset": 776524,
+      "text": "lvgl/src/extra/libs/freetype/lv_freetype.c"
+    },
+    {
+      "offset": 776568,
+      "text": "FT_New_Face error(%d)"
+    },
+    {
+      "offset": 776704,
+      "text": "FT_Init_FreeType error(%d)"
+    },
+    {
+      "offset": 776852,
+      "text": "malloc failed for lv_freetype_font_dsc"
+    },
+    {
+      "offset": 776924,
+      "text": "lv_freetype_get_outline_context"
+    },
+    {
+      "offset": 776956,
+      "text": "lv_freetype_lookup_size"
+    },
+    {
+      "offset": 776980,
+      "text": "lv_freetype_font_del"
+    },
+    {
+      "offset": 777004,
+      "text": "freetype_get_glyph_dsc_cb"
+    },
+    {
+      "offset": 777032,
+      "text": "freetype_get_glyph_bitmap_cb"
+    },
+    {
+      "offset": 777064,
+      "text": "lv_freetype_font_create"
+    },
+    {
+      "offset": 777112,
+      "text": "lv_freetype_init"
+    },
+    {
+      "offset": 778228,
+      "text": "invalid signature"
+    },
+    {
+      "offset": 800716,
+      "text": "ext/lvx_font_manager.c"
+    },
+    {
+      "offset": 800740,
+      "text": "g_font_manager != NULL"
+    },
+    {
+      "offset": 800876,
+      "text": "ext/font_manager/font_cache.c"
+    },
+    {
+      "offset": 800908,
+      "text": "malloc failed for font_cache_manager_t"
+    },
+    {
+      "offset": 800964,
+      "text": "font_cache_manager_remove_tail"
+    },
+    {
+      "offset": 800996,
+      "text": "font_cache_manager_set_reuse"
+    },
+    {
+      "offset": 801028,
+      "text": "font_cache_manager_get_reuse"
+    },
+    {
+      "offset": 801060,
+      "text": "font_cache_manager_create"
+    },
+    {
+      "offset": 801088,
+      "text": "ext/font_manager/font_manager.c"
+    },
+    {
+      "offset": 801192,
+      "text": "Freetype font init failed, name: %s, weight: %d, style: %d"
+    },
+    {
+      "offset": 801252,
+      "text": "malloc failed for font_manager_t"
+    },
+    {
+      "offset": 801456,
+      "text": "font_manager_delete_font_family"
+    },
+    {
+      "offset": 801488,
+      "text": "font_manager_create_font_family"
+    },
+    {
+      "offset": 801520,
+      "text": "font_manager_create_font"
+    },
+    {
+      "offset": 801548,
+      "text": "font_manager_set_base_path"
+    },
+    {
+      "offset": 801576,
+      "text": "font_manager_create"
+    },
+    {
+      "offset": 801596,
+      "text": "font_manager_drop_font"
+    },
+    {
+      "offset": 801620,
+      "text": "font_manager_delete_font"
+    },
+    {
+      "offset": 801648,
+      "text": "font_manager_generate_font_file_path"
+    },
+    {
+      "offset": 801688,
+      "text": "font_manager_check_font_file"
+    },
+    {
+      "offset": 801720,
+      "text": "font_manager_create_font_warpper"
+    },
+    {
+      "offset": 801756,
+      "text": "ext/font_manager/font_utils.c"
+    },
+    {
+      "offset": 802984,
+      "text": "ext/font_manager/font_emoji.c"
+    },
+    {
+      "offset": 809872,
+      "text": "freetype_outline_event_cb"
+    },
+    {
+      "offset": 810120,
+      "text": "file: %s signature len = %lu error"
+    },
+    {
+      "offset": 810168,
+      "text": "file: %s signature = 0X%lX error"
+    },
+    {
+      "offset": 811116,
+      "text": "incorrect PNG signature, it's no PNG or corrupted"
+    },
+    {
+      "offset": 817744,
+      "text": "mem_size == CONFIG_LV_IMG_CACHE_DEF_MEM_TOTAL_SIZE"
+    },
+    {
+      "offset": 822308,
+      "text": "dotAll"
+    },
+    {
+      "offset": 825136,
+      "text": "invalid assignment left-hand side"
+    },
+    {
+      "offset": 827068,
+      "text": "assignment rest property must be last"
+    },
+    {
+      "offset": 827216,
+      "text": "invalid assignment syntax"
+    },
+    {
+      "offset": 831672,
+      "text": "assign"
+    },
+    {
+      "offset": 863319,
+      "text": "<Cn,Unassigned"
+    },
+    {
+      "offset": 874674,
+      "text": "Quotation_Mark,QMark"
+    },
+    {
+      "offset": 875094,
+      "text": "Assigned"
+    },
+    {
+      "offset": 878308,
+      "text": "SignWriting,Sgnw"
+    },
+    {
+      "offset": 905364,
+      "text": "[%s] %s: on_signal:PG_SIGNAL_LANGUAGE_CHANGE:status:%d"
+    },
+    {
+      "offset": 905552,
+      "text": "on_signal"
+    },
+    {
+      "offset": 922628,
+      "text": "on_signal"
+    },
+    {
+      "offset": 931760,
+      "text": "on_signal"
+    },
+    {
+      "offset": 938448,
+      "text": "on_signal"
+    },
+    {
+      "offset": 940496,
+      "text": "on_signal"
+    },
+    {
+      "offset": 942568,
+      "text": "on_signal"
+    },
+    {
+      "offset": 945616,
+      "text": "focus_total_label"
+    },
+    {
+      "offset": 945636,
+      "text": "focus_total.tomatotimer"
+    },
+    {
+      "offset": 945660,
+      "text": "focus_total_time_label"
+    },
+    {
+      "offset": 945696,
+      "text": "rest_total_label"
+    },
+    {
+      "offset": 945716,
+      "text": "rest_total.tomatotimer"
+    },
+    {
+      "offset": 945740,
+      "text": "rest_total_time_label"
+    },
+    {
+      "offset": 946500,
+      "text": "[%s] %s: WRITE mode:%d, focus_time_total:%lu, rest_time_total:%lu, timestamp:%s"
+    },
+    {
+      "offset": 947160,
+      "text": "focus_total_pause.tomatotimer"
+    },
+    {
+      "offset": 947212,
+      "text": "rest_total_pause.tomatotimer"
+    },
+    {
+      "offset": 952064,
+      "text": "[%s] %s: Signal,home_language_change,active_id:%d."
+    },
+    {
+      "offset": 953716,
+      "text": "on_signal"
+    },
+    {
+      "offset": 969652,
+      "text": "lb_total"
+    },
+    {
+      "offset": 970516,
+      "text": "noti_reply_sms_total_num_key"
+    },
+    {
+      "offset": 970748,
+      "text": "[%s] %s: total_num too large "
+    },
+    {
+      "offset": 971104,
+      "text": "[%s] %s: total_num=%d"
+    },
+    {
+      "offset": 971188,
+      "text": "[%s] %s: lvx_get_notification_reply_sms_list id num =total_num=%d  done "
+    },
+    {
+      "offset": 981644,
+      "text": "[%s] %s: run ota retoot"
+    },
+    {
+      "offset": 981672,
+      "text": "ota_main"
+    },
+    {
+      "offset": 981720,
+      "text": "[%s] %s: ota_status_handle, fail, %s"
+    },
+    {
+      "offset": 981760,
+      "text": "receiving_fail.ota"
+    },
+    {
+      "offset": 981780,
+      "text": "retry.ota"
+    },
+    {
+      "offset": 981792,
+      "text": "[%s] %s: ota_status_handle, success"
+    },
+    {
+      "offset": 981832,
+      "text": "receiving_success.ota"
+    },
+    {
+      "offset": 981856,
+      "text": "system_reboot.ota"
+    },
+    {
+      "offset": 981876,
+      "text": "[%s] %s: force upgrade ota cb."
+    },
+    {
+      "offset": 981908,
+      "text": "ota/page_main.c"
+    },
+    {
+      "offset": 981980,
+      "text": "[%s] %s: ota fail"
+    },
+    {
+      "offset": 982000,
+      "text": "ota_progress_current"
+    },
+    {
+      "offset": 982064,
+      "text": "receiving.ota"
+    },
+    {
+      "offset": 982080,
+      "text": "[%s] %s: ota ing: %lu/%lu, ---> %lu%%"
+    },
+    {
+      "offset": 982120,
+      "text": "[%s] %s: ota end: %lu/%lu, ---> %lu%%"
+    },
+    {
+      "offset": 982176,
+      "text": "[%s] %s: rename ota file from %s to %s start"
+    },
+    {
+      "offset": 982224,
+      "text": "/data/ota/b621_ota.bin"
+    },
+    {
+      "offset": 982248,
+      "text": "/data/ota/"
+    },
+    {
+      "offset": 982288,
+      "text": "[%s] %s: rename ota file from %s to %s rename_ret:%d dir_ret:%d done"
+    },
+    {
+      "offset": 982360,
+      "text": "[%s] %s: ota fail"
+    },
+    {
+      "offset": 982380,
+      "text": "know.ota"
+    },
+    {
+      "offset": 982392,
+      "text": "[%s] %s: unknown ota status"
+    },
+    {
+      "offset": 982424,
+      "text": "[%s] %s: file_type:%d,jump_ota_page:%d"
+    },
+    {
+      "offset": 982556,
+      "text": "[%s] %s: Respond with prepare ota."
+    },
+    {
+      "offset": 982592,
+      "text": "[%s] %s: ota_type:%d"
+    },
+    {
+      "offset": 982616,
+      "text": "%s/silent_ota/%s"
+    },
+    {
+      "offset": 982712,
+      "text": "%s/silent_ota/"
+    },
+    {
+      "offset": 982728,
+      "text": "[%s] %s: Prepare ota cb"
+    },
+    {
+      "offset": 982756,
+      "text": "prepare_ota_cb"
+    },
+    {
+      "offset": 982792,
+      "text": "ota_mass_data_page_handle"
+    },
+    {
+      "offset": 982820,
+      "text": "ota_status_handle"
+    },
+    {
+      "offset": 982840,
+      "text": "ota_file_rename"
+    },
+    {
+      "offset": 982856,
+      "text": "ota_reboot_device_timer_cb"
+    },
+    {
+      "offset": 982884,
+      "text": "clear_ota_page_context"
+    },
+    {
+      "offset": 982908,
+      "text": "ota_upgrade_fail_cb"
+    },
+    {
+      "offset": 982928,
+      "text": "ota_timer_cb"
+    },
+    {
+      "offset": 983020,
+      "text": "reminder.ota"
+    },
+    {
+      "offset": 983060,
+      "text": "ready.ota"
+    },
+    {
+      "offset": 983072,
+      "text": "newest.ota"
+    },
+    {
+      "offset": 983084,
+      "text": "S:/system/image/notifications/otaupdata.bin"
+    },
+    {
+      "offset": 983128,
+      "text": "S:/system/image/ota/reminder.bin"
+    },
+    {
+      "offset": 983196,
+      "text": "[%s] %s: ota on create start"
+    },
+    {
+      "offset": 983228,
+      "text": "[%s] %s: ota on create fail"
+    },
+    {
+      "offset": 983260,
+      "text": "S:/system/image/ota/updating.bin"
+    },
+    {
+      "offset": 983296,
+      "text": "upgrading.ota"
+    },
+    {
+      "offset": 983344,
+      "text": "on_reminder_silent_ota_destroy"
+    },
+    {
+      "offset": 983428,
+      "text": "persist.ota_done"
+    },
+    {
+      "offset": 983448,
+      "text": "[%s] %s: ## ota_done:%d"
+    },
+    {
+      "offset": 983624,
+      "text": "[%s] %s: ## find ota packet, file is %s"
+    },
+    {
+      "offset": 983692,
+      "text": "[%s] %s: ## ota_mkdir_err is %d->%s"
+    },
+    {
+      "offset": 983732,
+      "text": "[%s] %s: ## silent_ota_file_rename_err is %d->%s"
+    },
+    {
+      "offset": 983784,
+      "text": "ota_silent"
+    },
+    {
+      "offset": 983796,
+      "text": "[%s] %s: ## delete alarm for silent ota"
+    },
+    {
+      "offset": 983840,
+      "text": "[%s] %s: ## silent ota is exist"
+    },
+    {
+      "offset": 983876,
+      "text": "[%s] %s: ## silent ota is not exist"
+    },
+    {
+      "offset": 984356,
+      "text": "## start alarm to ready for silent ota"
+    },
+    {
+      "offset": 984396,
+      "text": "## restart alarm for silent ota"
+    },
+    {
+      "offset": 984640,
+      "text": "[%s] %s: silent ota and wrist is off again, nothing todo"
+    },
+    {
+      "offset": 984700,
+      "text": "[%s] %s: ## receive silent ota data"
+    },
+    {
+      "offset": 984780,
+      "text": "[%s] %s: silent ota ing, don't check again"
+    },
+    {
+      "offset": 985160,
+      "text": "[%s] %s: ## %s is exist, try to find ota data"
+    },
+    {
+      "offset": 985564,
+      "text": "receive_silent_ota_mass_data"
+    },
+    {
+      "offset": 985752,
+      "text": "silent_ota_condition_check"
+    },
+    {
+      "offset": 985780,
+      "text": "silent_ota_file_is_exist"
+    },
+    {
+      "offset": 985824,
+      "text": "silent_ota_data_cb"
+    },
+    {
+      "offset": 986216,
+      "text": "verify ok!"
+    },
+    {
+      "offset": 986228,
+      "text": "verify start..."
+    },
+    {
+      "offset": 1015588,
+      "text": "alarm_total_num_key"
+    },
+    {
+      "offset": 1015972,
+      "text": "[%s] %s: disable->unsubscribe lgtslp & assign null!!!"
+    },
+    {
+      "offset": 1016788,
+      "text": "[%s] %s: close all once:%d,total:%d"
+    },
+    {
+      "offset": 1017912,
+      "text": "[%s] %s: old total num:%d, add->alarm:%02d:%02d,enable:%d,only:%d,reprules:%d,times:%d,intell:%d"
+    },
+    {
+      "offset": 1027104,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1030888,
+      "text": "[%s] %s: packet total len is zero."
+    },
+    {
+      "offset": 1034360,
+      "text": "[%s] %s: pgsignal: %d"
+    },
+    {
+      "offset": 1034812,
+      "text": "[%s] %s: unsupported signal: %d"
+    },
+    {
+      "offset": 1035112,
+      "text": "quickapp_on_signal"
+    },
+    {
+      "offset": 1035304,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1040500,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1052396,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1053312,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1057032,
+      "text": "[%s] %s: ota_state:%d,ota_grade_state:%d"
+    },
+    {
+      "offset": 1057104,
+      "text": "[%s] %s: ota_nothing"
+    },
+    {
+      "offset": 1057248,
+      "text": "[%s] %s: ota_err"
+    },
+    {
+      "offset": 1059756,
+      "text": "[%s] %s: enter signal:%d"
+    },
+    {
+      "offset": 1060156,
+      "text": "pair_sign.setupwizard"
+    },
+    {
+      "offset": 1060216,
+      "text": "up_sign.setupwizard"
+    },
+    {
+      "offset": 1060292,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1060851,
+      "text": "<app_signal"
+    },
+    {
+      "offset": 1061203,
+      "text": "<app_signal"
+    },
+    {
+      "offset": 1062472,
+      "text": "warmup_total_body.sport"
+    },
+    {
+      "offset": 1062604,
+      "text": "stretch_total_body.sport"
+    },
+    {
+      "offset": 1064704,
+      "text": "total_rowing_times.sport"
+    },
+    {
+      "offset": 1064768,
+      "text": "total_stokes.sport"
+    },
+    {
+      "offset": 1066588,
+      "text": "time_rest_total.sport"
+    },
+    {
+      "offset": 1066644,
+      "text": "time_total.sport"
+    },
+    {
+      "offset": 1070980,
+      "text": "[%s] %s: stop sport by ota"
+    },
+    {
+      "offset": 1071636,
+      "text": "start_ota_cb"
+    },
+    {
+      "offset": 1082856,
+      "text": "[%s] %s: gps signal loss."
+    },
+    {
+      "offset": 1082884,
+      "text": "[%s] %s: gps signal recovery."
+    },
+    {
+      "offset": 1086627,
+      "text": "<[%s] %s: id over range %lu total %lu"
+    },
+    {
+      "offset": 1090012,
+      "text": "[%s] %s: index %ld over range, total %ld!"
+    },
+    {
+      "offset": 1090092,
+      "text": "[%s] %s: i %ld over range, total %ld!"
+    },
+    {
+      "offset": 1090256,
+      "text": "[%s] %s: +++++total_mileage_manual %lu"
+    },
+    {
+      "offset": 1090296,
+      "text": "[%s] %s: +++++total_mileage %lu"
+    },
+    {
+      "offset": 1090328,
+      "text": "[%s] %s: +++++total_time %lu"
+    },
+    {
+      "offset": 1090448,
+      "text": "[%s] %s: +++++total_step_count %lu"
+    },
+    {
+      "offset": 1092540,
+      "text": "S:/system/image/sport_reminder/gps_signal_weak.rle"
+    },
+    {
+      "offset": 1093456,
+      "text": "satellite_signal_weakness.sport"
+    },
+    {
+      "offset": 1122476,
+      "text": "[%s] %s: id:%s sign_time:%lu"
+    },
+    {
+      "offset": 1126164,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1130756,
+      "text": "verification_info.sign"
+    },
+    {
+      "offset": 1130780,
+      "text": "sign_time"
+    },
+    {
+      "offset": 1130895,
+      "text": " sign_time:%lu"
+    },
+    {
+      "offset": 1130976,
+      "text": "[%s] %s: sign:%s"
+    },
+    {
+      "offset": 1131176,
+      "text": "[%s] %s: id/sign time failed"
+    },
+    {
+      "offset": 1131208,
+      "text": "[%s] %s: id/sign time %s/%lu"
+    },
+    {
+      "offset": 1131240,
+      "text": "[%s] %s: sign_time:%lu"
+    },
+    {
+      "offset": 1131380,
+      "text": "[%s] %s: id:%s sign_time_temp:%lu"
+    },
+    {
+      "offset": 1131420,
+      "text": "[%s] %s: verify trial auth sign"
+    },
+    {
+      "offset": 1131456,
+      "text": "[%s] %s: trial No auth info and sign"
+    },
+    {
+      "offset": 1131496,
+      "text": "[%s] %s: verify auth sign"
+    },
+    {
+      "offset": 1131524,
+      "text": "[%s] %s: No auth info and sign"
+    },
+    {
+      "offset": 1132212,
+      "text": "[%s] %s: deal_verify_info"
+    },
+    {
+      "offset": 1132528,
+      "text": "[%s] %s: verify failed ret %d!"
+    },
+    {
+      "offset": 1132560,
+      "text": "[%s] %s: verify success ret %d!"
+    },
+    {
+      "offset": 1133272,
+      "text": "deal_verify_info"
+    },
+    {
+      "offset": 1134704,
+      "text": "[%s] %s: on_signal delay_view_update_flag=%d"
+    },
+    {
+      "offset": 1134816,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1145316,
+      "text": "[%s] %s: [app]womenhealth on_signal signal:%d"
+    },
+    {
+      "offset": 1145384,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1145796,
+      "text": "[%s] %s: [app]womenhealth/nots on_signal signal:%d"
+    },
+    {
+      "offset": 1146080,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1162528,
+      "text": "[%s] %s: app page_main on_signal signal: %d"
+    },
+    {
+      "offset": 1163688,
+      "text": "[%s] %s: summary idx:%d,total:%dfall:%llu,wake:%llu,wake:%d,light:%d,rem:%d,deep:%d,wake_count:%u,has_rem:%u,has_stage:%u,stage_state:%u "
+    },
+    {
+      "offset": 1165220,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1165796,
+      "text": "[%s] %s: total_time is zero"
+    },
+    {
+      "offset": 1180556,
+      "text": "[%s] %s: on_signal %d"
+    },
+    {
+      "offset": 1180660,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1185636,
+      "text": "[%s] %s: card_num is %d  total number is %d id is %d "
+    },
+    {
+      "offset": 1185692,
+      "text": "[%s] %s: rf_open_flag=%d, cardnumtotal = %d"
+    },
+    {
+      "offset": 1185756,
+      "text": "[%s] %s: cb cardnumtotal = %d"
+    },
+    {
+      "offset": 1187012,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1187848,
+      "text": "[%s] %s:  card timer total_num=%d"
+    },
+    {
+      "offset": 1195792,
+      "text": "cardnumtotal"
+    },
+    {
+      "offset": 1195896,
+      "text": "item_totalnum"
+    },
+    {
+      "offset": 1196116,
+      "text": "[%s] %s: nfc cardnumtotal:%d"
+    },
+    {
+      "offset": 1199556,
+      "text": "[%s] %s: amount_file = %d,amount_apdu = %d abs = %d!"
+    },
+    {
+      "offset": 1200504,
+      "text": "card_info.tlv_hci_rule[j].trade_amount_tags"
+    },
+    {
+      "offset": 1200744,
+      "text": "[%s] %s: tlv_hci_rule.trade_amount_tags_count %d"
+    },
+    {
+      "offset": 1200796,
+      "text": "card_info.tlv_hci_rule[j].trade_amount_tags[k]"
+    },
+    {
+      "offset": 1200844,
+      "text": "[%s] %s: card_info.tlv_hci_rule.trade_amount_tags %s"
+    },
+    {
+      "offset": 1200900,
+      "text": "[%s] %s: tlv_hci_rule.has_trade_amount_offset %d"
+    },
+    {
+      "offset": 1200952,
+      "text": "[%s] %s: tlv_hci_rule.trade_amount_offset 0x%08lx"
+    },
+    {
+      "offset": 1201444,
+      "text": "[%s] %s: %s total_cardnums = %d"
+    },
+    {
+      "offset": 1204412,
+      "text": "[%s] %s: cardnumtotal = %d"
+    },
+    {
+      "offset": 1205192,
+      "text": "[%s] %s: del after,total_cardnums = %d"
+    },
+    {
+      "offset": 1205272,
+      "text": "[%s] %s: del before,total_cardnums = %d"
+    },
+    {
+      "offset": 1207960,
+      "text": "[%s] %s: hci_tlv->tlv_hci_rule.trade_amount_tags %s"
+    },
+    {
+      "offset": 1208340,
+      "text": "nfc_cjson_get_cardnum(&cardnumtotal)"
+    },
+    {
+      "offset": 1208380,
+      "text": "[%s] %s: cardnumtotal = %d"
+    },
+    {
+      "offset": 1212932,
+      "text": "by://watch.sportmode/mountain_climbing"
+    },
+    {
+      "offset": 1221876,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1223488,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1225408,
+      "text": "todo_total_num_key"
+    },
+    {
+      "offset": 1225952,
+      "text": "[%s] %s: total_num:%d"
+    },
+    {
+      "offset": 1226120,
+      "text": "[%s] %s: total_num:%d,is_miui:%d."
+    },
+    {
+      "offset": 1231624,
+      "text": "[%s] %s: ##^Mem,total_num:%d,list_count:%d,alloc_sub_count:%d,free_sub_count:%d"
+    },
+    {
+      "offset": 1236396,
+      "text": "on_signal"
+    },
+    {
+      "offset": 1243363,
+      "text": "<worldclock_total_num_key"
+    },
+    {
+      "offset": 1244528,
+      "text": "tp_sign.check_tool"
+    },
+    {
+      "offset": 1244828,
+      "text": "motor_sign.check_tool"
+    },
+    {
+      "offset": 1245024,
+      "text": "lcd_sign.check_tool"
+    },
+    {
+      "offset": 1245244,
+      "text": "gnss_sign.check_tool"
+    },
+    {
+      "offset": 1245968,
+      "text": "light_test_sign.check_tool"
+    },
+    {
+      "offset": 1247240,
+      "text": "key_sign.check_tool"
+    },
+    {
+      "offset": 1247396,
+      "text": "upload_sign.check_tool"
+    },
+    {
+      "offset": 1247568,
+      "text": "exit_sign.check_tool"
+    },
+    {
+      "offset": 1249200,
+      "text": "record_sign.check_tool"
+    },
+    {
+      "offset": 1249884,
+      "text": "knob_sign.check_tool"
+    },
+    {
+      "offset": 1251212,
+      "text": "nfc_sign.check_tool"
+    },
+    {
+      "offset": 1252304,
+      "text": "[%s] %s: ### g_tmp_wave alloc_size : [%u], sizeof(rotary_wave_param_t) = [%u], sizeof(struct rotary_wave_s) = [%u]"
+    },
+    {
+      "offset": 1257036,
+      "text": "[%s] %s: ota type 0x%02x, status %d, len %lu / %lu "
+    },
+    {
+      "offset": 1268580,
+      "text": "%s: WARNING:  Not a (regular) file on a mounted file system."
+    },
+    {
+      "offset": 1270508,
+      "text": "mount/fs_mount.c"
+    },
+    {
+      "offset": 1270784,
+      "text": "%s: ERROR: Filesystem does not support bind"
+    },
+    {
+      "offset": 1270892,
+      "text": "nx_mount"
+    },
+    {
+      "offset": 1270960,
+      "text": "mount/fs_umount2.c"
+    },
+    {
+      "offset": 1270980,
+      "text": "mount/fs_foreachmountpoint.c"
+    },
+    {
+      "offset": 1271012,
+      "text": "mount/fs_procfs_mount.c"
+    },
+    {
+      "offset": 1271036,
+      "text": "  Filesystem    Size      Used  Available Mounted on"
+    },
+    {
+      "offset": 1271148,
+      "text": "  Size     Blocks       Used   Available Mounted on"
+    },
+    {
+      "offset": 1271236,
+      "text": "fs/mount"
+    },
+    {
+      "offset": 1271348,
+      "text": "mount_open"
+    },
+    {
+      "offset": 1271360,
+      "text": "mount_dup"
+    },
+    {
+      "offset": 1271544,
+      "text": "%s: ERROR: Failed to allocate mountpoint structure"
+    },
+    {
+      "offset": 1271684,
+      "text": "%s: ERROR: romfs_checkmount failed: %d"
+    },
+    {
+      "offset": 1271724,
+      "text": "%s: ERROR: omfs_checkmount failed: %d"
+    },
+    {
+      "offset": 1272904,
+      "text": "partitions"
+    },
+    {
+      "offset": 1274156,
+      "text": "Waiting,Signal"
+    },
+    {
+      "offset": 1275156,
+      "text": "ntotal"
+    },
+    {
+      "offset": 1281792,
+      "text": "yaffs: device already mounted"
+    },
+    {
+      "offset": 1283748,
+      "text": "yaffs: Verifying object header tags %p obj %p oh %p"
+    },
+    {
+      "offset": 1284168,
+      "text": "yaffs/yaffs/yaffs_verify.c"
+    },
+    {
+      "offset": 1284328,
+      "text": "yaffs: No object to verify"
+    },
+    {
+      "offset": 1285288,
+      "text": "yaffs: yaffs: Mounting %s"
+    },
+    {
+      "offset": 1288080,
+      "text": "rotary motor register fail"
+    },
+    {
+      "offset": 1348952,
+      "text": "bes_nand_flash_partition_init"
+    },
+    {
+      "offset": 1349251,
+      "text": "mount -t romfs /dev/loop0 /mnt/zoneinfo"
+    },
+    {
+      "offset": 1349455,
+      "text": "mount -t procfs \"/proc\""
+    },
+    {
+      "offset": 1349479,
+      "text": "mount -t tmpfs /tmp"
+    },
+    {
+      "offset": 1349499,
+      "text": "mount -t yaffs -o ro /dev/nand_system /system"
+    },
+    {
+      "offset": 1349545,
+      "text": "mount -t yaffs -o autoformat /dev/nand_data /data"
+    },
+    {
+      "offset": 1349674,
+      "text": "mount -t rpmsgfs -o cpu=sensor,fs=/proc /mnt/sensor"
+    },
+    {
+      "offset": 1367244,
+      "text": "signed char"
+    },
+    {
+      "offset": 1367296,
+      "text": "unsigned char"
+    },
+    {
+      "offset": 1367312,
+      "text": "unsigned int"
+    },
+    {
+      "offset": 1367328,
+      "text": "unsigned"
+    },
+    {
+      "offset": 1367340,
+      "text": "unsigned long"
+    },
+    {
+      "offset": 1367368,
+      "text": "unsigned __int128"
+    },
+    {
+      "offset": 1367388,
+      "text": "unsigned short"
+    },
+    {
+      "offset": 1367432,
+      "text": "unsigned long long"
+    },
+    {
+      "offset": 1370159,
+      "text": "osSignalWait"
+    },
+    {
+      "offset": 1370993,
+      "text": "nandflash_get_size"
+    },
+    {
+      "offset": 1373615,
+      "text": "System pool in shortage! To allocate size %d but free size %d."
+    },
+    {
+      "offset": 1380783,
+      "text": "Pkt Total Received [%d]"
+    },
+    {
+      "offset": 1406840,
+      "text": "spi trig tx_onoff_total_num>6"
+    },
+    {
+      "offset": 1406870,
+      "text": "(tx_onoff_total_num <= 6)"
+    },
+    {
+      "offset": 1420680,
+      "text": "Wrong FLASH_SIZE defined in target.mk!"
+    },
+    {
+      "offset": 1420719,
+      "text": "FLASH_SIZE is defined as 0x%x while the actual chip flash size is 0x%x!"
+    },
+    {
+      "offset": 1420791,
+      "text": "Please change the FLASH_SIZE in common.mk to 0x%x to enable the OTA feature."
+    },
+    {
+      "offset": 1430164,
+      "text": "UV_EADDRNOTAVAIL"
+    },
+    {
+      "offset": 1436372,
+      "text": "designWidth"
+    },
+    {
+      "offset": 1440376,
+      "text": "crypto.sign invalid parameter type"
+    },
+    {
+      "offset": 1440412,
+      "text": "crypto.sign invalid parameter path"
+    },
+    {
+      "offset": 1440448,
+      "text": "crypto.sign invalid parameter pkg"
+    },
+    {
+      "offset": 1440484,
+      "text": "crypto.sign convert to absolute path failed"
+    },
+    {
+      "offset": 1440528,
+      "text": "crypto.sign invalid parameter md"
+    },
+    {
+      "offset": 1440564,
+      "text": "crypto.sign invalid parameter key"
+    },
+    {
+      "offset": 1440600,
+      "text": "crypto.verify base64 failed"
+    },
+    {
+      "offset": 1440632,
+      "text": "crypto.sign invalid parameter text"
+    },
+    {
+      "offset": 1440668,
+      "text": "crypto.sign invalid parameter signature"
+    },
+    {
+      "offset": 1440708,
+      "text": "crypto.sign invalid parameter uri"
+    },
+    {
+      "offset": 1440744,
+      "text": "crypto.sign convert to absoluate path failed"
+    },
+    {
+      "offset": 1440792,
+      "text": "crypto.sign base64 failed"
+    },
+    {
+      "offset": 1441440,
+      "text": "rsa_sign"
+    },
+    {
+      "offset": 1441452,
+      "text": "rsa_sign_file"
+    },
+    {
+      "offset": 1441468,
+      "text": "rsa_verify"
+    },
+    {
+      "offset": 1441480,
+      "text": "rsa_verify_file"
+    },
+    {
+      "offset": 1441900,
+      "text": "could not get totalstorage with statfs"
+    },
+    {
+      "offset": 1442124,
+      "text": "gettotalstorage"
+    },
+    {
+      "offset": 1443176,
+      "text": "[AIOTJS] [%s:%d] exchange must provide the package and sign when scope is application"
+    },
+    {
+      "offset": 1443284,
+      "text": "[AIOTJS] [%s:%d] exchange vendor or global scope not support package and sign"
+    },
+    {
+      "offset": 1449592,
+      "text": "Total duration ret %d"
+    },
+    {
+      "offset": 1449616,
+      "text": "Total duration %d ms"
+    },
+    {
+      "offset": 1451853,
+      "text": "AbortSignal(defineEventAttribute"
+    },
+    {
+      "offset": 1451886,
+      "text": "EventTarget\"createAbortSignal"
+    },
+    {
+      "offset": 1451916,
+      "text": "abortSignal"
+    },
+    {
+      "offset": 1451941,
+      "text": "signals"
+    },
+    {
+      "offset": 1451949,
+      "text": "getSignal"
+    },
+    {
+      "offset": 1451985,
+      "text": "signalTAbortSignal cannot be constructed directlynExpected 'this' to be an 'AbortSignal' object, but got "
+    },
+    {
+      "offset": 1453450,
+      "text": "signals"
+    },
+    {
+      "offset": 1453557,
+      "text": "signal"
+    },
+    {
+      "offset": 1455488,
+      "text": "AbortSignal"
+    },
+    {
+      "offset": 1475305,
+      "text": "assign"
+    },
+    {
+      "offset": 1480131,
+      "text": "getTotalStorage&getAvailableStorageZfailed to obtain the whole device information"
+    },
+    {
+      "offset": 1480312,
+      "text": "gettotalstorageFfailed to obtain the device storage"
+    },
+    {
+      "offset": 1480364,
+      "text": "totalStorage&getavailablestorageZfailed to obtain the device available storage availableStorage"
+    },
+    {
+      "offset": 1481075,
+      "text": "verify"
+    },
+    {
+      "offset": 1481207,
+      "text": "rsa_signParguments hashType  text  key are needed"
+    },
+    {
+      "offset": 1481257,
+      "text": "signature"
+    },
+    {
+      "offset": 1481267,
+      "text": "rsa_verifyfarguments hashType  signature  text  key are neededFarguments hashtype  text are needed.argument text is needed"
+    },
+    {
+      "offset": 1484891,
+      "text": "assignParams(clearTimeoutHandlers*clearIntervalHandlers'm"
+    },
+    {
+      "offset": 1584204,
+      "text": "[AIOTJS] [%s:%d] %s: total cost: %lldms"
+    },
+    {
+      "offset": 1586020,
+      "text": "[AIOTJS] [%s:%d] %s: app_verify_init failed !"
+    },
+    {
+      "offset": 1586308,
+      "text": "[AIOTJS] [%s:%d] app_verify_unzip failed: %d"
+    },
+    {
+      "offset": 1586356,
+      "text": "[AIOTJS] [%s:%d] app_verify_unzip success."
+    },
+    {
+      "offset": 1591812,
+      "text": "[AIOTJS] [%s:%d] Failed to process notify signal - page is null"
+    },
+    {
+      "offset": 1594040,
+      "text": "scrollamount"
+    },
+    {
+      "offset": 1595452,
+      "text": "rotate"
+    },
+    {
+      "offset": 1595728,
+      "text": "totalAngle"
+    },
+    {
+      "offset": 1625924,
+      "text": "total-angle"
+    },
+    {
+      "offset": 1628984,
+      "text": "rotateX"
+    },
+    {
+      "offset": 1628992,
+      "text": "rotateY"
+    },
+    {
+      "offset": 1631244,
+      "text": "gui_set_design_resolution"
+    },
+    {
+      "offset": 1631296,
+      "text": "setDesignResolution"
+    },
+    {
+      "offset": 1635512,
+      "text": "transform: rotateX is not supported"
+    },
+    {
+      "offset": 1635548,
+      "text": "transform: rotateY is not supported"
+    },
+    {
+      "offset": 1650396,
+      "text": "[%s] %s: succeeded to verify"
+    },
+    {
+      "offset": 1650468,
+      "text": "pin_verify_failed_lock_device"
+    },
+    {
+      "offset": 1650500,
+      "text": "[%s] %s: failed to verify, failed count=%d"
+    },
+    {
+      "offset": 1650544,
+      "text": "[%s] %s: failed to verify, need wait %d second"
+    },
+    {
+      "offset": 1651424,
+      "text": "lockscreen_manager_verify_pin"
+    },
+    {
+      "offset": 1662900,
+      "text": "[%s] %s: play next, total %d url %s, data %d-%d"
+    },
+    {
+      "offset": 1672172,
+      "text": "[%s] %s: verify reason failed!"
+    },
+    {
+      "offset": 1675020,
+      "text": "/data/ota.zip"
+    },
+    {
+      "offset": 1675036,
+      "text": "[%s] %s: ota.zip exist, unlink it"
+    },
+    {
+      "offset": 1690036,
+      "text": "[%s] %s: wrong parameters info %p sign %p!"
+    },
+    {
+      "offset": 1690120,
+      "text": "[%s] %s: failed to decode sign base64 %s!"
+    },
+    {
+      "offset": 1690656,
+      "text": "[%s] %s: verify failed %d"
+    },
+    {
+      "offset": 1690684,
+      "text": "[%s] %s: failed to verify sign!"
+    },
+    {
+      "offset": 1690752,
+      "text": "[%s] %s: wrong sign_time"
+    },
+    {
+      "offset": 1691228,
+      "text": "[%s] %s: verify some device info successfully "
+    },
+    {
+      "offset": 1691276,
+      "text": "[%s] %s: verify signature successfully, auth info %s sign %s "
+    },
+    {
+      "offset": 1691584,
+      "text": "[%s] %s: calculate sha256 sum for total length %lu %.2f KB %.2f MB cost %lu ms"
+    },
+    {
+      "offset": 1691764,
+      "text": "[%s] %s: verify wf successfully."
+    },
+    {
+      "offset": 1691924,
+      "text": "watchface_manager_verify_file"
+    },
+    {
+      "offset": 1691956,
+      "text": "verify_secret_id"
+    },
+    {
+      "offset": 1691992,
+      "text": "auth_info_parse_verify"
+    },
+    {
+      "offset": 1692016,
+      "text": "rsa_verify"
+    },
+    {
+      "offset": 1692028,
+      "text": "sign_verity"
+    },
+    {
+      "offset": 1692040,
+      "text": "watchface_manager_verify_auth_info_sign"
+    },
+    {
+      "offset": 1707508,
+      "text": "[%s] %s: ota_status_get is busy"
+    },
+    {
+      "offset": 1707544,
+      "text": "[%s] %s: ota_status_get is idle"
+    },
+    {
+      "offset": 1709056,
+      "text": "reminder_on_ota"
+    },
+    {
+      "offset": 1727968,
+      "text": "invalid rotation value"
+    },
+    {
+      "offset": 1734108,
+      "text": "set_rotation"
+    },
+    {
+      "offset": 1774843,
+      "text": "wxcodepay error wxcodepay_verify_context failed"
+    },
+    {
+      "offset": 1776174,
+      "text": "sm2 sign argument priKey length error.  %d %d %s "
+    },
+    {
+      "offset": 1776267,
+      "text": "sm2 sign error ! ret = %d!"
+    },
+    {
+      "offset": 1785626,
+      "text": "wxcodepay error wxcodepay_verify_seed seed invalid"
+    },
+    {
+      "offset": 1785678,
+      "text": "wxcodepay error wxcodepay_verify_seed seed_length invalid"
+    },
+    {
+      "offset": 1785737,
+      "text": "wxcodepay error wxcodepay_verify_context failed appid_len:%d, openid_len:%d, nick_len:%d, logid_len:%d, verify_seed:%d"
+    },
+    {
+      "offset": 1785857,
+      "text": "wxcodepay error wxcodepay_verify_context failed bind_token_len=0"
+    },
+    {
+      "offset": 1787348,
+      "text": "%d:[OTP][%s] %s %s[%d]:\"sign param error[%d]\""
+    },
+    {
+      "offset": 1787396,
+      "text": "%d:[OTP][%s] %s %s[%d]:\"sign param error\""
+    },
+    {
+      "offset": 1787440,
+      "text": "%d:[OTP][%s] %s %s[%d]:\"sign buffer is too short\""
+    },
+    {
+      "offset": 1787500,
+      "text": "%d:[OTP][%s] %s %s[%d]:\"len_signature: %d\""
+    },
+    {
+      "offset": 1787544,
+      "text": "%d:[OTP][%s] %s %s[%d]:\"verify param error\""
+    },
+    {
+      "offset": 6824336,
+      "text": "FLASH_SIZE=0x800000"
+    },
+    {
+      "offset": 6824356,
+      "text": "OTA_CODE_OFFSET=0x100000"
+    }
+  ],
+  "bl": [
+    {
+      "offset": 36971,
+      "text": "hal_norflash_get_size"
+    },
+    {
+      "offset": 47931,
+      "text": "group/group_signal.c"
+    },
+    {
+      "offset": 49935,
+      "text": "signal/sig_initialize.c"
+    },
+    {
+      "offset": 49959,
+      "text": "signal/sig_action.c"
+    },
+    {
+      "offset": 49979,
+      "text": "signal/sig_pending.c"
+    },
+    {
+      "offset": 50000,
+      "text": "signal/sig_timedwait.c"
+    },
+    {
+      "offset": 50023,
+      "text": "signal/sig_removependingsignal.c"
+    },
+    {
+      "offset": 50056,
+      "text": "signal/sig_notification.c"
+    },
+    {
+      "offset": 50082,
+      "text": "signal/sig_dispatch.c"
+    },
+    {
+      "offset": 51724,
+      "text": "mtd/mtd_partition.c"
+    },
+    {
+      "offset": 51744,
+      "text": "%s: ERROR: Read beyond the end of the partition"
+    },
+    {
+      "offset": 51793,
+      "text": "%s: ERROR: Write beyond the end of the partition"
+    },
+    {
+      "offset": 51843,
+      "text": "%s: ERROR: Erase beyond the end of the partition"
+    },
+    {
+      "offset": 52065,
+      "text": "%s: ERROR: Failed to allocate memory for the partition device"
+    },
+    {
+      "offset": 52177,
+      "text": "mtd_partition"
+    },
+    {
+      "offset": 52651,
+      "text": "    %s buffer, total %d, pending %d"
+    },
+    {
+      "offset": 61270,
+      "text": "Total Size"
+    },
+    {
+      "offset": 61281,
+      "text": "Total Blks"
+    },
+    {
+      "offset": 61961,
+      "text": "OTA REBOOT happens!!!"
+    },
+    {
+      "offset": 62095,
+      "text": "Remark nosignal boot mode,clear in bqb!!!"
+    },
+    {
+      "offset": 62832,
+      "text": "%s: %s total_size:%ld"
+    },
+    {
+      "offset": 62996,
+      "text": "bes_partition_init"
+    },
+    {
+      "offset": 63324,
+      "text": "flash_ota"
+    },
+    {
+      "offset": 66926,
+      "text": "mount /system"
+    },
+    {
+      "offset": 66972,
+      "text": "mount /system failed %d"
+    },
+    {
+      "offset": 66997,
+      "text": "mount /data"
+    },
+    {
+      "offset": 67031,
+      "text": "mount /data failed %d"
+    },
+    {
+      "offset": 67410,
+      "text": "ota reboot"
+    },
+    {
+      "offset": 67457,
+      "text": "load ota bin"
+    },
+    {
+      "offset": 67664,
+      "text": "verify start..."
+    },
+    {
+      "offset": 67729,
+      "text": "verify ok!"
+    },
+    {
+      "offset": 67741,
+      "text": "ota bin is invalid, jump to app"
+    },
+    {
+      "offset": 68052,
+      "text": "/data/ota/b621_ota.bin"
+    },
+    {
+      "offset": 68075,
+      "text": "/dev/flash_ota"
+    },
+    {
+      "offset": 69177,
+      "text": "nsh: %s: Interrupted by signal"
+    },
+    {
+      "offset": 69860,
+      "text": "if=<infile> of=<outfile> [bs=<sectsize>] [count=<sectors>] [skip=<sectors>] [verify]"
+    },
+    {
+      "offset": 70025,
+      "text": "[-t <fstype> [-o <options>] [<block-device>] <mount-point>]"
+    },
+    {
+      "offset": 70768,
+      "text": "dd_verify"
+    },
+    {
+      "offset": 71427,
+      "text": "nsh: %s: Could not open %s (is procfs mounted?)"
+    },
+    {
+      "offset": 71590,
+      "text": "%s: ERROR: mount(%s,%s,romfs) failed: %d"
+    },
+    {
+      "offset": 71676,
+      "text": "/proc/fs/mount"
+    },
+    {
+      "offset": 73843,
+      "text": "mount/fs_mount.c"
+    },
+    {
+      "offset": 74110,
+      "text": "%s: ERROR: Filesystem does not support bind"
+    },
+    {
+      "offset": 74197,
+      "text": "nx_mount"
+    },
+    {
+      "offset": 74264,
+      "text": "mount/fs_umount2.c"
+    },
+    {
+      "offset": 74283,
+      "text": "mount/fs_foreachmountpoint.c"
+    },
+    {
+      "offset": 74312,
+      "text": "mount/fs_procfs_mount.c"
+    },
+    {
+      "offset": 74336,
+      "text": "  Filesystem    Size      Used  Available Mounted on"
+    },
+    {
+      "offset": 74445,
+      "text": "  Size     Blocks       Used   Available Mounted on"
+    },
+    {
+      "offset": 74632,
+      "text": "mount_open"
+    },
+    {
+      "offset": 74643,
+      "text": "mount_dup"
+    },
+    {
+      "offset": 74758,
+      "text": "%s: ERROR: romfs_checkmount failed: %d"
+    },
+    {
+      "offset": 75149,
+      "text": "%s: ERROR: omfs_checkmount failed: %d"
+    },
+    {
+      "offset": 75398,
+      "text": "%s: ERROR: Failed to allocate mountpoint structure"
+    },
+    {
+      "offset": 75998,
+      "text": "partitions"
+    },
+    {
+      "offset": 77074,
+      "text": "Waiting,Signal"
+    },
+    {
+      "offset": 77982,
+      "text": "ntotal"
+    },
+    {
+      "offset": 84101,
+      "text": "yaffs: device already mounted"
+    },
+    {
+      "offset": 85898,
+      "text": "yaffs: Verifying object header tags %p obj %p oh %p"
+    },
+    {
+      "offset": 86302,
+      "text": "yaffs/yaffs/yaffs_verify.c"
+    },
+    {
+      "offset": 86648,
+      "text": "yaffs: No object to verify"
+    },
+    {
+      "offset": 87471,
+      "text": "yaffs: yaffs: Mounting %s"
+    },
+    {
+      "offset": 89173,
+      "text": "bes_nand_flash_partition_init"
+    },
+    {
+      "offset": 89435,
+      "text": "mount -t procfs \"/proc\""
+    },
+    {
+      "offset": 102112,
+      "text": "nandflash_get_size"
+    },
+    {
+      "offset": 110100,
+      "text": "Wrong FLASH_SIZE defined in target.mk!"
+    },
+    {
+      "offset": 110139,
+      "text": "FLASH_SIZE is defined as 0x%x while the actual chip flash size is 0x%x!"
+    },
+    {
+      "offset": 110211,
+      "text": "Please change the FLASH_SIZE in common.mk to 0x%x to enable the OTA feature."
+    },
+    {
+      "offset": 110400,
+      "text": "[%d] start unpacket only_fw:%d"
+    },
+    {
+      "offset": 110455,
+      "text": "[%d] ota packet file size: %d"
+    },
+    {
+      "offset": 110524,
+      "text": "[%d] unpacket [%lx] version:%s opt:%x file_num:%d fw size:%ld file size:%ld"
+    },
+    {
+      "offset": 110768,
+      "text": "[%d] fw unpacket over!"
+    },
+    {
+      "offset": 110901,
+      "text": "[%d] unpacket malloc failed"
+    },
+    {
+      "offset": 111045,
+      "text": "[%d] ota_unpacket_file_save error %s"
+    },
+    {
+      "offset": 111111,
+      "text": "/data/ota"
+    },
+    {
+      "offset": 111200,
+      "text": "/data/ota/ota_temp.bin"
+    },
+    {
+      "offset": 111344,
+      "text": "[%d] warning: unpacket size=%ld > total_size=%ld"
+    },
+    {
+      "offset": 111394,
+      "text": "[%d] unpacket size(%ld %ld)(%ld %ld)"
+    },
+    {
+      "offset": 111644,
+      "text": "[%d] unpacket_body_parse error"
+    },
+    {
+      "offset": 111676,
+      "text": "[%d] ota bin read error(%d)"
+    },
+    {
+      "offset": 111705,
+      "text": "[%d] ota bin head error(0x%lx)"
+    },
+    {
+      "offset": 111737,
+      "text": "[%d] ota bin crc read error(%d)"
+    },
+    {
+      "offset": 111770,
+      "text": "[%d] ota bin offset:%ld size:%ld"
+    },
+    {
+      "offset": 418336,
+      "text": "FLASH_SIZE=0x800000"
+    },
+    {
+      "offset": 418356,
+      "text": "OTA_CODE_OFFSET=0"
+    }
+  ]
+}

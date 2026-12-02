@@ -1,0 +1,10 @@
+{
+  "http_status": 206,
+  "content_range": "bytes 733008235-733139306/733139307",
+  "content_length": "131072",
+  "downloaded_bytes": 131072,
+  "entries": 14843,
+  "directory_size": 2444981,
+  "directory_offset": 730694304,
+  "result": "CENTRAL_DIRECTORY_ONLY"
+}

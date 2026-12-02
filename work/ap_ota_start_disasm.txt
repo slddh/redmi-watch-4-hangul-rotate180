@@ -1,0 +1,227 @@
+003e37d0 pop.w      {r4, r5, r6, r7, r8, sb, sl, fp, pc}
+003e37d4 ldr.w      sl, [pc, #0x58] ; literal[3e3830]=3c1ce64c
+003e37d8 b          #0x3e3676
+003e37da nop        
+003e37dc b          #0x3e357a
+003e37de subs       r4, #0x1c
+003e37e0 b          #0x3e357c
+003e37e2 subs       r4, #0x1c
+003e37e4 b          #0x3e3918
+003e37e6 subs       r4, #0x1c
+003e37e8 b          #0x3e348c
+003e37ea subs       r4, #0x1c
+003e37ec b          #0x3e3508
+003e37ee subs       r4, #0x1c
+003e37f0 cmp        r3, #0x51
+003e37f2 lsrs       r6, r1, #0x11
+003e37f4 asrs       r4, r6, #0x18
+003e37f6 subs       r4, #0xe
+003e37f8 lsrs       r4, r6, #0x10
+003e37fa subs       r4, #0xe
+003e37fc asrs       r4, r2, #0x16
+003e37fe subs       r4, #0xe
+003e3800 b          #0x3e3594
+003e3802 subs       r4, #0x1c
+003e3804 lsrs       r0, r7, #0xc
+003e3806 subs       r4, #0xe
+003e3808 asrs       r0, r7, #0x16
+003e380a subs       r4, #0xe
+003e380c asrs       r4, r4, #0x18
+003e380e subs       r4, #0xe
+003e3810 asrs       r4, r3, #0x17
+003e3812 subs       r4, #0xe
+003e3814 strb       r4, [r1, #8]
+003e3816 subs       r4, #0x12
+003e3818 ldr        r1, [sp, #0x264]
+003e381a .byte      0x99, 0xff
+003e381c .byte      0x08, 0xb8
+003e381e subs       r4, #0x1d
+003e3820 .byte      0x04, 0xef
+003e3822 subs       r4, #0xc
+003e3824 movs       r2, #0x22
+003e3826 .byte      0x22, 0xff
+003e3828 .byte      0xf8, 0xb7
+003e382a subs       r4, #0x1d
+003e382c cmp        r4, #0xb9
+003e382e lsrs       r6, r1, #0x11
+003e3830 b          #0x3e34cc
+003e3832 subs       r4, #0x1c
+003e3834 push       {r7, lr}
+003e3836 movs       r0, #6
+003e3838 ldr        r3, [pc, #0x10] ; literal[3e384c]=3c0e1b74 b'ota_reboot_device_timer_cb'
+003e383a ldr        r2, [pc, #0x14] ; literal[3e3850]=3c0e16b4 b'ota'
+003e383c ldr        r1, [pc, #0x14] ; literal[3e3854]=3c0e16b8 b'[%s] %s: run ota retoot\n'
+003e383e add        r7, sp, #0
+003e3840 bl         #0x1fdeac
+003e3844 ldr        r0, [pc, #0x10] ; literal[3e3858]=3c0e16d4 b'ota_main'
+003e3846 bl         #0x5e1ad0
+003e384a pop        {r7, pc}
+003e384c subs       r4, r6, r5
+003e384e subs       r4, #0xe
+003e3850 asrs       r4, r6, #0x1a
+003e3852 subs       r4, #0xe
+003e3854 asrs       r0, r7, #0x1a
+003e3856 subs       r4, #0xe
+003e3858 asrs       r4, r2, #0x1b
+003e385a subs       r4, #0xe
+003e385c push       {r4, r5, r6, r7, lr}
+003e385e sub        sp, #0x4c
+003e3860 ldr        r4, [pc, #0x148] ; literal[3e39ac]=3c1ac2f0
+003e3862 add        r7, sp, #8
+003e3864 mov        r5, r0
+003e3866 ldr        r0, [r4, #0xc]
+003e3868 bl         #0x5c3078
+003e386c bl         #0x5c26f8
+003e3870 mov        r3, r0
+003e3872 movs       r0, #0
+003e3874 str        r3, [r4, #8]
+003e3876 bl         #0x3df48c
+003e387a movs       r2, #0
+003e387c ldr        r1, [pc, #0x130] ; literal[3e39b0]=3c1db870
+003e387e ldr        r0, [r4, #8]
+003e3880 bl         #0x5c2cb8
+003e3884 cmp        r5, #0
+003e3886 bne        #0x3e3956
+003e3888 ldr        r6, [pc, #0x128] ; literal[3e39b4]=3c1ce700
+003e388a ldr        r0, [r6]
+003e388c cbz        r0, #0x3e3894
+003e388e bl         #0x5e17a4
+003e3892 str        r5, [r6]
+003e3894 movs       r5, #0
+003e3896 movs       r2, #0x3c
+003e3898 mov        r1, r5
+003e389a adds       r0, r7, #4
+003e389c str        r5, [r7]
+003e389e bl         #0x1f3d4c
+003e38a2 ldr        r2, [pc, #0x114] ; literal[3e39b8]=3c10bb70 b'bin'
+003e38a4 movs       r1, #0x40
+003e38a6 ldr        r3, [pc, #0x114] ; literal[3e39bc]=3c0e16e0 b'S:/system/image/common'
+003e38a8 str        r2, [sp]
+003e38aa mov        r0, r7
+003e38ac ldr        r2, [pc, #0x110] ; literal[3e39c0]=3c0e16f8 b'%s/warn.%s'
+003e38ae bl         #0x1f7e7c
+003e38b2 ldr        r3, [pc, #0x110] ; literal[3e39c4]=3c0e1b50 b'ota_status_handle'
+003e38b4 ldr        r2, [pc, #0x110] ; literal[3e39c8]=3c0e16b4 b'ota'
+003e38b6 ldr        r1, [pc, #0x114] ; literal[3e39cc]=3c0e1704 b'[%s] %s: ota_status_handle, fail, %s\n'
+003e38b8 movs       r0, #6
+003e38ba str        r7, [sp]
+003e38bc bl         #0x1fdeac
+003e38c0 ldr        r0, [r4]
+003e38c2 bl         #0x5c32e0
+003e38c6 ldr        r0, [r4, #0x10]
+003e38c8 bl         #0x5c32e0
+003e38cc movs       r1, #1
+003e38ce ldr        r0, [r4, #0xc]
+003e38d0 bl         #0x5c2070
+003e38d4 mov        r1, r7
+003e38d6 ldr        r0, [r4, #0xc]
+003e38d8 bl         #0x5c2d50
+003e38dc mov        r2, r5
+003e38de movs       r3, #0x4d
+003e38e0 movs       r1, #2
+003e38e2 ldr        r0, [r4, #0xc]
+003e38e4 bl         #0x5c33b0
+003e38e8 ldr        r0, [pc, #0xe4] ; literal[3e39d0]=3c0e172c b'receiving_fail.ota'
+003e38ea ldr        r6, [r4, #4]
+003e38ec bl         #0x1f50e8
+003e38f0 mov        r1, r0
+003e38f2 mov        r0, r6
+003e38f4 movs       r6, #0x10
+003e38f6 bl         #0x5c2b08
+003e38fa mov        r3, r5
+003e38fc movs       r2, #0xe
+003e38fe ldr        r1, [r4, #0xc]
+003e3900 ldr        r0, [r4, #4]
+003e3902 str        r6, [sp]
+003e3904 bl         #0x5c3148
+003e3908 ldr        r0, [pc, #0xc8] ; literal[3e39d4]=3c0e1740 b'retry.ota'
+003e390a ldr        r6, [r4, #8]
+003e390c bl         #0x1f50e8
+003e3910 mov        r1, r0
+003e3912 mov        r0, r6
+003e3914 bl         #0x5c2b08
+003e3918 ldrd       r1, r0, [r4, #4]
+003e391c movs       r2, #0xe
+003e391e mov        r3, r5
+003e3920 str        r5, [sp]
+003e3922 bl         #0x5c3148
+003e3926 mov        r2, r5
+003e3928 mov.w      r1, #-1
+003e392c ldr        r0, [r4, #4]
+003e392e bl         #0x5c3540
+003e3932 ldr        r0, [r4, #8]
+003e3934 movs       r2, #0
+003e3936 ldr        r1, [pc, #0xa0] ; literal[3e39d8]=ff999999
+003e3938 bl         #0x5c3540
+003e393c ldr        r0, [r4, #4]
+003e393e movs       r2, #0
+003e3940 movs       r1, #2
+003e3942 bl         #0x5c31e0
+003e3946 movs       r2, #0
+003e3948 movs       r1, #2
+003e394a ldr        r0, [r4, #8]
+003e394c bl         #0x5c31e0
+003e3950 adds       r7, #0x44
+003e3952 mov        sp, r7
+003e3954 pop        {r4, r5, r6, r7, pc}
+003e3956 ldr        r3, [pc, #0x6c] ; literal[3e39c4]=3c0e1b50 b'ota_status_handle'
+003e3958 ldr        r2, [pc, #0x6c] ; literal[3e39c8]=3c0e16b4 b'ota'
+003e395a ldr        r1, [pc, #0x80] ; literal[3e39dc]=3c0e174c b'[%s] %s: ota_status_handle, success\n'
+003e395c movs       r0, #6
+003e395e bl         #0x1fdeac
+003e3962 ldr        r0, [pc, #0x7c] ; literal[3e39e0]=3c0e1774 b'receiving_success.ota'
+003e3964 ldr        r5, [r4, #4]
+003e3966 bl         #0x1f50e8
+003e396a mov        r1, r0
+003e396c mov        r0, r5
+003e396e bl         #0x5c2b08
+003e3972 ldr        r0, [pc, #0x70] ; literal[3e39e4]=3c0e178c b'system_reboot.ota'
+003e3974 ldr        r5, [r4, #8]
+003e3976 bl         #0x1f50e8
+003e397a mov        r1, r0
+003e397c mov        r0, r5
+003e397e movs       r5, #0x18
+003e3980 bl         #0x5c2b08
+003e3984 str        r5, [sp]
+003e3986 movs       r5, #4
+003e3988 movs       r3, #0
+003e398a movs       r2, #0xe
+003e398c ldr        r1, [r4, #0x10]
+003e398e ldr        r0, [r4, #4]
+003e3990 bl         #0x5c3148
+003e3994 ldrd       r1, r0, [r4, #4]
+003e3998 movs       r2, #0xe
+003e399a movs       r3, #0
+003e399c str        r5, [sp]
+003e399e bl         #0x5c3148
+003e39a2 movs       r2, #0
+003e39a4 ldr        r1, [pc, #0x30] ; literal[3e39d8]=ff999999
+003e39a6 ldr        r0, [r4, #4]
+003e39a8 b          #0x3e392e
+003e39aa nop        
+003e39ac stm        r2!, {r4, r5, r6, r7}
+003e39ae subs       r4, #0x1a
+003e39b0 .byte      0x70, 0xb8
+003e39b2 subs       r4, #0x1d
+003e39b4 b          #0x3e37b8
+003e39b6 subs       r4, #0x1c
+003e39b8 cbnz       r0, #0x3e3a18
+003e39ba subs       r4, #0x10
+003e39bc asrs       r0, r4, #0x1b
+003e39be subs       r4, #0xe
+003e39c0 asrs       r0, r7, #0x1b
+003e39c2 subs       r4, #0xe
+003e39c4 subs       r0, r2, r5
+003e39c6 subs       r4, #0xe
+003e39c8 asrs       r4, r6, #0x1a
+003e39ca subs       r4, #0xe
+003e39cc asrs       r4, r0, #0x1c
+003e39ce subs       r4, #0xe
+003e39d0 asrs       r4, r5, #0x1c
+003e39d2 subs       r4, #0xe
+003e39d4 asrs       r0, r0, #0x1d
+003e39d6 subs       r4, #0xe
+003e39d8 ldr        r1, [sp, #0x264]
+003e39da .byte      0x99, 0xff
+003e39dc asrs       r4, r1, #0x1d
+003e39de subs       r4, #0xe

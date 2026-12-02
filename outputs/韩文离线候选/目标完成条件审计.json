@@ -1,0 +1,43 @@
+{
+  "objective": "可刷写、含韩文字体并保留国行中文/NFC/米家功能的固件",
+  "status": "NOT_COMPLETE",
+  "requirements": [
+    {
+      "requirement": "韩文预组音节覆盖与原中文字形保留",
+      "evidence": "字体紧凑增补验证.json;紧凑韩文字形全量渲染验证.json;固件字体引擎韩文全量验证.json：11172音节四字号44688次原引擎渲染通过；原字符映射固件引擎全量复核.json；LVGL字形缓存原指令验证.json；2026-10-21 用户自行升级后报告韩文通知正常，照片可见韩文及中文。实机反馈与emoji显示核查.md。",
+      "result": "OFFLINE_FULL_COVERAGE_PASS_USER_REPORTED_DEVICE_HANGUL_PASS"
+    },
+    {
+      "requirement": "封包完整性与升级执行路径",
+      "evidence": "v4独立复核.json;升级验签函数隔离仿真.json;前级加载路径隔离仿真.json;资源安装原指令隔离验证.json：两阶段397项解包及CRC比较通过;资源失败与组件回滚控制流程验证.json：资源阶段成功/失败两条外层控制流程已执行，硬件组件回调仍为替代函数。；2026-10-21 用户报告升级成功，未读取设备固件哈希或测量完整信任链。",
+      "result": "OFFLINE_SELECTED_PATHS_PASS_USER_REPORTED_INSTALL_SUCCESS_FULL_TRUST_NOT_INDEPENDENTLY_MEASURED"
+    },
+    {
+      "requirement": "保留中国地区及NFC/米家行为",
+      "evidence": "其他396条目压缩字节相同，包括AP、BL和NFC更新资源",
+      "result": "STATIC_PRESERVATION_PASS_DEVICE_BEHAVIOR_PENDING"
+    },
+    {
+      "requirement": "目标设备容量与加载内存足够",
+      "evidence": "容量查询通道核对.json：后台可达；设备连接仅由用户报告；未找到符合隐私约束的容量单独输出接口，未调用综合资料接口；容量未知。 空间预算独立核对.json、空间门槛原指令隔离验证.json解释了逻辑空间门槛，但物理容量和字体运行RAM仍未知。 LVGL四字号抽样分配请求峰值增至1007655字节，实际整机余量仍未验证。",
+      "result": "NOT_VERIFIED"
+    },
+    {
+      "requirement": "备份和原厂恢复可执行",
+      "evidence": "只有原固件副本，不是设备完整备份；加载失败路径隔离验证.json 表明 CRC 损坏在虚拟升级分区写入后拒绝，未证明后续恢复。 工厂升级入口隔离验证.json：入口只请求重启，不实现文件上传或完整恢复。 新的资源阶段故障注入显示：组件回滚被模拟为成功时，虚拟旧字体未恢复且升级包被清理。2026-10-20 用户明确确认：没有备用同型号手表，也没有已确认可恢复该型号固件的工具或服务。该条件仍不足以验证失败后的恢复。2026-10-21 用户已自行升级成功，但成功升级不等于验证了失败恢复。",
+      "result": "RECOVERY_NOT_VERIFIED_RESOURCE_ROLLBACK_GAP_DEMONSTRATED_OFFLINE"
+    },
+    {
+      "requirement": "用户批准后实际刷写与功能验收",
+      "evidence": "2026-10-21 用户报告自行刷写成功、韩文正常，照片可见韩文与中文。助手未发出刷写命令。NFC、米家及完整功能验收未取得证据；原版已存在的emoji方框问题另行记录。",
+      "result": "USER_PERFORMED_FLASH_REPORTED_SUCCESS_PARTIAL_UI_ACCEPTANCE_FULL_FUNCTIONS_PENDING"
+    }
+  ],
+  "latest_user_feedback": {
+    "date": "2026-10-21",
+    "installation": "用户自行升级成功",
+    "hangul": "用户报告韩文通知正常，照片中可见韩文",
+    "emoji": "标题雪花处有两个方框；用户确认原版也会显示方框",
+    "scope": "用户反馈及照片；未读取设备固件哈希，未验证NFC/米家/恢复；本轮无设备命令"
+  }
+}

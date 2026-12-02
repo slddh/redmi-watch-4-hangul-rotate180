@@ -1,0 +1,195 @@
+004daa80 ldr       r0, [pc, #0x10] ; literal 4daa94=3c12c734 raw=13ab08 b'board/logo.c'
+004daa82 bl        #0x1f4108
+004daa86 nop       
+004daa88 strh      r0, [r2, r1]
+004daa8a subs      r4, #0x13
+004daa8c strh      r4, [r3, r1]
+004daa8e subs      r4, #0x13
+004daa90 stm       r7!, {r2, r6}
+004daa92 subs      r4, #0x12
+004daa94 stm       r7!, {r2, r4, r5}
+004daa96 subs      r4, #0x12
+004daa98 push      {r4, r5, r7, lr}
+004daa9a mov       r5, r1
+004daa9c mov       r4, r2
+004daa9e movs      r0, #1
+004daaa0 movs      r3, #0x4e
+004daaa2 ldr       r2, [pc, #0x18] ; literal 4daabc=3c13b0e8 raw=1494bc b'ap_trigger_bt_reg_set_btpcm'
+004daaa4 ldr       r1, [pc, #0x18] ; literal 4daac0=3c13b068 raw=14943c
+004daaa6 add       r7, sp, #0
+004daaa8 bl        #0x1fdeac
+004daaac ldr       r3, [pc, #0x14] ; literal 4daac4=3c1de540 raw=1ec914
+004daaae mov       r1, r5
+004daab0 mov       r2, r4
+004daab2 ldr       r0, [r3]
+004daab4 bl        #0x20c634
+004daab8 pop       {r4, r5, r7, pc}
+004daaba nop       
+004daabc sub       sp, #0x1a0
+004daabe subs      r4, #0x13
+004daac0 add       sp, #0x1a0
+004daac2 subs      r4, #0x13
+004daac4 b         #0x4da548
+004daac6 subs      r4, #0x1d
+004daac8 push      {r4, r5, r7, lr}
+004daaca movs      r4, #0
+004daacc sub       sp, #0x10
+004daace add       r7, sp, #8
+004daad0 movs      r3, #1
+004daad2 ldr       r2, [pc, #0x28] ; literal 4daafc=3c1b4468 raw=1c283c
+004daad4 ldr       r1, [pc, #0x28] ; literal 4dab00=3c10f8dc raw=11dcb0 b'sensor'
+004daad6 adds      r0, r7, #4
+004daad8 str       r4, [r7, #4]
+004daada bl        #0x20c7fc
+004daade mov       r4, r0
+004daae0 ldr       r5, [pc, #0x20] ; literal 4dab04=3c1de540 raw=1ec914
+004daae2 ldr       r0, [r7, #4]
+004daae4 movs      r3, #0x69
+004daae6 str       r0, [sp]
+004daae8 str       r0, [r5]
+004daaea ldr       r2, [pc, #0x1c] ; literal 4dab08=3c13b104 raw=1494d8 b'rpmsg_ap2sensor_client_init'
+004daaec movs      r0, #1
+004daaee ldr       r1, [pc, #0x1c] ; literal 4dab0c=3c13b080 raw=149454
+004daaf0 bl        #0x1fdeac
+004daaf4 mov       r0, r4
+004daaf6 adds      r7, #8
+004daaf8 mov       sp, r7
+004daafa pop       {r4, r5, r7, pc}
+004daafc add       r0, sp, r0
+004daafe subs      r4, #0x1b
+004dab00 ldr.w     r3, [ip, #0xc10]
+004dab04 b         #0x4da588
+004dab06 subs      r4, #0x1d
+004dab08 cbz       r4, #0x4dab0c
+004dab0a subs      r4, #0x13
+004dab0c sub       sp, #0
+004dab0e subs      r4, #0x13
+004dab10 push      {r4, r5, r6, r7, lr}
+004dab12 mov       r4, r0
+004dab14 ldr       r6, [pc, #0x34] ; literal 4dab4c=3c13b094 raw=149468 b'flase'
+004dab16 cmp       r4, #0
+004dab18 ldr       r5, [pc, #0x34] ; literal 4dab50=3c066024 raw=743f8 b'true'
+004dab1a it        eq
+004dab1c moveq     r5, r6
+004dab1e sub       sp, #0x14
+004dab20 str       r5, [sp]
+004dab22 movs      r5, #4
+004dab24 add       r7, sp, #8
+004dab26 movs      r3, #0x75
+004dab28 movs      r0, #1
+004dab2a ldr       r2, [pc, #0x28] ; literal 4dab54=3c13b0bc raw=149490 b'rpmsg_ap2sensor_client_send_trigger_btpcm'
+004dab2c ldr       r1, [pc, #0x28] ; literal 4dab58=3c13b09c raw=149470
+004dab2e bl        #0x1fdeac
+004dab32 ldr       r3, [pc, #0x28] ; literal 4dab5c=3c1de540 raw=1ec914
+004dab34 movs      r2, #1
+004dab36 ldr       r0, [r3]
+004dab38 movs      r1, #0
+004dab3a adds      r3, r7, r5
+004dab3c str       r5, [sp]
+004dab3e str       r4, [r7, #4]
+004dab40 bl        #0x20c660
+004dab44 adds      r7, #0xc
+004dab46 mov       sp, r7
+004dab48 pop       {r4, r5, r6, r7, pc}
+004dab4a nop       
+004dab4c sub       sp, #0x50
+004dab4e subs      r4, #0x13
+004dab50 str       r4, [r4]
+004dab52 subs      r4, #6
+004dab54 sub       sp, #0xf0
+004dab56 subs      r4, #0x13
+004dab58 sub       sp, #0x70
+004dab5a subs      r4, #0x13
+004dab5c b         #0x4da5e0
+004dab5e subs      r4, #0x1d
+004dab60 push.w    {r4, r5, r6, r7, r8, sb, sl, fp, lr}
+004dab64 sub       sp, #0x34
+004dab66 ldr       r6, [pc, #0x98] ; literal 4dac00=3c1de544 raw=1ec918
+004dab68 add       r7, sp, #0x10
+004dab6a ldrb      r5, [r6]
+004dab6c cbz       r5, #0x4dab78
+004dab6e movs      r0, #0
+004dab70 adds      r7, #0x24
+004dab72 mov       sp, r7
+004dab74 pop.w     {r4, r5, r6, r7, r8, sb, sl, fp, pc}
+004dab78 mov       r4, r0
+004dab7a bl        #0x20adb0
+004dab7e mov       r3, r0
+004dab80 cbz       r0, #0x4dabec
+004dab82 mov       r1, r0
+004dab84 mov       r2, r5
+004dab86 ldr       r0, [pc, #0x7c] ; literal 4dac04=3c07d6b8 raw=8ba8c b'/dev/bes_nand'
+004dab88 bl        #0x4bb628
+004dab8c ldr       r4, [pc, #0x78] ; literal 4dac08=3c12c64c raw=13aa20 b'nand_system'
+004dab8e ldr.w     fp, [pc, #0x8c] ; literal 4dac1c=3c13b184 raw=149558 b'bes_nand_flash_partition_init'
+004dab92 ldr.w     sl, [pc, #0x8c] ; literal 4dac20=3c13b120 raw=1494f4 b'/dev/%.24s'
+004dab96 movs      r5, #0
+004dab98 ldr.w     r8, [r4, #0x68]
+004dab9c mov       r3, r4
+004dab9e str.w     r8, [sp]
+004daba2 ldr.w     sb, [r4, #0x6c]
+004daba6 movs      r0, #4
+004daba8 mov       r2, fp
+004dabaa ldr       r1, [pc, #0x60] ; literal 4dac0c=3c06350c raw=718e0
+004dabac str.w     sb, [sp, #4]
+004dabb0 bl        #0x1fdeac
+004dabb4 mov       r3, r4
+004dabb6 mov       r2, sl
+004dabb8 movs      r1, #0x20
+004dabba mov       r0, r7
+004dabbc bl        #0x1f7e7c
+004dabc0 mov       r1, r5
+004dabc2 mov       r0, r7
+004dabc4 ldr       r2, [pc, #0x3c] ; literal 4dac04=3c07d6b8 raw=8ba8c b'/dev/bes_nand'
+004dabc6 str.w     sb, [sp, #8]
+004dabca str.w     r8, [sp]
+004dabce str       r5, [sp, #0xc]
+004dabd0 str       r5, [sp, #4]
+004dabd2 bl        #0x4bb7d0
+004dabd6 ldr       r3, [pc, #0x38] ; literal 4dac10=3c12c734 raw=13ab08 b'board/logo.c'
+004dabd8 adds      r4, #0x74
+004dabda cmp       r4, r3
+004dabdc bne       #0x4dab96
+004dabde movs      r3, #1
+004dabe0 mov       r0, r5
+004dabe2 adds      r7, #0x24
+004dabe4 strb      r3, [r6]
+004dabe6 mov       sp, r7
+004dabe8 pop.w     {r4, r5, r6, r7, r8, sb, sl, fp, pc}
+004dabec movs      r0, #3
+004dabee mov       r3, r4
+004dabf0 ldr       r2, [pc, #0x20] ; literal 4dac14=3c13b168 raw=14953c b'bes_board_nand_initialize'
+004dabf2 ldr       r1, [pc, #0x24] ; literal 4dac18=3c13b12c raw=149500
+004dabf4 bl        #0x1fdeac
+004dabf8 mvn       r0, #0x12
+004dabfc b         #0x4dab70
+004dabfe nop       
+004dac00 b         #0x4da68c
+004dac02 subs      r4, #0x1d
+004dac04 bvs       #0x4dab78
+004dac06 subs      r4, #7
+004dac08 stm       r6!, {r2, r3, r6}
+004dac0a subs      r4, #0x12
+004dac0c adds      r5, #0xc
+004dac0e subs      r4, #6
+004dac10 stm       r7!, {r2, r4, r5}
+004dac12 subs      r4, #0x12
+004dac14 cbz       r0, #0x4dac32
+004dac16 subs      r4, #0x13
+004dac18 cbz       r4, #0x4dac26
+004dac1a subs      r4, #0x13
+004dac1c cbz       r4, #0x4dac40
+004dac1e subs      r4, #0x13
+004dac20 cbz       r0, #0x4dac2c
+004dac22 subs      r4, #0x13
+004dac24 push      {r7, lr}
+004dac26 add       r7, sp, #0
+004dac28 bl        #0x4da6d8
+004dac2c bl        #0x204af8
+004dac30 bl        #0x20a724
+004dac34 pop       {r7, pc}
+004dac36 nop       
+004dac38 push      {r3, r4, r7, lr}
+004dac3a movs      r1, #0
+004dac3c add       r7, sp, #0
+004dac3e movs      r0, #5

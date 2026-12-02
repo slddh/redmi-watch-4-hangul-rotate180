@@ -1,0 +1,19 @@
+{
+  "status": "LOCAL_KEY_EXPERIMENT_NOT_FLASHING_APPROVED",
+  "candidate_sha256": "772eb1e1bf4c6f06315c477a0a20580895758c88f20f64d2dbd58bbd9e90d523",
+  "candidate_size": 53627202,
+  "local_rsa_public_key_sha256": "5dfe10cdd90db25565840d604676be22636ee9e4b9657c7e2195f82260384467",
+  "algorithm": "RSA2048_PKCS1v15_SHA256",
+  "local_signature_pass": true,
+  "manufacturer_signature_pass": false,
+  "bootstrap_instructions_changed": false,
+  "bootstrap_public_modulus_changed": true,
+  "bootstrap_crc_updated": true,
+  "private_signer_generated_locally": true,
+  "private_key_in_deliverables": false,
+  "device_trust_of_bootstrap_verified": false,
+  "device_storage_verified": false,
+  "recovery_verified": false,
+  "safe_to_flash": false,
+  "note": "A local signature is not proof that the stock device will trust or execute this bootstrap. This artifact is for isolated verification only."
+}

@@ -1,0 +1,11 @@
+{
+  "command": "daemon status --no-autostart",
+  "exit_code": 0,
+  "daemon_autostart_allowed": false,
+  "device_info_requested": false,
+  "device_key_files_accessed_by_this_script": false,
+  "raw_output_saved": false,
+  "success": true,
+  "error_categories": [],
+  "result": "EXISTING_DAEMON_REPLIED"
+}

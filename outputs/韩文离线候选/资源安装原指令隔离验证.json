@@ -1,0 +1,4891 @@
+{
+  "scope": "Execute real OTA resource-unpack ARM control flow at 0x67224 in two phases (firmware then resources), with real copy/write helper control flow and actual CRC decisions. Files are a Python memory-only filesystem; unzip, libc and syscall primitives are hooked.",
+  "limitations": [
+    "Host ZIP decompressor substitutes for device unzip executable",
+    "Not the complete update state machine or actual firmware flash callbacks",
+    "Virtual filesystems initially contain only the downloaded package; real existing files, allocation metadata, bad blocks, mount aliasing and capacity are not simulated",
+    "Heap figure counts hooked allocations only, excluding decompressor, system, renderer and other tasks",
+    "Does not prove boot trust, physical flashability or recovery"
+  ],
+  "changed_resource_paths": [
+    "/system/font/MiSansW_Regular.ttf"
+  ],
+  "results": [
+    {
+      "file": "lchz.watch.n65_v1.6.161_full_9fd4c846.bin",
+      "sha256": "9fd4c84674c968640bb5f95c563f5232a4649ebacbab90597adfd74c9351a9c2",
+      "phases": [
+        {
+          "phase": "firmware",
+          "return": 1,
+          "unzip_count": 11,
+          "progress_declared_total_bytes": 14173068,
+          "progress_actual_bytes": 14173068
+        },
+        {
+          "phase": "resources",
+          "return": 1,
+          "unzip_count": 386,
+          "progress_declared_total_bytes": 91701456,
+          "progress_actual_bytes": 91701456
+        }
+      ],
+      "actual_crc_comparisons": 397,
+      "crc_mismatches": 0,
+      "unzip_count": 397,
+      "peak_extra_data_logical_bytes": 26954882,
+      "peak_system_logical_bytes_empty_initial_fs": 91701456,
+      "final_system_logical_bytes_empty_initial_fs": 91701456,
+      "outer_header_space_threshold_bytes": 26954882,
+      "largest_simultaneous_hooked_heap_bytes": 102400,
+      "instructions": 318429,
+      "hook_calls": {
+        "errno": 4806,
+        "log": 4806,
+        "persist_state": 17,
+        "open": 1590,
+        "seek": 2400,
+        "read": 4121,
+        "strlen": 408,
+        "memcpy": 408,
+        "mkdir": 397,
+        "unlink": 1191,
+        "malloc": 1191,
+        "write": 1630,
+        "close": 1590,
+        "free": 1191,
+        "memset": 11,
+        "strncpy": 397,
+        "dirname": 397,
+        "snprintf": 397,
+        "unzip_shell": 397,
+        "stat": 397,
+        "udiv64": 397,
+        "progress": 399,
+        "crc_update": 1286
+      },
+      "entry_results": [
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/tp/tp_tm_firmware.bin",
+          "size": 49152,
+          "sha256": "642ad1874755ff84667f36f01eb604696cde37eca19ca9cbe5efe3a669608f12"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/tp/icnt8918_vxn.bin",
+          "size": 35060,
+          "sha256": "aebfc8489a3653e20f42f819bac8df806cbda1a2083c864d46494413dea3432b"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/tp/hyn_vxn_firmware.bin",
+          "size": 32640,
+          "sha256": "efc153926ae3aef030597b62f51d1b89f1509e132501e919ca7454931889a28f"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/tp/icnt8918_tm.bin",
+          "size": 35060,
+          "sha256": "855a3d5c7ce1998ebc4ae0cbb530b0c1601079a8c520eae1997351fdd8e34b7f"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/sensorhub/vela_audio.bin",
+          "size": 1778372,
+          "sha256": "6c705c1c8b63c75f93eda627275b42d0478fb311060284809ce1f0aec2182563"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/sensorhub/vela_sensor.bin",
+          "size": 1717832,
+          "sha256": "b241939c3e5a4237d2d8681d39a96aec09052acbbbfc56e14427a76fb01ea512"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/gps/bream.patch",
+          "size": 321822,
+          "sha256": "24db51fe7a6b62bb0d2accb6c90e7147d0973faffea56ba5d86096edf7e0a8fa"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/boot/vela_bl.bin",
+          "size": 418464,
+          "sha256": "286b02362fd5b7c4a6366d9565f02d10764b1d07c7dc7ff14b4eef221caf31cd"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/nfc/sn100.esfwu",
+          "size": 204518,
+          "sha256": "70aba356dff7f5909f15eea91f3c0e5aba0644ee98837cf37362b34ab960ec24"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/app/vela_ap.bin",
+          "size": 6824468,
+          "sha256": "9e5548876c79c43c689745ab0289d1b21b9d087d7aabe993571e9ac8b10e181b"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/app/vela_factory.bin",
+          "size": 2755680,
+          "sha256": "e5cffeb43aaded2d225feac81f8838b803b1e09b141169daa839c699b5746320"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/365130001/resource.bin",
+          "size": 659976,
+          "sha256": "6dbc51af583f1f2543ef5a764e2511d6bc6e9e400757737554907df4b5a05d2f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/365170009/resource.bin",
+          "size": 975030,
+          "sha256": "f4b4038418f1bb7f4a0429603edd1595cf19cdf2b36445380ab413fdb6b5830d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/365110003/resource.bin",
+          "size": 841168,
+          "sha256": "0401eaba4d3d895016b1ef6edd120a76b8de8d24a7af3a5dd2d0ba7fe8f41722"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/365130004/resource.bin",
+          "size": 1158991,
+          "sha256": "a908103ee790665267f5182fa1dad2b13617b383869bb2c9f84c06e54f0c9d46"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/aod/365150005/resource.bin",
+          "size": 31997,
+          "sha256": "ce60503cb3cbf5b85ca0c265724a1c7e24425671dce55a22b84dc3514c2dc5e3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/aod/365150001/resource.bin",
+          "size": 720881,
+          "sha256": "833e72e464c46ed5453f711ef13b32d4cf9eebc251fa77a7295b3fa49a615534"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/aod/365150003/resource.bin",
+          "size": 64808,
+          "sha256": "ea94044c47f85fbfd4744868e3772b3289e54d5eec4fbfd484bb3420116dfcd0"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/aod/365150002/resource.bin",
+          "size": 88338,
+          "sha256": "d8aaca4b227d35281209f2c6b49fbba119c9e9ffeb791c3ea9a7d0937d0957d1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/aod/365150004/resource.bin",
+          "size": 62298,
+          "sha256": "5ee87107a63e562ff969eba86525416c4fc67f4e37cdcfe7283868e713b5b892"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/365130002/resource.bin",
+          "size": 435474,
+          "sha256": "1994424d93524742be7ee96cf76a3021047399da26fc8cf6233d116c53fab27d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/365130005/resource.bin",
+          "size": 826612,
+          "sha256": "3b9f058df2eaafd7ea2561d9ef990e883aa91748212b33b88afad31369ca7b75"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio.csv",
+          "size": 3113,
+          "sha256": "0c1d1a7af91d099a18ca4ee1265784860ed6879880a6c1ff22ff7588c22921bc"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/功率较低.mp3",
+          "size": 13293,
+          "sha256": "75a3083c7a64cb6c9756c52e899cb8645af1d9146b18b3c4b2aa39f572d7c83a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/公里.mp3",
+          "size": 9453,
+          "sha256": "5e1ff6bc7d7594d3cb201c5243b96b6e2310ad44677a2c403fe5ec1b60604701"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/超越自己最长跑步记录.mp3",
+          "size": 31725,
+          "sha256": "388888a0c0285d88f7a68c867651f286ac5bf25f032ccc9d308df9598e37956a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/10.mp3",
+          "size": 10605,
+          "sha256": "0e33a9607ee8e39ac632beda1545ff18d08f0ff997967a4ac401dd1b7d0e90d5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/次.mp3",
+          "size": 7917,
+          "sha256": "7ae2f8bcf617bee804bb2fff86290aca1564417706d5fb4a03eb08ef2f12a588"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/2.mp3",
+          "size": 7149,
+          "sha256": "58bc28d3429d411c245ab4238bec123c17c2d1f1eee03babd1b22b96fbfafdcf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/40.mp3",
+          "size": 12141,
+          "sha256": "c8fa2eb047de3f4c873e6e9052c993ade324b42b3a3f5ca08d8d6080c25419ce"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/米.mp3",
+          "size": 8685,
+          "sha256": "0003f9541ad3bc14b0e49d4a2a73e48a40b5bcd731436d4bbae0db92c5c14854"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/70.mp3",
+          "size": 12141,
+          "sha256": "0047a91158642c2fe423ddca2c37e46e2409bbdc810f492f1f15d322cf1606f9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/万.mp3",
+          "size": 7533,
+          "sha256": "21d687a7952540b7e632bc3f412812a8a64cfb8cafcd5971d5a303e3e5ebcec7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/9.mp3",
+          "size": 7917,
+          "sha256": "e069af11c0732d4240657d525873bcdecd0fd9b3920c80e9edd25eef16f24b93"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/60.mp3",
+          "size": 11373,
+          "sha256": "fd854d11b38d969b83f4f8e64c76efe330036de99b3bb066e90c2e4d9de0f27d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/超越自己最长骑行记录.mp3",
+          "size": 35949,
+          "sha256": "def5749446e272793d1f219c4c08173221ccf355e781702b5710cfca6b8f958b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/超越自己最长健走记录.mp3",
+          "size": 34797,
+          "sha256": "4abd21d1720b3ff7596189a9415ee3b0042c36beb364c0f23a2924257ba73305"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/4.mp3",
+          "size": 8685,
+          "sha256": "861df5095a40f8f3f6d6acb2a34358816479b360bc2ce5c54a37a27569c796de"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/3000.mp3",
+          "size": 11373,
+          "sha256": "dd22b151d5931bb6ec7c817abf6c67e794dd20a344a0e8b8d8dbf2a3d19d2797"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已骑行.mp3",
+          "size": 15597,
+          "sha256": "6c0e235b50b6f1502ab6e367d786f08c331204c381c4f5f4e51d23a6164e44b6"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/超越自己最远骑行记录.mp3",
+          "size": 32109,
+          "sha256": "7d3ccc357eed924f83f292baa11bb7fa3f86bad959f7712788016ae40335cb42"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/400.mp3",
+          "size": 10989,
+          "sha256": "6e8fa306ad032f346290f0c53c47c0ff9d29e81bf743dea24714f0e6026d4598"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/公里每小时.mp3",
+          "size": 19053,
+          "sha256": "a5e2c27da41b6d8f67e56eb64fbbdb28ad1e6647c04b5f9e37d7558add1e9784"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/4000.mp3",
+          "size": 12141,
+          "sha256": "fff7dc21f32d6861db967132ec7410dd18428618c9f31988b0022d96515144f6"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/十_02.mp3",
+          "size": 9837,
+          "sha256": "d62481cea6fbda84ae743ac9f16a5c589d624742bfd0fc15af51d6c9a83f7489"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/最快速度.mp3",
+          "size": 15213,
+          "sha256": "20135c1386f8a3e7289968b1f8ef565627b6efe12d39008c3fcb374cb6311edc"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/开始运动.mp3",
+          "size": 14061,
+          "sha256": "32c7b4b279483cc5fae9ce1a8ee085542380139d6835b14599a8cb6bb0b55dcb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已完成.mp3",
+          "size": 14445,
+          "sha256": "b1167bc4d6f2a5d490851942f37df0f54f9a9a3dd3dbfe496f24d1f6a241f415"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/百.mp3",
+          "size": 7149,
+          "sha256": "ee6dfcd3a504df099f0d0450ba5df84db871f742aa5ac697aaae87e975047e9b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/600.mp3",
+          "size": 9837,
+          "sha256": "f64552933803919649f24bf46704f1ef6f8efe5d55a0815b5c23af85cdc5b8ee"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/运动继续.mp3",
+          "size": 14061,
+          "sha256": "cb85be42ff02235e2d33c993f064b86a985b33f7a115fa7b82839b142d4cb3e8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/提示音.mp3",
+          "size": 19821,
+          "sha256": "76f8b3a73c67a716296f8fd454c39e3e1727dd0ef97f62f61edb8b82377a7cfa"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/个.mp3",
+          "size": 7149,
+          "sha256": "70d4b19b635942849c6a161496eb60761af19ed80028416ba0b3f39af1e4a688"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/心率过高_请调整运动节奏.mp3",
+          "size": 39021,
+          "sha256": "c99341d9cd7d9159b079ad223f93f581b33bdb3f7d7f6b31cd31e0c49c36a570"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/超越自己最远健走记录.mp3",
+          "size": 32877,
+          "sha256": "2ddde86929503d2ce9f9d399080faecea6f7850bc270c861bbd73e133a479c6c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/50000.mp3",
+          "size": 9837,
+          "sha256": "9937765e2733eb6916f5d6759674b7895bca7bae615cefb7d8fdcabfc22ebb6f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/测试已进行10分钟_继续加油.mp3",
+          "size": 45549,
+          "sha256": "2746a407c8a8208d437d54fd825c356ff9801e50395f76b26d4700da5ee0ca26"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/900.mp3",
+          "size": 10605,
+          "sha256": "fe84de5759654908a245e353d3c09894a9ccfcbf9c3166e7b4ff93fb5e0e21a1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/运动已暂停.mp3",
+          "size": 17901,
+          "sha256": "00d0deb75c9fef9c730943481c8f7a1075694748febf101f99ad2aaff45ed0e5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/1.mp3",
+          "size": 6381,
+          "sha256": "1c469f3d805a711065b5f0fd439fc5f1a97d60eaeed0b31c799114ca5f5fe9d2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/6000.mp3",
+          "size": 11373,
+          "sha256": "1c9e4e825ea50920bc63ce9e6b7e6b777dca68d76792fea2d6eb1b6dbdd272d0"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/至.mp3",
+          "size": 7149,
+          "sha256": "43a8677eb707ce55cf062214c8d83cad5dc7c7bd4cef7405c9919e284958502f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/分钟.mp3",
+          "size": 10989,
+          "sha256": "b4910eb59e1838071b715a015f4de3ac67b7d5155ff500d31d76eab0365d3671"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/您本趟共滑行.mp3",
+          "size": 24813,
+          "sha256": "7d5dcac29165b55b2eb80d04605da49ad1c275917ce6fe9364abeaf16ca831e1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/90000.mp3",
+          "size": 11373,
+          "sha256": "4e0ce984cb6995a2e2f1f586e42d55eee06084fc59dfef05cd610787a22dd6bc"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/800.mp3",
+          "size": 8685,
+          "sha256": "254b821ca6b92286451d419ad4b428a56e922268367faa08c72c57e927509e3f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/心率较低.mp3",
+          "size": 15213,
+          "sha256": "97a9fb4ec70d8ccc456684ca9608df840b3bb5cc574035f16a6ce5ec74aa5ea8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/1000.mp3",
+          "size": 9837,
+          "sha256": "ab6b3d7d90832ab2f21ac1aaee3e5ed1cf29f8adeb76fd6d7ed897cd2147554d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/当前配速.mp3",
+          "size": 14445,
+          "sha256": "ee18feb3bd67dd3c684bfe62c70668fd38b129a6de6c4a9bf2bae1c00fe08db7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已运动.mp3",
+          "size": 14061,
+          "sha256": "60020e6f4e5bc760ccfd4dbab455a70ef85db33327d20bb2db5fb0782327319a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/7.mp3",
+          "size": 7917,
+          "sha256": "4bcb46b73782ddb16082323642229c1dd189cdeeaaf9fe3ed49f29d1b14bb2ef"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/用时.mp3",
+          "size": 12525,
+          "sha256": "8a3e163f6ad919f5b078ccb88e968de77dfc40049ae023d0e64bcffe69f481ae"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/5000.mp3",
+          "size": 10605,
+          "sha256": "165756021c4fb7449554c0f831fa37f7df1cd645eb2c3fff0325037806aa5b24"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/十.mp3",
+          "size": 9453,
+          "sha256": "f6fa73fb309b9e530264b5286117895e2dc77f87fa03e4a0cf354a1ef7750b5c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/60000.mp3",
+          "size": 10989,
+          "sha256": "4c48b35c054562c16a1634b766dfe7154135245176a260984594955007bdaeb3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/0.mp3",
+          "size": 7533,
+          "sha256": "e05bd434f24cfca95caa7a10843cf1b3fa304b2602f3d849d973f57b93b5299f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/测试将在10秒后开始.mp3",
+          "size": 32877,
+          "sha256": "ae76e5c119f61ed813d8671d4df34d295f601f4c130c5ab35fa450d093fe0cbf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/请保持.mp3",
+          "size": 13677,
+          "sha256": "42a2d037dbbf5093fe483d7aea389047afaa8b3e8940f569d790de3896fdb330"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/请减速.mp3",
+          "size": 14445,
+          "sha256": "7a956c19c18f39e77525b3b04e461cc8bdfd11f106e6b86a43da417f16c59869"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/点.mp3",
+          "size": 7917,
+          "sha256": "4b6b9a6975c891677132daf4a49799484a86323c76930efbabf7133c4dd31f78"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/当前心率.mp3",
+          "size": 15597,
+          "sha256": "80e99a14ba07f39216a8b6e8940b14d8684cc55b5c447f97f18ab654d093d05d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已跑步.mp3",
+          "size": 14061,
+          "sha256": "ccdcaa8fbdf3ac7cf7b572a16d4df466577a845eff165fb26427c24827bf9752"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/200.mp3",
+          "size": 10989,
+          "sha256": "a399438ac1cea301d28436db4ba287be07b35eee823b576f3aefb7a164844887"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/80000.mp3",
+          "size": 9837,
+          "sha256": "84eb45597aa142d6be8a5b4ab7d1301c531307ec990af76efe8e1561bf60ae83"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/当前跑步功率.mp3",
+          "size": 19437,
+          "sha256": "9df03fa4e98e32797ba41980a3e41cfbfbe2af2ad90c845b265934a8f07c9886"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/3.mp3",
+          "size": 8301,
+          "sha256": "e0384d8af0dd9b8fd7ad4b6b889e21d517cb9e1311c0dbe1bdd8ae431fb18443"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/5.mp3",
+          "size": 7533,
+          "sha256": "e95c1206c90a1464d87762d84fe584402943f7e238bd23fda38f9f4043c40390"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/20000.mp3",
+          "size": 10605,
+          "sha256": "646de24acfe1663ea74366281f37922ff63b7d11619c2fe9e5f245712de9af19"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/超越自己最远跑步记录.mp3",
+          "size": 30573,
+          "sha256": "49364e5aaa0cf58a55ab9fffc168afcb4fec6e078c9d3029027c8108ec497243"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/30.mp3",
+          "size": 12525,
+          "sha256": "798b866fffcfc5250914cc4d38c2cef049078c93ca552c9ebda80f3f4266a978"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/已完成目标的百分之.mp3",
+          "size": 27117,
+          "sha256": "662a91be58adf5ad45b307e5efb7bbbede5df8ca143bedb782118d0ca6e19f3a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/极限跑30分钟_请将心率控制在.mp3",
+          "size": 52077,
+          "sha256": "c3e8a05922e3f6b577dae7ae40318add1c054e505e7d4e10145a5584600ef0bd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/心率较高.mp3",
+          "size": 15981,
+          "sha256": "4b18ff4b7e839dca35752ed9f2c25b72bbc87d378656646e54664e498d34aede"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/分.mp3",
+          "size": 8301,
+          "sha256": "3d2d107a2e3cc2a5a3184de78df975828cb1a43bf3e16a0c6cccdd88056578f7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/慢跑10分钟_请将心率控制在.mp3",
+          "size": 46701,
+          "sha256": "8ed421695ab819e8ace6b25ce1949c6dc23717a6e4e9349118b0356e1c5dd3cd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/8000.mp3",
+          "size": 10989,
+          "sha256": "0197484e61f0a59ed9295a29783d0adf1f2330906d0543b57139686ed5128062"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/秒.mp3",
+          "size": 8685,
+          "sha256": "23a0b16a4a899ff2b00060fe487563f9d0f0aeff0467cc13d5b4dc6c98e57772"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/300.mp3",
+          "size": 11373,
+          "sha256": "0ff59f0080d128f4e436301b139737c96696fd3249b9cabefd219923f579c047"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/8.mp3",
+          "size": 7149,
+          "sha256": "edf35e5e3c10d0dd0480f8a378a2d901eb28f9989913b251c12fffb0a1b999f2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/7000.mp3",
+          "size": 10989,
+          "sha256": "f26817e3a069f51bfd08102dd05dc8d72f130f15fefb96ebdbdec465ce892683"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/请加速.mp3",
+          "size": 14061,
+          "sha256": "f608a9ecf6fd75a1696afe73dc98c460cd3c9e0900a353ce52e92b110d2ea6bd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/下降高度.mp3",
+          "size": 15981,
+          "sha256": "2c4dbd983b61cb756fbfc0b938a30a63524b3d440803ce6b4a7853d546f20d56"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/70000.mp3",
+          "size": 11373,
+          "sha256": "dd4059ffbafe10ab002215e830d625a99c041b9ceb08505e61c667c0f466cb51"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/测试还剩10分钟_继续坚持.mp3",
+          "size": 41709,
+          "sha256": "823e875399eac747f10391114234960eb72978d812fd8d099644577607d4f1b3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已健走.mp3",
+          "size": 14445,
+          "sha256": "3da3207372f4b128a49c8135ad7bd21b4ef504181d4279040f2eaf18e128e8e8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/10000.mp3",
+          "size": 9453,
+          "sha256": "9d61ae31649b126e41a229c6c87ff6c43c664dd1d3b0ccab3076c0c5f1f6c2d4"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已落后智能陪跑.mp3",
+          "size": 25197,
+          "sha256": "7aab0a8fccbed348d28c1d333472c642b5cacec1c50390d13ba9054667901d8a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/测试将在10分钟后开始.mp3",
+          "size": 30957,
+          "sha256": "a6aad961f81df55137a79611e8195d1aa5d3fe5b6dde1a1c97674ee8484ed060"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/当前速度.mp3",
+          "size": 15213,
+          "sha256": "7e2bcc3303c0f3c3fe0f1424920a209d8abd656d31a157f44e0acdd62be9dedb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已消耗.mp3",
+          "size": 14061,
+          "sha256": "e0735a80611730024340a38b85b1e431322e4e0e204a027650210f054e5a0b08"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/700.mp3",
+          "size": 10605,
+          "sha256": "a340e627160eb21f8c6fae08b783a277d941ac3c1f99bd2b571c44ca8fe75698"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/补充点能量和水分吧.mp3",
+          "size": 25965,
+          "sha256": "539bb9254b08fcf3692e6ab82e7bcdb68012614f658b75472f1051773c571a52"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已完成运动目标.mp3",
+          "size": 24045,
+          "sha256": "440767eed1c8da31800512f0883eea60d81002ec33a10ededd911f92adf7378a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/9000.mp3",
+          "size": 10989,
+          "sha256": "ca79d95918789b8d0559029847dff9bd8d1c327da5af7c045a5226b5bfb810b9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/千.mp3",
+          "size": 8301,
+          "sha256": "7d777f131fb6921b985c2104a4a8dfe2ab9777e03773921b843c25d446d69828"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/课程已结束_做一组拉伸放松一下吧.mp3",
+          "size": 50157,
+          "sha256": "1ed849ba8c3f360b4a841aafdc832598d1a44b37dc5290a387ac744e54122598"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/次每分钟.mp3",
+          "size": 18285,
+          "sha256": "e46be37229d9b6a163f93066e511b8ef159f424e73d173255f8b5f347b5a2845"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/90.mp3",
+          "size": 12141,
+          "sha256": "04a8a8f14ab800d62a9dec777be39db753209691d2dc8c13ba8a858f97bdd016"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/2000.mp3",
+          "size": 11757,
+          "sha256": "0f17762aa383b87c49a2167b9b5f4d610eb78d39517c48cba474b64c09ba17b7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/30000.mp3",
+          "size": 10989,
+          "sha256": "46afb2a188980fcec940cdb91eb460c832fc50229086844ede0568ea60d55f08"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/卫星信号弱_请前往开阔区域运动.mp3",
+          "size": 50157,
+          "sha256": "d48c466b5dc1494b62e83d46ffb035a16b878ecfb69935db8db1207e62155cf7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/小时.mp3",
+          "size": 11757,
+          "sha256": "eb0eab6bf537f7f68b04334f314918cf0c20bdcaee8a757fffc6a275595a4d86"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/运动已结束.mp3",
+          "size": 17133,
+          "sha256": "0b3a6f4cf626953a1ca2273c852d0371aceaa6ca60e16b9d98dc34227683472c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/100.mp3",
+          "size": 9069,
+          "sha256": "068957e0d0f992a14e1489014c0a9868d53ff7207aca59b9103a178245058294"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/瓦.mp3",
+          "size": 9453,
+          "sha256": "f996f2a1734c144f6cc265085ed9d16b08cbd8607133f3dfafb4baf824df8d7d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/千卡.mp3",
+          "size": 11757,
+          "sha256": "db7e2ea9e957207a880089e60d3f8770ea5fad50b82b3bed0ea6e40cc1165f86"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/50.mp3",
+          "size": 10989,
+          "sha256": "181b5934cc936e66719eba34b236836e4879d0ebc69353c352ae3dc3d20914f7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/定位已恢复.mp3",
+          "size": 17133,
+          "sha256": "b7276f8acc99027e72b058e0d3e9d57a5e5873a892476035ef6392e7b0d47c25"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/功率较高.mp3",
+          "size": 13677,
+          "sha256": "7388c615c03ba742a4f633b7335d1e535037a6bb86e1b72390b9d7eceef24f1b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/千米每小时.mp3",
+          "size": 21357,
+          "sha256": "1faec94ec1d511e2422d0e4ba580265eae4cba38642d57c6f19ead5b4c385607"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/20.mp3",
+          "size": 10989,
+          "sha256": "0648c161c43e8d2917a280a1c7db67170a1784f9b6cd6ce81ada9a7c98445c18"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已领先智能陪跑.mp3",
+          "size": 25965,
+          "sha256": "f26a0f309f90a1e63bf93cdcbaa313609a53a762c744105df70f9711397b59dd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/500.mp3",
+          "size": 9069,
+          "sha256": "f9ea7af35e38b52e5529334669be291a0827cd37d68d1034fb25fe385c596e4d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/40000.mp3",
+          "size": 11373,
+          "sha256": "391c6500fd0463986bd50dd344d7e95e286e3b883960a68063933555a61a5f70"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/80.mp3",
+          "size": 9837,
+          "sha256": "bc02f0a90527a1868bf9263280507e78532670ae3cd73725d417762687bad7ea"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/6.mp3",
+          "size": 7533,
+          "sha256": "3fdb532784943fcff51754238ef469d6db94059897861e98ae1a294788ffb045"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_210_per_2mins.wav",
+          "size": 127042,
+          "sha256": "4f534cd08d353320ae5038d6066a20badd228443e1a62f2f4bd5fc8e21d569b3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_95_per_2mins.mp3",
+          "size": 49088,
+          "sha256": "2ba34b0c2088fef0cf66b278c620260702c07f54e2e252dd84007bd0d1b48e98"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_25_per_2mins.mp3",
+          "size": 127672,
+          "sha256": "0bf354bf57dbf68bf75b2d2a9168173e4f5427fbe03cee91b4e279b819ed5853"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_35_per_2mins.mp3",
+          "size": 95216,
+          "sha256": "0ae204e8378da4bab0e707229c954970e06145c74d23dbc34b4dfe6cedf4b808"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_115_per_2mins.mp3",
+          "size": 45808,
+          "sha256": "bd50ba2f73c8d0b8151c070a52ca9dd181bbf1c73e6f8b029a950b1f0fc7334a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_420_per_2mins.wav",
+          "size": 67022,
+          "sha256": "6c457cb733cef915aecdae147b05ff4effb82bde426686ac7f22a23731697114"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_90_per_2mins.mp3",
+          "size": 50340,
+          "sha256": "fa35c0674d9f0cb2987b7ec2e6cdbed9d547e501afd37bbf6d9c5fb66e717326"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_40_per_2mins.mp3",
+          "size": 85900,
+          "sha256": "4c0a9c3099021629453335a10c5c6e6c96c6f7c2a714f6018751e6092640f73d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_400_per_2mins.wav",
+          "size": 69766,
+          "sha256": "45dafae527070d627be4ec804cf2e9a15d4d4b30856b5b253cdf4f8ef27d672d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_190_per_2mins.wav",
+          "size": 140310,
+          "sha256": "fb058045cae19c79194b61de3e767523a84b473f1cbde226d13d4e421692a220"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_200_per_2mins.wav",
+          "size": 133476,
+          "sha256": "08334a945bca784dfbfe2a1918605f1b5155846b9cf66830bfd6c4d657987962"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_15_per_2mins.mp3",
+          "size": 203328,
+          "sha256": "7267a715aa9c107820e63d358581e90ffc16ab06d080bc23b226c0503b9e14e0"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_75_per_2mins.mp3",
+          "size": 55248,
+          "sha256": "9246c9c0eaf8997f53a3a0f662bd5397587e903ec68bea584686e64d1a12c664"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_70_per_2mins.mp3",
+          "size": 57652,
+          "sha256": "87118784ba32e2dc6b32ee28d1fc1122424ce3e7f013212d53bce224b5f71e21"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_150_per_2mins.wav",
+          "size": 187616,
+          "sha256": "23fe30469225272ed7498e7bdd661955b66472a22daf34d00ac7243d5e628429"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_300_per_2mins.wav",
+          "size": 88966,
+          "sha256": "d4dc15486d7bf2c2cbe00e6b1fd4f27aa6914c8ca51a7d6eda097f41b230bb4c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_260_per_2mins.wav",
+          "size": 102426,
+          "sha256": "ff2563a22a0c6f4595f460f2b93610d9bfe0627345b4ffca6d9d154f42cd27db"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_360_per_2mins.wav",
+          "size": 77040,
+          "sha256": "088dc8e6bb71fc8e33333cff354c2d65c39d8c2944fb6aed815f006cb10789a4"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_60_per_2mins.mp3",
+          "size": 63597,
+          "sha256": "0007e074c9a1dc27e93e3468bd5f6abd4a5fcba86c695f2ec84a9d17acd636b7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_50_per_2mins.mp3",
+          "size": 72452,
+          "sha256": "e15b04261da86d8eaf84c4b1cdfcfd5bea8656effa6256fa315d2eebf57f1240"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_160_per_2mins.wav",
+          "size": 178890,
+          "sha256": "753d9e3830528f7b20bcb4c9281b5a35128b681a1d6fb714306848025298d6a0"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_30_per_2mins.mp3",
+          "size": 108564,
+          "sha256": "504667ae789dab8991b3b4962d80f6d3b3a16d3beba6748062933f6361ec576c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_440_per_2mins.wav",
+          "size": 64530,
+          "sha256": "74b910202d75576bc2f12e2de83d6b739672bced5aa36d1c4741c388283219c6"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_180_per_2mins.wav",
+          "size": 164510,
+          "sha256": "5c969fd9ec31dbb6b0a03b90bc4e7428ff56c20afa1ae72047229f92fd95685e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_380_per_2mins.wav",
+          "size": 73672,
+          "sha256": "1bb7040566eb36996f457e8e8903ce8f5443d699cc19c164db5cf7f311e1b20f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_460_per_2mins.wav",
+          "size": 62254,
+          "sha256": "c3a0629371a4b43ac46d0b9a053dd3d1c8fbb6369046ac5669ae7c5e2e28fc72"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_240_per_2mins.wav",
+          "size": 110788,
+          "sha256": "053d2d1a0a8afcdef7eca47f9f50ab400dd2951d1f1e56f6b86903ce6509ecae"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_130_per_2mins.wav",
+          "size": 209484,
+          "sha256": "2b9c90542287cd977de51641125cfb0f857d7c6f23d386e549da8ee1e981a9ed"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_220_per_2mins.wav",
+          "size": 121176,
+          "sha256": "9f25a2ff853232b4b0931f0f0cf262ba0ac725aa28ffb2137135ca355238de70"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_20_per_2mins.mp3",
+          "size": 155996,
+          "sha256": "47f449e03bae6dd8e2323ca68607b16edd44a2148e13d37db24b375944cf080f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_10_per_2mins.mp3",
+          "size": 299044,
+          "sha256": "f8039f6c39bea061db29a8a030118e42abd72167e0e6f48a321948a653524edf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_100_per_2mins.mp3",
+          "size": 48412,
+          "sha256": "01e6e38b0002bcefeab1c6b88d17deacc4c3043df2794902781ab4003ba7b205"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_230_per_2mins.wav",
+          "size": 115694,
+          "sha256": "2158dfc1e09b4ceb79ccc1e6260bf0ffeb3064e6f7c28111185d12f1db5865b6"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_105_per_2mins.mp3",
+          "size": 47145,
+          "sha256": "6572324bc09bae9346f5d2d700425f141dd9ebfa5ca7a1fdbb657e058f9ba0b2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_45_per_2mins.mp3",
+          "size": 78312,
+          "sha256": "9745432cf4d549599a0fcc60541294097f757e64b98377ef868b29ac490e4dcf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_170_per_2mins.wav",
+          "size": 171124,
+          "sha256": "f7fd5495bd67e8a9dc334446f8bb0e1c3e777a95fd8377f3ea16a6e218bba639"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_85_per_2mins.mp3",
+          "size": 51592,
+          "sha256": "a5896a0617062588da0f7534bf95c8baf525be8b9d863b1680b400aabec997e1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_480_per_2mins.wav",
+          "size": 59292,
+          "sha256": "58bb6caea4f797bbb150c0f6a6d4fcc0e7695e5f454adbb0977758dd469b36d2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_55_per_2mins.mp3",
+          "size": 67168,
+          "sha256": "aa495836128c9b41153ad774a5b9dead6da1755e8f852205e10a2febad7f6ae8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_65_per_2mins.mp3",
+          "size": 60056,
+          "sha256": "b06e2c2cd1cbf48803777045d18b31e81b80c1bb0c93d4313081c43fb7ed01b8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_280_per_2mins.wav",
+          "size": 95216,
+          "sha256": "7fb9b1cb7569c95e7316c1514ee55dfbf288cbcd160764bb18c1bc27cb74da87"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_120_per_2mins.wav",
+          "size": 223394,
+          "sha256": "346f1990f2bfbab46b2711eb2884c43d54066e37da028336092fc94797de8731"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_5_per_2mins.mp3",
+          "size": 586568,
+          "sha256": "5ae11024653a846cfb218342a8920785478ce005dbd9e4e76796b400e02c4fe1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_80_per_2mins.mp3",
+          "size": 53420,
+          "sha256": "25dc3a455aced53dbf95b148a9047a36906da2ca57a6a79d37442c9b0476b40c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_110_per_2mins.mp3",
+          "size": 46484,
+          "sha256": "88bb93bad14b8901f88893c8ce0614959d2717fa04e25cde203ac72855840652"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_140_per_2mins.wav",
+          "size": 197686,
+          "sha256": "82788c2da52f30ed2cf932ca8f0f8be82d30bbc94001c43b0c848aff45fe6c05"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_320_per_2mins.wav",
+          "size": 84166,
+          "sha256": "111af14ac6e5cc5a197ae73fa38c37a57b20a76f2583d98a8d42bde833eec85a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_340_per_2mins.wav",
+          "size": 79742,
+          "sha256": "0cadcb40165c0ad6fc4e2e5a3789fd8ccf0ca1628480590b1568e4e833c05819"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/3_9_28.csv",
+          "size": 1279,
+          "sha256": "fb2668c904910fe0b646b9c25fef27c18142858ae2cdde68a1036e3a8fd742aa"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/1_4_35.csv",
+          "size": 435,
+          "sha256": "b0d245037c6cc1d3364bf0bf25d99c115c97aea0d4d8912d27395e42f3abaa76"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/list.csv",
+          "size": 115,
+          "sha256": "8c415a2cf789043b324df0a21babba1c3224991d70a57c0823f399c92aa28198"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/2_7_35.csv",
+          "size": 441,
+          "sha256": "c2f259671f12118bae44b777b882107d4118fb63f69a94d5f33840df52718a32"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/3_10_38.csv",
+          "size": 1280,
+          "sha256": "9119cb7c54a65b020b91cdb07f08a036fde9e6feb233cc89253cf08257a5e058"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/2_8_65.csv",
+          "size": 435,
+          "sha256": "930ed2882dda6cd095fb7f1dc48e9689af7e2afe7f705f4ade06c07e120d9179"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/1_6_36.csv",
+          "size": 1167,
+          "sha256": "3822fc48728bf8a9efd042d5d9d527b2a36b22e184834f7c2b6b98ececae8037"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/0_2_23.csv",
+          "size": 859,
+          "sha256": "bf470285b5b35be2759bc432b7577c95099d07564a82631ff05588ba9921b1d5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/0_1_17.csv",
+          "size": 886,
+          "sha256": "e3b6c384f384d597c36c83beacfbf152cab80eb8e934db0628893a66438d86bd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/1_5_45.csv",
+          "size": 435,
+          "sha256": "79a376ba8e4fb2796943e36bc4ca8d9068d5602ce09a5c150f488b3c4d970aea"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/0_3_27.csv",
+          "size": 432,
+          "sha256": "0f8a51c1e03602e48030810daf93e54300fc23f96e1c6323c1c93cb9a985077e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/运动目标_累计距离.mp3",
+          "size": 41709,
+          "sha256": "8b131d9ff9b5a68a28f645b26f627feb7c1d97fa065db6fc4418f12ecd29e2ba"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/公里.mp3",
+          "size": 11757,
+          "sha256": "ddd3847691a622cf3d989c8c97a4e27531dced6e23b443fe3b494bd4c84eb6b8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/次.mp3",
+          "size": 10989,
+          "sha256": "27792bff8e7d76e582fb334d6714e7ebfb2dbd63133a8000cdce762d6ab1a704"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到基础慢跑课程.mp3",
+          "size": 73965,
+          "sha256": "295aca268e7e98cf9b2cdbf628acb9fb5f59222f98747f1cb957d83ffcb2a565"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/分钟_请将.mp3",
+          "size": 58605,
+          "sha256": "66cef8c38ddac2c793e848347f66c2c34d7ded780306ae26522a2a2e29b3bff9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到基础有氧耐力跑课程.mp3",
+          "size": 82029,
+          "sha256": "58c910e5e18e95e13907cd64a668da61f9490e11e07a7da8d93a4b99cb21a089"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/次_分钟_当前心率.mp3",
+          "size": 52077,
+          "sha256": "0c9c5e754e52520cbd20accb89de3fe16344987116026596201219a6da81561f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/做的不错_当前配速.mp3",
+          "size": 44013,
+          "sha256": "2c316c14e3083f8962b5b6b4a33585b3b42692c830c797dfa49b1907eb732476"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/这一阶段的主要作用是.mp3",
+          "size": 69741,
+          "sha256": "bcb5ef97e6fd4223cf7286628e735f6fff8f9f710ec5e23b17267a2aa1bb3155"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/心率较高_请调整运动节奏.mp3",
+          "size": 83565,
+          "sha256": "562c47ed7c68ece4ec283c8bc167c19cedef5d885aa49c48d48bcb7627ece1f9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/分钟_补充点能量.mp3",
+          "size": 53997,
+          "sha256": "a7ff552f8513f05f95813e3a1542dfcc48138af8ccb212466a06543917c4884f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标距离的百分之九十.mp3",
+          "size": 91629,
+          "sha256": "525f206cf9600621b8161a230b8b86f44610019065cbcd818d8a75d9be0673a8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标时长的百分之九十.mp3",
+          "size": 95853,
+          "sha256": "13ab05de9aa64f8e4719dff85546e35a9b2eba7fae6ff8f0c651a91de9946c14"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/你已完成.mp3",
+          "size": 17133,
+          "sha256": "1ba9cf476fd34ed8dea7530497636696b783ae4217c36972abdab101d8d74379"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/分钟_请将心率控制在.mp3",
+          "size": 53229,
+          "sha256": "272be950a5d972c65e99b2fcbe978cae4d5c8aeb9cbb7a7044e9f7d777f0b1c2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/接下来_快跑.mp3",
+          "size": 29421,
+          "sha256": "1bc88c9e18e775ff2e7656b65c383413c22e7d4d2065b5e6fa6b0fca42573bee"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/提示音.mp3",
+          "size": 20589,
+          "sha256": "e3f144822e149415bdb18e042299527ba5d31ea8825d2da91131a0f47457b9ef"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/个.mp3",
+          "size": 9837,
+          "sha256": "62ef5555f5bc22a568af119a86d0c48f6b0699855577adec88dc55068b73a309"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到进阶间歇跑课程.mp3",
+          "size": 71277,
+          "sha256": "f5eb1ca751c322064a4938d0652a589f1ea2a3e07bb8c2a6040a9fc881d7eb5c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/运动已暂停.mp3",
+          "size": 73197,
+          "sha256": "6b3f1c3733d43694af76e2a5d28780005a44a873f51342c040e7f139a2be2306"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标距离的百分之.mp3",
+          "size": 55533,
+          "sha256": "8147e0d781fa23c636820ddafa24c8fce210790e7ae8c183b7639aef801cfd85"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/至.mp3",
+          "size": 11757,
+          "sha256": "bc95d60f8d28f679e35f2b01628f3099f21b0ca4d862520f584073cdcd4b2ab5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/千卡消耗目标_用时.mp3",
+          "size": 51693,
+          "sha256": "183aa30253a34fde765be8630eeb1b19633c401def6ebc23b7b54050c291ec45"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标距离的一半.mp3",
+          "size": 85101,
+          "sha256": "f63c90280f14d642500ab044c0ffc9d804e1bd7fe8d03fabde121fe5518fa7f2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/千卡_已完成目标消耗的百分之九十.mp3",
+          "size": 95853,
+          "sha256": "eae74c479df63b35ddf5d3171f0e2953f9ef47f496af2dc28ec663f3b07c495c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_最近一公里配速.mp3",
+          "size": 46317,
+          "sha256": "3dc2a464fb161b0728e48b6e32e86a23559cced99630b5353a5b9f53f0655808"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/心率较低.mp3",
+          "size": 66669,
+          "sha256": "2adfdae42cae5d2f3233daffc1cd7bb01c9939a847b5cb5338ecffe1ff54542b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/当前配速.mp3",
+          "size": 20589,
+          "sha256": "1ad010a4ea7981135f9376c053ab3ff44a1bd213b16a7dcb8ac3be9dfb947617"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/你已运动.mp3",
+          "size": 18285,
+          "sha256": "bf25e1b63e954c009a3dc0f419416c1ad50d9c64f5e88ced30400fd014a217a7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/做得很好_当前心率.mp3",
+          "size": 39405,
+          "sha256": "b0ef731820222600189638d050471a563372af26ee0e86514a5a12753bac2e38"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/用时.mp3",
+          "size": 15981,
+          "sha256": "8fabb96785a647d8cb6c4a16f5a90eb5f3f5b99b30338526bbeb08db1c96df62"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标的一半.mp3",
+          "size": 78957,
+          "sha256": "48d818f64bb7baf047a5f134200d30a2a47e3eefe9b6e4b81614b5cba3dbb7df"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标时长的百分之.mp3",
+          "size": 59373,
+          "sha256": "2aacb62e366df3e7d8dfe8faf13dae304559097ac453c7b2717aa3b8a9927af1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/课程已结束.mp3",
+          "size": 61677,
+          "sha256": "6d072d2c59734aa789a027738a53867c0404a1acabc95d88d26272a5601e2f40"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/做的不错_当前速度.mp3",
+          "size": 40557,
+          "sha256": "5d04f67b8d1f2e819105f42a0c3eb77f07c4b44e3fdd44274bd6d57f4e17d563"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/现在_慢跑.mp3",
+          "size": 25581,
+          "sha256": "9edcf083befcf9a709a01d8feb3bbe334f3d4798d73ff3a52a7b59c7c874c3bb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/当前心率.mp3",
+          "size": 17901,
+          "sha256": "1cacee738925ed75136d5a3e677e2ac3df320e23da26edaa6adb92fcd06c91b7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/次_分钟_保持住.mp3",
+          "size": 44397,
+          "sha256": "e08d3e2edf0c622dbc424842e20749848e7fe95752f51d97f36f4211514a48b7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/运动目标.mp3",
+          "size": 20205,
+          "sha256": "eb227c2c83721961e97f8ab4f231654a2263a0e42a673cde9c08bec22ffc468d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/千米每小时_请保持这个速度.mp3",
+          "size": 55917,
+          "sha256": "6333a78babaf39488fa2724b5d7007f906dc3618f81cbafced0f4740adf061a3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/恭喜你完成目标.mp3",
+          "size": 25965,
+          "sha256": "e4ef2f717b1b6e3f0be3c8e7540f0771e0117cc7f2a1172775f43cf01f113007"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_最近一公里速度.mp3",
+          "size": 46317,
+          "sha256": "14a4fddb17346d12bca355cf7a9603fe23895a70ed86887c9f92e2cec5f87f43"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/次_分钟.mp3",
+          "size": 24813,
+          "sha256": "49ad22a2e1c08e47b741aa6266594f1825238eb83b61f22ce9b6a6781d818522"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/接下来_慢跑.mp3",
+          "size": 26349,
+          "sha256": "017fa2dbce85bfbc1775e3b66a4b0d0475aa986f3a1cdd7589bc4a43d0a987bf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/分.mp3",
+          "size": 9453,
+          "sha256": "66978e5b75bceaedfde7f2c7d693e6fc7325a52f8203481b64eaf2631856bd13"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/公里_补充点能量.mp3",
+          "size": 52461,
+          "sha256": "628301b9e7248e2e236598e1fdcc550af50e6f26b4111866001223db591b2978"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到进阶跑走结合课程.mp3",
+          "size": 86637,
+          "sha256": "44cfe5fbbc0e0e71f74266bf748da03ed9ba8c7c11c5cf31a5961e38f25b875a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/现在_中速跑.mp3",
+          "size": 25581,
+          "sha256": "847402ffca32c1638f526d5fd32cb747ab3cf2c6052af9e4b2f615bd9f66bc50"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到基础跑走结合.mp3",
+          "size": 80877,
+          "sha256": "1bdb434299234618d5a29118d3343e1eb5bc19800715b62a524a2973a4b4a531"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒.mp3",
+          "size": 14445,
+          "sha256": "9bc4a8473ff9d282f4360f2744642123eefb5884424f67ecd793d22db26feafb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/千卡_已完成目标消耗的百分之.mp3",
+          "size": 61677,
+          "sha256": "62ed7ac1e182ea89f2f70236a102f4cb026666632c13b0d38c34c2e269fcebd4"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标的百分之九十.mp3",
+          "size": 85101,
+          "sha256": "e94673d95707f358369d1a73dcbbd0b4d00d80c60d9a5647bed9048318a96e90"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_消耗.mp3",
+          "size": 33261,
+          "sha256": "e437e983743418e0c59dedca8e4da23186cf0a1c2b4c7d8fcc31f3d87cb97da3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到基础间歇跑课程.mp3",
+          "size": 72813,
+          "sha256": "aeb6ca6551e9d5cc1720fe8f5893a087fcd744a0b55299c7bfe9df9fbdac32f8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/恭喜你完成.mp3",
+          "size": 20205,
+          "sha256": "a4328cb9e06bda3390d67add2d222e0744604c23867155858aa701e43f90cdd0"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标的百分之.mp3",
+          "size": 52077,
+          "sha256": "613af5459bddd4d7f9c9b3e2370b4cb255c874e9fa6908ded98d20067c6412cf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/千卡_已完成目标消耗的一半.mp3",
+          "size": 97773,
+          "sha256": "e841eff8975602994d2b321c56b55c01daf295064a81f4447a8e5757c6d39dcb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到进阶燃脂跑课程.mp3",
+          "size": 78189,
+          "sha256": "685774290975f476fafd3157bea896e50dc2aa00cebaec62e11aec273dc49357"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/现在_快走.mp3",
+          "size": 26349,
+          "sha256": "f1758d197cf0c920f5589d1a7a8f35a4d96968aabdfe528322c9a137d3ec481e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/当前速度.mp3",
+          "size": 20973,
+          "sha256": "a07faa4777027dfd307d21079ef2899a5a4917d42eddc88b94adb591a0829011"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/定位信号弱.mp3",
+          "size": 60525,
+          "sha256": "171b622f000cd4998106c9c805f51c189a31171ccabce0924960bfbb475d2b5e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到进阶有氧耐力跑.mp3",
+          "size": 76653,
+          "sha256": "5cb8d4ee95f1d5ee26ab37de68ec1f780cbbfb55ae089ec94021b05ccec9eee3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/心率较高_放轻松.mp3",
+          "size": 69357,
+          "sha256": "59381beb48543d4a2ceac6f907e32ea1b36511865b8b0864503dcb79579d62de"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/一百五.mp3",
+          "size": 13677,
+          "sha256": "9a377077e94645f2c28a1a3732a20547df09c0c1a6f4ff012ce28d420e7f671e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/休息一下吧.mp3",
+          "size": 18285,
+          "sha256": "35886f9f9192da9257435239e7dc588aba2ce1c338591711ce5db56274b38425"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到基础燃脂跑课程.mp3",
+          "size": 76653,
+          "sha256": "550b1a531b38cc1832a2c974d660bf9fd0d145349bc7b43ecbd2824a6a8ddc30"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/心率较高_请调整呼吸.mp3",
+          "size": 81645,
+          "sha256": "874e5e29fa84a4055017269d773eb092f69062f49bb9b81aa9299038be761c83"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到MIIT.mp3",
+          "size": 85101,
+          "sha256": "19b33d9006daa0b2bcd470242a7ce6bbec17b2b153a3a6e833e70136019c7ec0"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/定位已恢复.mp3",
+          "size": 22509,
+          "sha256": "5fbf07da649fa84fda0c900a2f4c5dd5720fa45ac10a6fa4da62bb9b5818f541"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/千米每小时.mp3",
+          "size": 26733,
+          "sha256": "e259740263f0c7bf6fe0b0730e7cac97e3c245eb83ce0dcd26bbdff5774a79cf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_请保持这个速度.mp3",
+          "size": 42861,
+          "sha256": "f7ecd84d489094aaff1e6528dbfdfe6f4b17f8ab5d93cbf24ae7be5e340867ab"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/最后_快走.mp3",
+          "size": 28653,
+          "sha256": "d08a0c2121fbd9874336d7989fb1e9f4afd9fc39a038e6a9de7b32fb69ad66cd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标时长的一半.mp3",
+          "size": 88557,
+          "sha256": "4f5fec594c7d60212eed28e13edcaeb738a3b2e8c12625456dbd6664994ff52f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Robot.mp3",
+          "size": 28653,
+          "sha256": "fdfa367629db19904dd96a66fd0409ef3ff511904c62a7aaa1e137b8447d94f1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/camera_click.mp3",
+          "size": 4077,
+          "sha256": "dfa8291da8770a2a3780aef4b442cb549db875a4cd4d7c45b3cf602a37081072"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/AlexaAlarm.mp3",
+          "size": 33645,
+          "sha256": "8f7a6a2b61a390580f94c6cbdff4df06d9473008540104b586990165a5da2f12"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Clank.mp3",
+          "size": 16009,
+          "sha256": "69bd6c01c3f4f8482acce682cd6fb8cce9f7abbb6f8731c4b7626ea41fb24d37"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Fresh.mp3",
+          "size": 37101,
+          "sha256": "48ed1febbf971f48f4fb99e3ff1caa78382f70e0ba8ca58021c509d50b6d921c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Flute.mp3",
+          "size": 29037,
+          "sha256": "0aecb3bed885efa5ca00f77a22debffef975be087944ae6155b49d0ba5690e49"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/MiRemix.mp3",
+          "size": 314349,
+          "sha256": "3856447986fb046b93016fe9300dbf7b705df683b79cc238d91f83f70a2ab9e7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/AlexaReminder.mp3",
+          "size": 29037,
+          "sha256": "49fab1dc75c6ea7e18ef1632a416d4d96a7b6ada749a667471f95b1387128268"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/AlexaTimer.mp3",
+          "size": 33645,
+          "sha256": "80b88295dd5e77eff422d050a2f2ca4324b02761ea079743c76b5570b38e3d40"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/NotificationXylophone.mp3",
+          "size": 31341,
+          "sha256": "063c82908b7f643ab85764703ba57418a0be21f1c8a5cf57cced6fbc52da556e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/alarm_volume_adjust.mp3",
+          "size": 32493,
+          "sha256": "05574343c8b162b3d38d5fec732b61c42e4de2a489ee0836763ab23fb1304d9d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Bells-1s.mp3",
+          "size": 25581,
+          "sha256": "dcf4c1bc8536d87ddb6f5f15d8439e5009fc9608edc9d3d6987b274a98e1a559"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Expect.mp3",
+          "size": 64749,
+          "sha256": "a88d73c08287aae8bce5b4386f8ae2c43a8aa959d35ba0ba4d4c9280a02c1246"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/AlexaAlarm.wav",
+          "size": 384132,
+          "sha256": "36ee64f6948185aac124e69bba5a1155fa569339db11f7d9bc13a8359aaaa6e7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Sunrise.mp3",
+          "size": 274029,
+          "sha256": "81e0ff26889ed0622cc6944735fb9eb2256a7ec76086951587a739ff05bca4d4"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Latona-15s.mp3",
+          "size": 236397,
+          "sha256": "68f42bbd6f239a7e0ee4a9988626d78902fafce4b6e09a39514fa7012114ea7f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/FadeIn.mp3",
+          "size": 15981,
+          "sha256": "48781170baf29749198298bb05fd27c8ed6deb4df51db4ee795b11330e43248f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/AlexaTimer.wav",
+          "size": 384044,
+          "sha256": "7d7a8783f25682318d0e92842ab2581c654655e91888595aaf94fc6dee9f726d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/music/sp.wav",
+          "size": 534294,
+          "sha256": "0190610d66d41d84a15b0a981a8f324662826fe201675dc2be779cb6f1ded6eb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/music/slience.wav",
+          "size": 1158446,
+          "sha256": "f0d0f59e0d3b99471bf3110069be2700100df3cacb64625ded350dfe34e6fe7f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/music/factory.wav",
+          "size": 1883738,
+          "sha256": "46aeb3a303a90c06bdb194cb075e49829bfb1ea0ea41fcf3864fcd393dda1091"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/music/1k_3s.wav",
+          "size": 296428,
+          "sha256": "ffe75d1d51e52005780aa6a8dca6634c68e9f204246ca81649871fb17f335323"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/music/runinspeaker.wav",
+          "size": 1963986,
+          "sha256": "2ef52747c75d5a1503eb919cde106d4b3b31f47fec927a9e74be8ee39844327e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/version/version.ini",
+          "size": 8,
+          "sha256": "186ae4a3e924bba36ba77bf8bb6b0e815afb3c5c1a58e7b89b7bd102cff853c7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/i18n/en_US/LC_MESSAGES/messages.mo",
+          "size": 136086,
+          "sha256": "f65abf43aeeb8af2887121a7f3cb9fbbd88409cec80be4a82c25b7fb8b86b894"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/i18n/zh_CN/LC_MESSAGES/messages.mo",
+          "size": 156318,
+          "sha256": "d8bc6f78d6255bd130bea19ae3a85a84719f56bb2e1206afcdb471a90def836e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/i18n/zh_TW/LC_MESSAGES/messages.mo",
+          "size": 140687,
+          "sha256": "8d105ad96e64e57cd2f7fb404df926f7637693ada566dd8adaf4c3e3077ff85b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/rainbow336.res",
+          "size": 679300,
+          "sha256": "c503d99f6e6f2f6467401b29e7659a91e5042ca2cb227af2f7fded5a274d2ec3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/charge.res",
+          "size": 102426,
+          "sha256": "b625cd01f161ce90070a302627221c9ad1829d92f1a94bee9945278d86bffc47"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/rainbow326.res",
+          "size": 679300,
+          "sha256": "c503d99f6e6f2f6467401b29e7659a91e5042ca2cb227af2f7fded5a274d2ec3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/heartrate.res",
+          "size": 1040473,
+          "sha256": "3a885cf2ce197afda42f0372ff6ac17b6aec55b3ec34573ef183475a0b9ac374"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/watch.res",
+          "size": 218764,
+          "sha256": "16f7fcaca2b324f4851f4e7d17d1429907b6502f415c80bf5061c2dbcdf71e8e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_widgets.res",
+          "size": 229468,
+          "sha256": "f2a28a0f0aca708b4dc99fd153d0800e9e573cf8f0bf643acbda7d43cb577afd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/miui_logo.bin",
+          "size": 57604,
+          "sha256": "0a7ff22b89f96b155b1524ccc26985edcc15349a82cc13381caf161d3a7511de"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/wxpay.res",
+          "size": 113353,
+          "sha256": "ee788464b654dad484b61e4d11728e976a250e51cfbf94c41e51d8470bf02511"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_widgets_preview.res",
+          "size": 195600,
+          "sha256": "36300c7232892928171b750bac9336d601946130b202c197eb3eca3cd81592be"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/timer.res",
+          "size": 178551,
+          "sha256": "b24232dae1ecc6c91708dbf0e298bf5e152c5fdd808753fcbacbb9b3eb78d975"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/stopwatch.res",
+          "size": 13325,
+          "sha256": "21c6d06a07d701514ce48df4112b4fd112371222f7a63a52befe7c486e911f0c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/easter_egg.res",
+          "size": 482668,
+          "sha256": "6d7fe413c8373c82baeed90edff6f144eb2ec7490e0079937c5144c175ed6f32"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/settings.res",
+          "size": 741775,
+          "sha256": "21457f6a6d9a4d0718837af9d43e94e353e8f634660472b2756b0544bb9624f7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/phone.res",
+          "size": 51559,
+          "sha256": "245ca20e7f47de236e3fe478438bf6c30919c9e76fdd9f44eb75eb22bff66823"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/breath.res",
+          "size": 2088073,
+          "sha256": "65da42b7e72159068da58b2f572b0827f4b097991f7af9b0648a926abe4f4dd1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/weather.res",
+          "size": 2580233,
+          "sha256": "922b3ddfb45a5698eece1119122f44933c8b087baba4cbb155ec545f7380def3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/aivs.res",
+          "size": 581706,
+          "sha256": "4df6932fc23a3af7eec5190a7b21c145a232edf8f417144a193ab8c2c59b93d5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/perpetual_calendar.res",
+          "size": 3976,
+          "sha256": "7018aa6adad82f3fa396f7f2362d1442015ba710eb163a6b24c376cd58860e18"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/flashlight.res",
+          "size": 29498,
+          "sha256": "e1e7a3e2827ed5eed29e0266c5761f9229e4170810cf0c60b69464ed2a371707"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_warmup.res",
+          "size": 33304,
+          "sha256": "1951016e5cdf41d2a4626cdc509cdc2a91c626a3f2209626d58c7db1c9e22f4b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/alarm.res",
+          "size": 47212,
+          "sha256": "50d501e1721b03e41e2eee331e4316fa60fcfe1b3d7eeafe5350d4b04ec820df"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/phonemute.res",
+          "size": 26809,
+          "sha256": "c1f3086b22ae28c1432cdc5de3016e42dde96cfd269874de44dd7f8724d2f80c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/home.res",
+          "size": 2052,
+          "sha256": "c2de19248c4cd489ce6809fa9a359daac056b7c4b84c38714384983ef2f03e9e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/rainbow80.res",
+          "size": 62124,
+          "sha256": "b2edfa001fdd1d99e6ec6d1d202a738fcecab098f8149d9e8bb26fefff3f5072"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/trainstate.res",
+          "size": 28577,
+          "sha256": "1110ea34383eeffcecc9ccb090f29c173a38f312ba343fd3847d8ab3fc64bfbe"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/check_tool.res",
+          "size": 17685,
+          "sha256": "ef2424427c67f8e75d8f28930ed2fcfefdaaa29932f685269250a5aac9410263"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/nfccard.res",
+          "size": 2438661,
+          "sha256": "4c23935f7935d968483e1d317642e9beb176f6e110bbd933f25cfced56137c25"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/mi_home.res",
+          "size": 284156,
+          "sha256": "81aa717fbb462a0352751dc8f837ff1ea7dfd5fdb257ef2c6be13388c32b7c04"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/media.res",
+          "size": 645544,
+          "sha256": "4f1fa5a5c0a722db8eaa146f02852b1c927c8ce82e2c63644a2df399e120acb3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/activities.res",
+          "size": 482954,
+          "sha256": "c42c80058ffd4df9d4a189a4083053c1459b213cf5058df53cae08c1c554eb4c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/tomato_clock.res",
+          "size": 9445,
+          "sha256": "5fa9c4af6535230e1711de289b19f55eafc2a0dffc6ed8c8e32f2ad1e2db2efd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/remote_camera.res",
+          "size": 547057,
+          "sha256": "97fcadb7d2af8e59e8ff78632c72ed6aa0c6cb12df71275c7101534f63c576a2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_realtime.res",
+          "size": 78754,
+          "sha256": "658ab92feb7d263d62e6ad89351d793bcd6f53dc62685da322cc9e50791725e8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_reminder.res",
+          "size": 138527,
+          "sha256": "f85076f63158092731d631c4cbf0d422f8a216d70ee4a055bcb3f271e37b4373"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_list.res",
+          "size": 830088,
+          "sha256": "1908d0c041a023f40c20239b00dffee2af55d8381aaf2b04fac5bbf6e77c5bbc"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/share.res",
+          "size": 159324,
+          "sha256": "c683707450681f2b20616a0a175387b07f45f13bb6cbd8c97fdb4009d3bfbaf9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/health.res",
+          "size": 17851,
+          "sha256": "baa445573b2df5b55935a4368d9afc2fc4607e613b32d1e4268c0bd18b366b70"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sleep.res",
+          "size": 330078,
+          "sha256": "cef3c441671548d97eaa07a703cf86b484dab03169545a351ce8616f357e73cf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/compass.res",
+          "size": 303392,
+          "sha256": "e9b17835fee488f4dcc537cd06b9bbd36f2776855e2f6f4d38ef93cb86a33352"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/common.res",
+          "size": 1743026,
+          "sha256": "f96606fa3cdda70775776875fae3e3f31cde1e4f2bfaec16093604303aa8325e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota.res",
+          "size": 27144,
+          "sha256": "0e522bea80db4a0b171a5009564b0ce300c6bf00cf0cd0e71672771852c06f1a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/pressure.res",
+          "size": 1363846,
+          "sha256": "9671372582a75435dd8ac9a2503b2d3c326191b81a42f5f7b1dbb2b290f7069d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/find_phone.res",
+          "size": 577451,
+          "sha256": "a72fa82c364934fa3fb7d354dcd7fc9a0b6f5fc357493272f303abf571512e26"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/setupwizard.res",
+          "size": 53196,
+          "sha256": "ac3f6a37d60b316d9094dcdf053223a6fbe1e12fda9077966c5b58e96076e9ce"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/womenhealth.res",
+          "size": 384496,
+          "sha256": "172e5a11e99768baf9d2744965e4cb8945088eef01c2824d46554fffdf929c32"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/todo.res",
+          "size": 2131,
+          "sha256": "50aef2ba532694aa0d6b335d7280c625045faa37cc8168c3369e67c2fa002bc6"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/pai.res",
+          "size": 292732,
+          "sha256": "e42d1166fd96761d6aacdafd141da7c2c37c92772942126e4dde31f7701c6aa3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/oxygen.res",
+          "size": 1165887,
+          "sha256": "1cb4eb2447aea716e20aefe7a0a65bc287d8a9acf0ce1e992394fd4acc45699e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/world_clock.res",
+          "size": 4202,
+          "sha256": "80c6e070dc0ac0895e94322e23795ddd3de8fa5e8094922f3a5536572eea7acc"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/rainbow160.res",
+          "size": 187444,
+          "sha256": "f5bbd153673803a3093d66fa1f34ea095014416e724fdcbf91c6dbf21a2e12a9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/alipay.res",
+          "size": 370047,
+          "sha256": "354f2fccb5790dc572e12cd15803126f59fa049a4e153b89cb008794f869ffaf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_record.res",
+          "size": 66178,
+          "sha256": "75678841af8cc39144c9a2dfb332d07941f5c5c8caa457cf4962e1cf4fcf7326"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_waiting.res",
+          "size": 49579,
+          "sha256": "70d3cb5f1a02f445390954f5a91cccb617a0c5d806e0253184411f18de34fe77"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/alexa.res",
+          "size": 374728,
+          "sha256": "feb1c5b591371514229e0e2a3a7ec87804846f3dd4912ac34eeca1f6e44a5420"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/system.res",
+          "size": 34263,
+          "sha256": "99470771d376c4c1bf4f566e03fd644337885ee5593c7bf789275a8d7f257c7e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/control_center.res",
+          "size": 342905,
+          "sha256": "fd3e1ff1e92142524f2f804d3e7ddf4a9581d32d04d0a713ebecceb5881b9e12"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/calendar.res",
+          "size": 208231,
+          "sha256": "6a91a8b6e3631d775d7ed2a6c7e9492b5df8a765c49fc79855bbc1ee98051c4e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/launcher.res",
+          "size": 357020,
+          "sha256": "aa9366bc403e1f548ff69c2f9fa529ab5e39fc67b3e70cb650ec327263e155d8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/notifications.res",
+          "size": 134371,
+          "sha256": "060749e66184c262013668fb0c581f8a6fddaa16e4d39824d9317c78e1320fd2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_setting.res",
+          "size": 73020,
+          "sha256": "50c460a22a7810706fdd85b68d22aaa68b1764c961cb1580e534be9f6989ad26"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/rainbow304.res",
+          "size": 599604,
+          "sha256": "41ca85385d4ff782bc39a8082f132b58ec4842a59039350dba3a7cd7d3151b06"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_transparent.res",
+          "size": 193888,
+          "sha256": "460ca3f7024d4db898f03622200fb565639b91d9afec27f9b1921984e4215ce2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_course.res",
+          "size": 14447582,
+          "sha256": "7cc87ca654161c1e7721b9b79ae91ec5704d0cadfcbadc7a6bf9b486ed6ddae6"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/qige.bin",
+          "size": 702004,
+          "sha256": "72d66f18d57d370a625fd0baefeff2de7f135474bc53a4da12852c88c324afee"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd012.bin",
+          "size": 702004,
+          "sha256": "0609ad48a90864a7fbc9910321ff0bbcef05f262772aa345d7a792cbcc41466e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/btn_bg.bin",
+          "size": 26948,
+          "sha256": "e0ae8356618a7136816c4367f2ab91324182ac182cc9096ad53f725875314c6b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd011.bin",
+          "size": 702004,
+          "sha256": "6c1f92a65176c1776196f7a82ea53387aac17d5ca2d2a667158d2f4c5b364b55"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd03.bin",
+          "size": 702004,
+          "sha256": "744c0c23bc51c99c9bfd208e572b45e4e8a729441adf110747818e1c00144dd3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/warn.bin",
+          "size": 10244,
+          "sha256": "3bb29ac653d38643f66bb7cdc68b0b1abb7dbe8c7ebba8d0894d78149fb8737d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd01.bin",
+          "size": 702004,
+          "sha256": "694576d3198398a610802f643e55617a39eebf9e34e30503afb988b19e1857d2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/instruction.bin",
+          "size": 11668,
+          "sha256": "67ff3d214b1dce4ff18cee82bcde9cdefea76c7b7b8fab734d57d957d4619b52"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd07.bin",
+          "size": 702004,
+          "sha256": "1fbe0ab223c2fb5674cdb92cd832d2f3968607863ba796683a3ad1f561f89815"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd02.bin",
+          "size": 702004,
+          "sha256": "7a2074c105704a6a07fad74b6a0f963231e77923761400e1510099c816f1e612"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd010.bin",
+          "size": 702004,
+          "sha256": "3a0240b16ec70a06111ec2d1f0023d979b27e5c6426c19fe4432183f7dd7e260"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd08.bin",
+          "size": 702004,
+          "sha256": "6633c361def796be7bfa48987c48610f78a9a61185079d8728d8ebb549182ccf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/true_btn.bin",
+          "size": 13828,
+          "sha256": "7a4503ee8d1bf034fa32253f8fb8b99c464657d649b7d9b12b4d2ec8c6eb3b67"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd05.bin",
+          "size": 702004,
+          "sha256": "ab38f2bf1db515d06f00901ecd69cd47d2f9a0f702f6c9101b91c6100904b33a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd013.bin",
+          "size": 702004,
+          "sha256": "dea9c6fd7fd4efc47160f8a78e73b29d9893b274b764971d9ff42764100ef2a2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd06.bin",
+          "size": 702004,
+          "sha256": "6ee53dde08cf3a2afeb8099bf41239ef1ec968f1f159c89babb8f1e41db59356"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd09.bin",
+          "size": 702004,
+          "sha256": "6af286257201742f1033559ab17dfbf0184fb8ec8494dedf006a41cc538446bb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/false_btn.bin",
+          "size": 13828,
+          "sha256": "544e0b7a6a7ab1c91132a3cd2d07df52f5337ed4bda7057d1ca297a2daf98c7e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/update_ok_ft.bin",
+          "size": 170692,
+          "sha256": "bbe70b1fdb7b044f48089fbce7c798e89041febf2ec5f6504957041f569d9e88"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num0.bin",
+          "size": 15140,
+          "sha256": "8002197df5260d31f3dee1c8136bcd6519ad5c7c9a4bdab1ce3fa0eeca817f14"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num6.bin",
+          "size": 15140,
+          "sha256": "c2c8bf2b62c80df1565e3bbee6413e4c2545cc88c101a0cfdc6cd3dfee8cf04a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num5.bin",
+          "size": 15140,
+          "sha256": "60ab41d6523be122f820f59f1f0631af2e74c16ebc4180df291373d5aed60146"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num3.bin",
+          "size": 15140,
+          "sha256": "9e168979694ec7fe9f57c3a2d7836e5e703e320f21bfbb24aea7d27f5588b740"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num7.bin",
+          "size": 15140,
+          "sha256": "7a7c26dd92f9e4fe1d6a43527ab156045c07004625bda571621dae8d665c2265"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num9.bin",
+          "size": 15140,
+          "sha256": "4e2b8ae679754496d166bbd570751fa94648f6ae4e1dd5ebd4939e309e3ec207"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num1.bin",
+          "size": 15140,
+          "sha256": "e8e83f84de3954d07a4c3c54fe0bf95c39af9855cdd449cb2cabb404ad3851f1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num8.bin",
+          "size": 15140,
+          "sha256": "d48298f8ddbf7bc8d15173458950c680ba427c36f0a984c2534d7c63293c04e8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/update_ok_en.bin",
+          "size": 170692,
+          "sha256": "32b666bf698511a453f3a997bb0f0876339c57d82ba12e09961425007132fda5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/updateing_en.bin",
+          "size": 170692,
+          "sha256": "6fa88278ca4bafa62f57132af2c805c7898a6cfb49d4945cdad38ff025bb62ad"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/percent.bin",
+          "size": 15140,
+          "sha256": "0e3a8e255f385d50f49af54d9b146158b1eb75337f70e084ef86850af5e5550e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/updateing_zh.bin",
+          "size": 170692,
+          "sha256": "31efe752bd99da3cc2b71d4e291264c0f0ea8a08da83fd8a62704ca4205386b1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/updateing_ft.bin",
+          "size": 170692,
+          "sha256": "cdaff2aa49ed66ee4aa5c47f56c0272bb7345484982353202c872a3b74483772"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num4.bin",
+          "size": 15140,
+          "sha256": "e0f0cfafad5d9ae812ba9c219385a2015f76e4b67fd5911d000355b5c5d9404c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num2.bin",
+          "size": 15140,
+          "sha256": "f2845d72931642a932a4f0e255b0779f7c36514da1ce61f6dbdadecda4dad4fb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/update_ok_zh.bin",
+          "size": 170692,
+          "sha256": "567a5affa18b446bd24a62adf4eeda04a87d1e7e94c8239e4e03375efad94af5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/zoneinfo/zoneinfo.img",
+          "size": 518144,
+          "sha256": "9a0a1c1680d85ee76ea995247aa1b0c4b16a5b27196c0d28bf0d49676a50f94d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/font/MiSansW_Regular.ttf",
+          "size": 8073704,
+          "sha256": "f9cdfc0152ccb644e0a6a38bbfcd869a079065eb56152ff03b3661a8af8f8551"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/font/MiSansW_Demibold.ttf",
+          "size": 22616,
+          "sha256": "44f7458af7b839d838186e7e955d444c47e0a8ed365794cd01e266488b7c53f9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/font/MiSansW_Medium.ttf",
+          "size": 8053548,
+          "sha256": "2f9098ebe0064989ec924ae2d8f0db45ffa2ce6fa287ca61e7944c85b4565494"
+        }
+      ]
+    },
+    {
+      "file": "n65_1.6.161_hangul_v4_compact.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED",
+      "sha256": "e3ba9a487c44d8fe49b9919c73693a6c3750f51f8e5647dce01a380edbd6d11c",
+      "phases": [
+        {
+          "phase": "firmware",
+          "return": 1,
+          "unzip_count": 11,
+          "progress_declared_total_bytes": 14173068,
+          "progress_actual_bytes": 14173068
+        },
+        {
+          "phase": "resources",
+          "return": 1,
+          "unzip_count": 386,
+          "progress_declared_total_bytes": 93244708,
+          "progress_actual_bytes": 93244708
+        }
+      ],
+      "actual_crc_comparisons": 397,
+      "crc_mismatches": 0,
+      "unzip_count": 397,
+      "peak_extra_data_logical_bytes": 26954882,
+      "peak_system_logical_bytes_empty_initial_fs": 93244708,
+      "final_system_logical_bytes_empty_initial_fs": 93244708,
+      "outer_header_space_threshold_bytes": 26954882,
+      "largest_simultaneous_hooked_heap_bytes": 102400,
+      "instructions": 318983,
+      "hook_calls": {
+        "errno": 4806,
+        "log": 4806,
+        "persist_state": 17,
+        "open": 1590,
+        "seek": 2400,
+        "read": 4144,
+        "strlen": 408,
+        "memcpy": 408,
+        "mkdir": 397,
+        "unlink": 1191,
+        "malloc": 1191,
+        "write": 1638,
+        "close": 1590,
+        "free": 1191,
+        "memset": 11,
+        "strncpy": 397,
+        "dirname": 397,
+        "snprintf": 397,
+        "unzip_shell": 397,
+        "stat": 397,
+        "udiv64": 397,
+        "progress": 399,
+        "crc_update": 1301
+      },
+      "entry_results": [
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/tp/tp_tm_firmware.bin",
+          "size": 49152,
+          "sha256": "642ad1874755ff84667f36f01eb604696cde37eca19ca9cbe5efe3a669608f12"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/tp/icnt8918_vxn.bin",
+          "size": 35060,
+          "sha256": "aebfc8489a3653e20f42f819bac8df806cbda1a2083c864d46494413dea3432b"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/tp/hyn_vxn_firmware.bin",
+          "size": 32640,
+          "sha256": "efc153926ae3aef030597b62f51d1b89f1509e132501e919ca7454931889a28f"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/tp/icnt8918_tm.bin",
+          "size": 35060,
+          "sha256": "855a3d5c7ce1998ebc4ae0cbb530b0c1601079a8c520eae1997351fdd8e34b7f"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/sensorhub/vela_audio.bin",
+          "size": 1778372,
+          "sha256": "6c705c1c8b63c75f93eda627275b42d0478fb311060284809ce1f0aec2182563"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/sensorhub/vela_sensor.bin",
+          "size": 1717832,
+          "sha256": "b241939c3e5a4237d2d8681d39a96aec09052acbbbfc56e14427a76fb01ea512"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/gps/bream.patch",
+          "size": 321822,
+          "sha256": "24db51fe7a6b62bb0d2accb6c90e7147d0973faffea56ba5d86096edf7e0a8fa"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/boot/vela_bl.bin",
+          "size": 418464,
+          "sha256": "286b02362fd5b7c4a6366d9565f02d10764b1d07c7dc7ff14b4eef221caf31cd"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/nfc/sn100.esfwu",
+          "size": 204518,
+          "sha256": "70aba356dff7f5909f15eea91f3c0e5aba0644ee98837cf37362b34ab960ec24"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/app/vela_ap.bin",
+          "size": 6824468,
+          "sha256": "9e5548876c79c43c689745ab0289d1b21b9d087d7aabe993571e9ac8b10e181b"
+        },
+        {
+          "phase": "firmware",
+          "path_utf8": "/data/ota/app/vela_factory.bin",
+          "size": 2755680,
+          "sha256": "e5cffeb43aaded2d225feac81f8838b803b1e09b141169daa839c699b5746320"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/365130001/resource.bin",
+          "size": 659976,
+          "sha256": "6dbc51af583f1f2543ef5a764e2511d6bc6e9e400757737554907df4b5a05d2f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/365170009/resource.bin",
+          "size": 975030,
+          "sha256": "f4b4038418f1bb7f4a0429603edd1595cf19cdf2b36445380ab413fdb6b5830d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/365110003/resource.bin",
+          "size": 841168,
+          "sha256": "0401eaba4d3d895016b1ef6edd120a76b8de8d24a7af3a5dd2d0ba7fe8f41722"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/365130004/resource.bin",
+          "size": 1158991,
+          "sha256": "a908103ee790665267f5182fa1dad2b13617b383869bb2c9f84c06e54f0c9d46"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/aod/365150005/resource.bin",
+          "size": 31997,
+          "sha256": "ce60503cb3cbf5b85ca0c265724a1c7e24425671dce55a22b84dc3514c2dc5e3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/aod/365150001/resource.bin",
+          "size": 720881,
+          "sha256": "833e72e464c46ed5453f711ef13b32d4cf9eebc251fa77a7295b3fa49a615534"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/aod/365150003/resource.bin",
+          "size": 64808,
+          "sha256": "ea94044c47f85fbfd4744868e3772b3289e54d5eec4fbfd484bb3420116dfcd0"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/aod/365150002/resource.bin",
+          "size": 88338,
+          "sha256": "d8aaca4b227d35281209f2c6b49fbba119c9e9ffeb791c3ea9a7d0937d0957d1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/aod/365150004/resource.bin",
+          "size": 62298,
+          "sha256": "5ee87107a63e562ff969eba86525416c4fc67f4e37cdcfe7283868e713b5b892"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/365130002/resource.bin",
+          "size": 435474,
+          "sha256": "1994424d93524742be7ee96cf76a3021047399da26fc8cf6233d116c53fab27d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/watchface/365130005/resource.bin",
+          "size": 826612,
+          "sha256": "3b9f058df2eaafd7ea2561d9ef990e883aa91748212b33b88afad31369ca7b75"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio.csv",
+          "size": 3113,
+          "sha256": "0c1d1a7af91d099a18ca4ee1265784860ed6879880a6c1ff22ff7588c22921bc"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/功率较低.mp3",
+          "size": 13293,
+          "sha256": "75a3083c7a64cb6c9756c52e899cb8645af1d9146b18b3c4b2aa39f572d7c83a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/公里.mp3",
+          "size": 9453,
+          "sha256": "5e1ff6bc7d7594d3cb201c5243b96b6e2310ad44677a2c403fe5ec1b60604701"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/超越自己最长跑步记录.mp3",
+          "size": 31725,
+          "sha256": "388888a0c0285d88f7a68c867651f286ac5bf25f032ccc9d308df9598e37956a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/10.mp3",
+          "size": 10605,
+          "sha256": "0e33a9607ee8e39ac632beda1545ff18d08f0ff997967a4ac401dd1b7d0e90d5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/次.mp3",
+          "size": 7917,
+          "sha256": "7ae2f8bcf617bee804bb2fff86290aca1564417706d5fb4a03eb08ef2f12a588"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/2.mp3",
+          "size": 7149,
+          "sha256": "58bc28d3429d411c245ab4238bec123c17c2d1f1eee03babd1b22b96fbfafdcf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/40.mp3",
+          "size": 12141,
+          "sha256": "c8fa2eb047de3f4c873e6e9052c993ade324b42b3a3f5ca08d8d6080c25419ce"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/米.mp3",
+          "size": 8685,
+          "sha256": "0003f9541ad3bc14b0e49d4a2a73e48a40b5bcd731436d4bbae0db92c5c14854"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/70.mp3",
+          "size": 12141,
+          "sha256": "0047a91158642c2fe423ddca2c37e46e2409bbdc810f492f1f15d322cf1606f9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/万.mp3",
+          "size": 7533,
+          "sha256": "21d687a7952540b7e632bc3f412812a8a64cfb8cafcd5971d5a303e3e5ebcec7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/9.mp3",
+          "size": 7917,
+          "sha256": "e069af11c0732d4240657d525873bcdecd0fd9b3920c80e9edd25eef16f24b93"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/60.mp3",
+          "size": 11373,
+          "sha256": "fd854d11b38d969b83f4f8e64c76efe330036de99b3bb066e90c2e4d9de0f27d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/超越自己最长骑行记录.mp3",
+          "size": 35949,
+          "sha256": "def5749446e272793d1f219c4c08173221ccf355e781702b5710cfca6b8f958b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/超越自己最长健走记录.mp3",
+          "size": 34797,
+          "sha256": "4abd21d1720b3ff7596189a9415ee3b0042c36beb364c0f23a2924257ba73305"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/4.mp3",
+          "size": 8685,
+          "sha256": "861df5095a40f8f3f6d6acb2a34358816479b360bc2ce5c54a37a27569c796de"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/3000.mp3",
+          "size": 11373,
+          "sha256": "dd22b151d5931bb6ec7c817abf6c67e794dd20a344a0e8b8d8dbf2a3d19d2797"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已骑行.mp3",
+          "size": 15597,
+          "sha256": "6c0e235b50b6f1502ab6e367d786f08c331204c381c4f5f4e51d23a6164e44b6"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/超越自己最远骑行记录.mp3",
+          "size": 32109,
+          "sha256": "7d3ccc357eed924f83f292baa11bb7fa3f86bad959f7712788016ae40335cb42"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/400.mp3",
+          "size": 10989,
+          "sha256": "6e8fa306ad032f346290f0c53c47c0ff9d29e81bf743dea24714f0e6026d4598"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/公里每小时.mp3",
+          "size": 19053,
+          "sha256": "a5e2c27da41b6d8f67e56eb64fbbdb28ad1e6647c04b5f9e37d7558add1e9784"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/4000.mp3",
+          "size": 12141,
+          "sha256": "fff7dc21f32d6861db967132ec7410dd18428618c9f31988b0022d96515144f6"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/十_02.mp3",
+          "size": 9837,
+          "sha256": "d62481cea6fbda84ae743ac9f16a5c589d624742bfd0fc15af51d6c9a83f7489"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/最快速度.mp3",
+          "size": 15213,
+          "sha256": "20135c1386f8a3e7289968b1f8ef565627b6efe12d39008c3fcb374cb6311edc"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/开始运动.mp3",
+          "size": 14061,
+          "sha256": "32c7b4b279483cc5fae9ce1a8ee085542380139d6835b14599a8cb6bb0b55dcb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已完成.mp3",
+          "size": 14445,
+          "sha256": "b1167bc4d6f2a5d490851942f37df0f54f9a9a3dd3dbfe496f24d1f6a241f415"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/百.mp3",
+          "size": 7149,
+          "sha256": "ee6dfcd3a504df099f0d0450ba5df84db871f742aa5ac697aaae87e975047e9b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/600.mp3",
+          "size": 9837,
+          "sha256": "f64552933803919649f24bf46704f1ef6f8efe5d55a0815b5c23af85cdc5b8ee"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/运动继续.mp3",
+          "size": 14061,
+          "sha256": "cb85be42ff02235e2d33c993f064b86a985b33f7a115fa7b82839b142d4cb3e8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/提示音.mp3",
+          "size": 19821,
+          "sha256": "76f8b3a73c67a716296f8fd454c39e3e1727dd0ef97f62f61edb8b82377a7cfa"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/个.mp3",
+          "size": 7149,
+          "sha256": "70d4b19b635942849c6a161496eb60761af19ed80028416ba0b3f39af1e4a688"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/心率过高_请调整运动节奏.mp3",
+          "size": 39021,
+          "sha256": "c99341d9cd7d9159b079ad223f93f581b33bdb3f7d7f6b31cd31e0c49c36a570"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/超越自己最远健走记录.mp3",
+          "size": 32877,
+          "sha256": "2ddde86929503d2ce9f9d399080faecea6f7850bc270c861bbd73e133a479c6c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/50000.mp3",
+          "size": 9837,
+          "sha256": "9937765e2733eb6916f5d6759674b7895bca7bae615cefb7d8fdcabfc22ebb6f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/测试已进行10分钟_继续加油.mp3",
+          "size": 45549,
+          "sha256": "2746a407c8a8208d437d54fd825c356ff9801e50395f76b26d4700da5ee0ca26"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/900.mp3",
+          "size": 10605,
+          "sha256": "fe84de5759654908a245e353d3c09894a9ccfcbf9c3166e7b4ff93fb5e0e21a1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/运动已暂停.mp3",
+          "size": 17901,
+          "sha256": "00d0deb75c9fef9c730943481c8f7a1075694748febf101f99ad2aaff45ed0e5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/1.mp3",
+          "size": 6381,
+          "sha256": "1c469f3d805a711065b5f0fd439fc5f1a97d60eaeed0b31c799114ca5f5fe9d2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/6000.mp3",
+          "size": 11373,
+          "sha256": "1c9e4e825ea50920bc63ce9e6b7e6b777dca68d76792fea2d6eb1b6dbdd272d0"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/至.mp3",
+          "size": 7149,
+          "sha256": "43a8677eb707ce55cf062214c8d83cad5dc7c7bd4cef7405c9919e284958502f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/分钟.mp3",
+          "size": 10989,
+          "sha256": "b4910eb59e1838071b715a015f4de3ac67b7d5155ff500d31d76eab0365d3671"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/您本趟共滑行.mp3",
+          "size": 24813,
+          "sha256": "7d5dcac29165b55b2eb80d04605da49ad1c275917ce6fe9364abeaf16ca831e1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/90000.mp3",
+          "size": 11373,
+          "sha256": "4e0ce984cb6995a2e2f1f586e42d55eee06084fc59dfef05cd610787a22dd6bc"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/800.mp3",
+          "size": 8685,
+          "sha256": "254b821ca6b92286451d419ad4b428a56e922268367faa08c72c57e927509e3f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/心率较低.mp3",
+          "size": 15213,
+          "sha256": "97a9fb4ec70d8ccc456684ca9608df840b3bb5cc574035f16a6ce5ec74aa5ea8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/1000.mp3",
+          "size": 9837,
+          "sha256": "ab6b3d7d90832ab2f21ac1aaee3e5ed1cf29f8adeb76fd6d7ed897cd2147554d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/当前配速.mp3",
+          "size": 14445,
+          "sha256": "ee18feb3bd67dd3c684bfe62c70668fd38b129a6de6c4a9bf2bae1c00fe08db7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已运动.mp3",
+          "size": 14061,
+          "sha256": "60020e6f4e5bc760ccfd4dbab455a70ef85db33327d20bb2db5fb0782327319a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/7.mp3",
+          "size": 7917,
+          "sha256": "4bcb46b73782ddb16082323642229c1dd189cdeeaaf9fe3ed49f29d1b14bb2ef"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/用时.mp3",
+          "size": 12525,
+          "sha256": "8a3e163f6ad919f5b078ccb88e968de77dfc40049ae023d0e64bcffe69f481ae"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/5000.mp3",
+          "size": 10605,
+          "sha256": "165756021c4fb7449554c0f831fa37f7df1cd645eb2c3fff0325037806aa5b24"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/十.mp3",
+          "size": 9453,
+          "sha256": "f6fa73fb309b9e530264b5286117895e2dc77f87fa03e4a0cf354a1ef7750b5c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/60000.mp3",
+          "size": 10989,
+          "sha256": "4c48b35c054562c16a1634b766dfe7154135245176a260984594955007bdaeb3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/0.mp3",
+          "size": 7533,
+          "sha256": "e05bd434f24cfca95caa7a10843cf1b3fa304b2602f3d849d973f57b93b5299f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/测试将在10秒后开始.mp3",
+          "size": 32877,
+          "sha256": "ae76e5c119f61ed813d8671d4df34d295f601f4c130c5ab35fa450d093fe0cbf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/请保持.mp3",
+          "size": 13677,
+          "sha256": "42a2d037dbbf5093fe483d7aea389047afaa8b3e8940f569d790de3896fdb330"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/请减速.mp3",
+          "size": 14445,
+          "sha256": "7a956c19c18f39e77525b3b04e461cc8bdfd11f106e6b86a43da417f16c59869"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/点.mp3",
+          "size": 7917,
+          "sha256": "4b6b9a6975c891677132daf4a49799484a86323c76930efbabf7133c4dd31f78"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/当前心率.mp3",
+          "size": 15597,
+          "sha256": "80e99a14ba07f39216a8b6e8940b14d8684cc55b5c447f97f18ab654d093d05d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已跑步.mp3",
+          "size": 14061,
+          "sha256": "ccdcaa8fbdf3ac7cf7b572a16d4df466577a845eff165fb26427c24827bf9752"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/200.mp3",
+          "size": 10989,
+          "sha256": "a399438ac1cea301d28436db4ba287be07b35eee823b576f3aefb7a164844887"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/80000.mp3",
+          "size": 9837,
+          "sha256": "84eb45597aa142d6be8a5b4ab7d1301c531307ec990af76efe8e1561bf60ae83"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/当前跑步功率.mp3",
+          "size": 19437,
+          "sha256": "9df03fa4e98e32797ba41980a3e41cfbfbe2af2ad90c845b265934a8f07c9886"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/3.mp3",
+          "size": 8301,
+          "sha256": "e0384d8af0dd9b8fd7ad4b6b889e21d517cb9e1311c0dbe1bdd8ae431fb18443"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/5.mp3",
+          "size": 7533,
+          "sha256": "e95c1206c90a1464d87762d84fe584402943f7e238bd23fda38f9f4043c40390"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/20000.mp3",
+          "size": 10605,
+          "sha256": "646de24acfe1663ea74366281f37922ff63b7d11619c2fe9e5f245712de9af19"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/超越自己最远跑步记录.mp3",
+          "size": 30573,
+          "sha256": "49364e5aaa0cf58a55ab9fffc168afcb4fec6e078c9d3029027c8108ec497243"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/30.mp3",
+          "size": 12525,
+          "sha256": "798b866fffcfc5250914cc4d38c2cef049078c93ca552c9ebda80f3f4266a978"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/已完成目标的百分之.mp3",
+          "size": 27117,
+          "sha256": "662a91be58adf5ad45b307e5efb7bbbede5df8ca143bedb782118d0ca6e19f3a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/极限跑30分钟_请将心率控制在.mp3",
+          "size": 52077,
+          "sha256": "c3e8a05922e3f6b577dae7ae40318add1c054e505e7d4e10145a5584600ef0bd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/心率较高.mp3",
+          "size": 15981,
+          "sha256": "4b18ff4b7e839dca35752ed9f2c25b72bbc87d378656646e54664e498d34aede"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/分.mp3",
+          "size": 8301,
+          "sha256": "3d2d107a2e3cc2a5a3184de78df975828cb1a43bf3e16a0c6cccdd88056578f7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/慢跑10分钟_请将心率控制在.mp3",
+          "size": 46701,
+          "sha256": "8ed421695ab819e8ace6b25ce1949c6dc23717a6e4e9349118b0356e1c5dd3cd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/8000.mp3",
+          "size": 10989,
+          "sha256": "0197484e61f0a59ed9295a29783d0adf1f2330906d0543b57139686ed5128062"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/秒.mp3",
+          "size": 8685,
+          "sha256": "23a0b16a4a899ff2b00060fe487563f9d0f0aeff0467cc13d5b4dc6c98e57772"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/300.mp3",
+          "size": 11373,
+          "sha256": "0ff59f0080d128f4e436301b139737c96696fd3249b9cabefd219923f579c047"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/8.mp3",
+          "size": 7149,
+          "sha256": "edf35e5e3c10d0dd0480f8a378a2d901eb28f9989913b251c12fffb0a1b999f2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/7000.mp3",
+          "size": 10989,
+          "sha256": "f26817e3a069f51bfd08102dd05dc8d72f130f15fefb96ebdbdec465ce892683"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/请加速.mp3",
+          "size": 14061,
+          "sha256": "f608a9ecf6fd75a1696afe73dc98c460cd3c9e0900a353ce52e92b110d2ea6bd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/下降高度.mp3",
+          "size": 15981,
+          "sha256": "2c4dbd983b61cb756fbfc0b938a30a63524b3d440803ce6b4a7853d546f20d56"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/70000.mp3",
+          "size": 11373,
+          "sha256": "dd4059ffbafe10ab002215e830d625a99c041b9ceb08505e61c667c0f466cb51"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/测试还剩10分钟_继续坚持.mp3",
+          "size": 41709,
+          "sha256": "823e875399eac747f10391114234960eb72978d812fd8d099644577607d4f1b3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已健走.mp3",
+          "size": 14445,
+          "sha256": "3da3207372f4b128a49c8135ad7bd21b4ef504181d4279040f2eaf18e128e8e8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/10000.mp3",
+          "size": 9453,
+          "sha256": "9d61ae31649b126e41a229c6c87ff6c43c664dd1d3b0ccab3076c0c5f1f6c2d4"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已落后智能陪跑.mp3",
+          "size": 25197,
+          "sha256": "7aab0a8fccbed348d28c1d333472c642b5cacec1c50390d13ba9054667901d8a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/测试将在10分钟后开始.mp3",
+          "size": 30957,
+          "sha256": "a6aad961f81df55137a79611e8195d1aa5d3fe5b6dde1a1c97674ee8484ed060"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/当前速度.mp3",
+          "size": 15213,
+          "sha256": "7e2bcc3303c0f3c3fe0f1424920a209d8abd656d31a157f44e0acdd62be9dedb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已消耗.mp3",
+          "size": 14061,
+          "sha256": "e0735a80611730024340a38b85b1e431322e4e0e204a027650210f054e5a0b08"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/700.mp3",
+          "size": 10605,
+          "sha256": "a340e627160eb21f8c6fae08b783a277d941ac3c1f99bd2b571c44ca8fe75698"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/补充点能量和水分吧.mp3",
+          "size": 25965,
+          "sha256": "539bb9254b08fcf3692e6ab82e7bcdb68012614f658b75472f1051773c571a52"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已完成运动目标.mp3",
+          "size": 24045,
+          "sha256": "440767eed1c8da31800512f0883eea60d81002ec33a10ededd911f92adf7378a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/9000.mp3",
+          "size": 10989,
+          "sha256": "ca79d95918789b8d0559029847dff9bd8d1c327da5af7c045a5226b5bfb810b9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/千.mp3",
+          "size": 8301,
+          "sha256": "7d777f131fb6921b985c2104a4a8dfe2ab9777e03773921b843c25d446d69828"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/课程已结束_做一组拉伸放松一下吧.mp3",
+          "size": 50157,
+          "sha256": "1ed849ba8c3f360b4a841aafdc832598d1a44b37dc5290a387ac744e54122598"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/次每分钟.mp3",
+          "size": 18285,
+          "sha256": "e46be37229d9b6a163f93066e511b8ef159f424e73d173255f8b5f347b5a2845"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/90.mp3",
+          "size": 12141,
+          "sha256": "04a8a8f14ab800d62a9dec777be39db753209691d2dc8c13ba8a858f97bdd016"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/2000.mp3",
+          "size": 11757,
+          "sha256": "0f17762aa383b87c49a2167b9b5f4d610eb78d39517c48cba474b64c09ba17b7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/30000.mp3",
+          "size": 10989,
+          "sha256": "46afb2a188980fcec940cdb91eb460c832fc50229086844ede0568ea60d55f08"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/卫星信号弱_请前往开阔区域运动.mp3",
+          "size": 50157,
+          "sha256": "d48c466b5dc1494b62e83d46ffb035a16b878ecfb69935db8db1207e62155cf7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/小时.mp3",
+          "size": 11757,
+          "sha256": "eb0eab6bf537f7f68b04334f314918cf0c20bdcaee8a757fffc6a275595a4d86"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/运动已结束.mp3",
+          "size": 17133,
+          "sha256": "0b3a6f4cf626953a1ca2273c852d0371aceaa6ca60e16b9d98dc34227683472c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/100.mp3",
+          "size": 9069,
+          "sha256": "068957e0d0f992a14e1489014c0a9868d53ff7207aca59b9103a178245058294"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/瓦.mp3",
+          "size": 9453,
+          "sha256": "f996f2a1734c144f6cc265085ed9d16b08cbd8607133f3dfafb4baf824df8d7d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/千卡.mp3",
+          "size": 11757,
+          "sha256": "db7e2ea9e957207a880089e60d3f8770ea5fad50b82b3bed0ea6e40cc1165f86"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/50.mp3",
+          "size": 10989,
+          "sha256": "181b5934cc936e66719eba34b236836e4879d0ebc69353c352ae3dc3d20914f7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/定位已恢复.mp3",
+          "size": 17133,
+          "sha256": "b7276f8acc99027e72b058e0d3e9d57a5e5873a892476035ef6392e7b0d47c25"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/功率较高.mp3",
+          "size": 13677,
+          "sha256": "7388c615c03ba742a4f633b7335d1e535037a6bb86e1b72390b9d7eceef24f1b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/千米每小时.mp3",
+          "size": 21357,
+          "sha256": "1faec94ec1d511e2422d0e4ba580265eae4cba38642d57c6f19ead5b4c385607"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/20.mp3",
+          "size": 10989,
+          "sha256": "0648c161c43e8d2917a280a1c7db67170a1784f9b6cd6ce81ada9a7c98445c18"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/你已领先智能陪跑.mp3",
+          "size": 25965,
+          "sha256": "f26a0f309f90a1e63bf93cdcbaa313609a53a762c744105df70f9711397b59dd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/500.mp3",
+          "size": 9069,
+          "sha256": "f9ea7af35e38b52e5529334669be291a0827cd37d68d1034fb25fe385c596e4d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/40000.mp3",
+          "size": 11373,
+          "sha256": "391c6500fd0463986bd50dd344d7e95e286e3b883960a68063933555a61a5f70"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/80.mp3",
+          "size": 9837,
+          "sha256": "bc02f0a90527a1868bf9263280507e78532670ae3cd73725d417762687bad7ea"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/audio/6.mp3",
+          "size": 7533,
+          "sha256": "3fdb532784943fcff51754238ef469d6db94059897861e98ae1a294788ffb045"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_210_per_2mins.wav",
+          "size": 127042,
+          "sha256": "4f534cd08d353320ae5038d6066a20badd228443e1a62f2f4bd5fc8e21d569b3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_95_per_2mins.mp3",
+          "size": 49088,
+          "sha256": "2ba34b0c2088fef0cf66b278c620260702c07f54e2e252dd84007bd0d1b48e98"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_25_per_2mins.mp3",
+          "size": 127672,
+          "sha256": "0bf354bf57dbf68bf75b2d2a9168173e4f5427fbe03cee91b4e279b819ed5853"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_35_per_2mins.mp3",
+          "size": 95216,
+          "sha256": "0ae204e8378da4bab0e707229c954970e06145c74d23dbc34b4dfe6cedf4b808"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_115_per_2mins.mp3",
+          "size": 45808,
+          "sha256": "bd50ba2f73c8d0b8151c070a52ca9dd181bbf1c73e6f8b029a950b1f0fc7334a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_420_per_2mins.wav",
+          "size": 67022,
+          "sha256": "6c457cb733cef915aecdae147b05ff4effb82bde426686ac7f22a23731697114"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_90_per_2mins.mp3",
+          "size": 50340,
+          "sha256": "fa35c0674d9f0cb2987b7ec2e6cdbed9d547e501afd37bbf6d9c5fb66e717326"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_40_per_2mins.mp3",
+          "size": 85900,
+          "sha256": "4c0a9c3099021629453335a10c5c6e6c96c6f7c2a714f6018751e6092640f73d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_400_per_2mins.wav",
+          "size": 69766,
+          "sha256": "45dafae527070d627be4ec804cf2e9a15d4d4b30856b5b253cdf4f8ef27d672d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_190_per_2mins.wav",
+          "size": 140310,
+          "sha256": "fb058045cae19c79194b61de3e767523a84b473f1cbde226d13d4e421692a220"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_200_per_2mins.wav",
+          "size": 133476,
+          "sha256": "08334a945bca784dfbfe2a1918605f1b5155846b9cf66830bfd6c4d657987962"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_15_per_2mins.mp3",
+          "size": 203328,
+          "sha256": "7267a715aa9c107820e63d358581e90ffc16ab06d080bc23b226c0503b9e14e0"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_75_per_2mins.mp3",
+          "size": 55248,
+          "sha256": "9246c9c0eaf8997f53a3a0f662bd5397587e903ec68bea584686e64d1a12c664"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_70_per_2mins.mp3",
+          "size": 57652,
+          "sha256": "87118784ba32e2dc6b32ee28d1fc1122424ce3e7f013212d53bce224b5f71e21"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_150_per_2mins.wav",
+          "size": 187616,
+          "sha256": "23fe30469225272ed7498e7bdd661955b66472a22daf34d00ac7243d5e628429"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_300_per_2mins.wav",
+          "size": 88966,
+          "sha256": "d4dc15486d7bf2c2cbe00e6b1fd4f27aa6914c8ca51a7d6eda097f41b230bb4c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_260_per_2mins.wav",
+          "size": 102426,
+          "sha256": "ff2563a22a0c6f4595f460f2b93610d9bfe0627345b4ffca6d9d154f42cd27db"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_360_per_2mins.wav",
+          "size": 77040,
+          "sha256": "088dc8e6bb71fc8e33333cff354c2d65c39d8c2944fb6aed815f006cb10789a4"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_60_per_2mins.mp3",
+          "size": 63597,
+          "sha256": "0007e074c9a1dc27e93e3468bd5f6abd4a5fcba86c695f2ec84a9d17acd636b7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_50_per_2mins.mp3",
+          "size": 72452,
+          "sha256": "e15b04261da86d8eaf84c4b1cdfcfd5bea8656effa6256fa315d2eebf57f1240"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_160_per_2mins.wav",
+          "size": 178890,
+          "sha256": "753d9e3830528f7b20bcb4c9281b5a35128b681a1d6fb714306848025298d6a0"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_30_per_2mins.mp3",
+          "size": 108564,
+          "sha256": "504667ae789dab8991b3b4962d80f6d3b3a16d3beba6748062933f6361ec576c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_440_per_2mins.wav",
+          "size": 64530,
+          "sha256": "74b910202d75576bc2f12e2de83d6b739672bced5aa36d1c4741c388283219c6"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_180_per_2mins.wav",
+          "size": 164510,
+          "sha256": "5c969fd9ec31dbb6b0a03b90bc4e7428ff56c20afa1ae72047229f92fd95685e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_380_per_2mins.wav",
+          "size": 73672,
+          "sha256": "1bb7040566eb36996f457e8e8903ce8f5443d699cc19c164db5cf7f311e1b20f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_460_per_2mins.wav",
+          "size": 62254,
+          "sha256": "c3a0629371a4b43ac46d0b9a053dd3d1c8fbb6369046ac5669ae7c5e2e28fc72"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_240_per_2mins.wav",
+          "size": 110788,
+          "sha256": "053d2d1a0a8afcdef7eca47f9f50ab400dd2951d1f1e56f6b86903ce6509ecae"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_130_per_2mins.wav",
+          "size": 209484,
+          "sha256": "2b9c90542287cd977de51641125cfb0f857d7c6f23d386e549da8ee1e981a9ed"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_220_per_2mins.wav",
+          "size": 121176,
+          "sha256": "9f25a2ff853232b4b0931f0f0cf262ba0ac725aa28ffb2137135ca355238de70"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_20_per_2mins.mp3",
+          "size": 155996,
+          "sha256": "47f449e03bae6dd8e2323ca68607b16edd44a2148e13d37db24b375944cf080f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_10_per_2mins.mp3",
+          "size": 299044,
+          "sha256": "f8039f6c39bea061db29a8a030118e42abd72167e0e6f48a321948a653524edf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_100_per_2mins.mp3",
+          "size": 48412,
+          "sha256": "01e6e38b0002bcefeab1c6b88d17deacc4c3043df2794902781ab4003ba7b205"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_230_per_2mins.wav",
+          "size": 115694,
+          "sha256": "2158dfc1e09b4ceb79ccc1e6260bf0ffeb3064e6f7c28111185d12f1db5865b6"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_105_per_2mins.mp3",
+          "size": 47145,
+          "sha256": "6572324bc09bae9346f5d2d700425f141dd9ebfa5ca7a1fdbb657e058f9ba0b2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_45_per_2mins.mp3",
+          "size": 78312,
+          "sha256": "9745432cf4d549599a0fcc60541294097f757e64b98377ef868b29ac490e4dcf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_170_per_2mins.wav",
+          "size": 171124,
+          "sha256": "f7fd5495bd67e8a9dc334446f8bb0e1c3e777a95fd8377f3ea16a6e218bba639"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_85_per_2mins.mp3",
+          "size": 51592,
+          "sha256": "a5896a0617062588da0f7534bf95c8baf525be8b9d863b1680b400aabec997e1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_480_per_2mins.wav",
+          "size": 59292,
+          "sha256": "58bb6caea4f797bbb150c0f6a6d4fcc0e7695e5f454adbb0977758dd469b36d2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_55_per_2mins.mp3",
+          "size": 67168,
+          "sha256": "aa495836128c9b41153ad774a5b9dead6da1755e8f852205e10a2febad7f6ae8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_65_per_2mins.mp3",
+          "size": 60056,
+          "sha256": "b06e2c2cd1cbf48803777045d18b31e81b80c1bb0c93d4313081c43fb7ed01b8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_280_per_2mins.wav",
+          "size": 95216,
+          "sha256": "7fb9b1cb7569c95e7316c1514ee55dfbf288cbcd160764bb18c1bc27cb74da87"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_120_per_2mins.wav",
+          "size": 223394,
+          "sha256": "346f1990f2bfbab46b2711eb2884c43d54066e37da028336092fc94797de8731"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_5_per_2mins.mp3",
+          "size": 586568,
+          "sha256": "5ae11024653a846cfb218342a8920785478ce005dbd9e4e76796b400e02c4fe1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_80_per_2mins.mp3",
+          "size": 53420,
+          "sha256": "25dc3a455aced53dbf95b148a9047a36906da2ca57a6a79d37442c9b0476b40c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_110_per_2mins.mp3",
+          "size": 46484,
+          "sha256": "88bb93bad14b8901f88893c8ce0614959d2717fa04e25cde203ac72855840652"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_140_per_2mins.wav",
+          "size": 197686,
+          "sha256": "82788c2da52f30ed2cf932ca8f0f8be82d30bbc94001c43b0c848aff45fe6c05"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_320_per_2mins.wav",
+          "size": 84166,
+          "sha256": "111af14ac6e5cc5a197ae73fa38c37a57b20a76f2583d98a8d42bde833eec85a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/sport/metronome/metronome_340_per_2mins.wav",
+          "size": 79742,
+          "sha256": "0cadcb40165c0ad6fc4e2e5a3789fd8ccf0ca1628480590b1568e4e833c05819"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/3_9_28.csv",
+          "size": 1279,
+          "sha256": "fb2668c904910fe0b646b9c25fef27c18142858ae2cdde68a1036e3a8fd742aa"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/1_4_35.csv",
+          "size": 435,
+          "sha256": "b0d245037c6cc1d3364bf0bf25d99c115c97aea0d4d8912d27395e42f3abaa76"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/list.csv",
+          "size": 115,
+          "sha256": "8c415a2cf789043b324df0a21babba1c3224991d70a57c0823f399c92aa28198"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/2_7_35.csv",
+          "size": 441,
+          "sha256": "c2f259671f12118bae44b777b882107d4118fb63f69a94d5f33840df52718a32"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/3_10_38.csv",
+          "size": 1280,
+          "sha256": "9119cb7c54a65b020b91cdb07f08a036fde9e6feb233cc89253cf08257a5e058"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/2_8_65.csv",
+          "size": 435,
+          "sha256": "930ed2882dda6cd095fb7f1dc48e9689af7e2afe7f705f4ade06c07e120d9179"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/1_6_36.csv",
+          "size": 1167,
+          "sha256": "3822fc48728bf8a9efd042d5d9d527b2a36b22e184834f7c2b6b98ececae8037"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/0_2_23.csv",
+          "size": 859,
+          "sha256": "bf470285b5b35be2759bc432b7577c95099d07564a82631ff05588ba9921b1d5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/0_1_17.csv",
+          "size": 886,
+          "sha256": "e3b6c384f384d597c36c83beacfbf152cab80eb8e934db0628893a66438d86bd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/1_5_45.csv",
+          "size": 435,
+          "sha256": "79a376ba8e4fb2796943e36bc4ca8d9068d5602ce09a5c150f488b3c4d970aea"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/0_3_27.csv",
+          "size": 432,
+          "sha256": "0f8a51c1e03602e48030810daf93e54300fc23f96e1c6323c1c93cb9a985077e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/运动目标_累计距离.mp3",
+          "size": 41709,
+          "sha256": "8b131d9ff9b5a68a28f645b26f627feb7c1d97fa065db6fc4418f12ecd29e2ba"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/公里.mp3",
+          "size": 11757,
+          "sha256": "ddd3847691a622cf3d989c8c97a4e27531dced6e23b443fe3b494bd4c84eb6b8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/次.mp3",
+          "size": 10989,
+          "sha256": "27792bff8e7d76e582fb334d6714e7ebfb2dbd63133a8000cdce762d6ab1a704"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到基础慢跑课程.mp3",
+          "size": 73965,
+          "sha256": "295aca268e7e98cf9b2cdbf628acb9fb5f59222f98747f1cb957d83ffcb2a565"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/分钟_请将.mp3",
+          "size": 58605,
+          "sha256": "66cef8c38ddac2c793e848347f66c2c34d7ded780306ae26522a2a2e29b3bff9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到基础有氧耐力跑课程.mp3",
+          "size": 82029,
+          "sha256": "58c910e5e18e95e13907cd64a668da61f9490e11e07a7da8d93a4b99cb21a089"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/次_分钟_当前心率.mp3",
+          "size": 52077,
+          "sha256": "0c9c5e754e52520cbd20accb89de3fe16344987116026596201219a6da81561f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/做的不错_当前配速.mp3",
+          "size": 44013,
+          "sha256": "2c316c14e3083f8962b5b6b4a33585b3b42692c830c797dfa49b1907eb732476"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/这一阶段的主要作用是.mp3",
+          "size": 69741,
+          "sha256": "bcb5ef97e6fd4223cf7286628e735f6fff8f9f710ec5e23b17267a2aa1bb3155"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/心率较高_请调整运动节奏.mp3",
+          "size": 83565,
+          "sha256": "562c47ed7c68ece4ec283c8bc167c19cedef5d885aa49c48d48bcb7627ece1f9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/分钟_补充点能量.mp3",
+          "size": 53997,
+          "sha256": "a7ff552f8513f05f95813e3a1542dfcc48138af8ccb212466a06543917c4884f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标距离的百分之九十.mp3",
+          "size": 91629,
+          "sha256": "525f206cf9600621b8161a230b8b86f44610019065cbcd818d8a75d9be0673a8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标时长的百分之九十.mp3",
+          "size": 95853,
+          "sha256": "13ab05de9aa64f8e4719dff85546e35a9b2eba7fae6ff8f0c651a91de9946c14"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/你已完成.mp3",
+          "size": 17133,
+          "sha256": "1ba9cf476fd34ed8dea7530497636696b783ae4217c36972abdab101d8d74379"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/分钟_请将心率控制在.mp3",
+          "size": 53229,
+          "sha256": "272be950a5d972c65e99b2fcbe978cae4d5c8aeb9cbb7a7044e9f7d777f0b1c2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/接下来_快跑.mp3",
+          "size": 29421,
+          "sha256": "1bc88c9e18e775ff2e7656b65c383413c22e7d4d2065b5e6fa6b0fca42573bee"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/提示音.mp3",
+          "size": 20589,
+          "sha256": "e3f144822e149415bdb18e042299527ba5d31ea8825d2da91131a0f47457b9ef"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/个.mp3",
+          "size": 9837,
+          "sha256": "62ef5555f5bc22a568af119a86d0c48f6b0699855577adec88dc55068b73a309"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到进阶间歇跑课程.mp3",
+          "size": 71277,
+          "sha256": "f5eb1ca751c322064a4938d0652a589f1ea2a3e07bb8c2a6040a9fc881d7eb5c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/运动已暂停.mp3",
+          "size": 73197,
+          "sha256": "6b3f1c3733d43694af76e2a5d28780005a44a873f51342c040e7f139a2be2306"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标距离的百分之.mp3",
+          "size": 55533,
+          "sha256": "8147e0d781fa23c636820ddafa24c8fce210790e7ae8c183b7639aef801cfd85"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/至.mp3",
+          "size": 11757,
+          "sha256": "bc95d60f8d28f679e35f2b01628f3099f21b0ca4d862520f584073cdcd4b2ab5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/千卡消耗目标_用时.mp3",
+          "size": 51693,
+          "sha256": "183aa30253a34fde765be8630eeb1b19633c401def6ebc23b7b54050c291ec45"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标距离的一半.mp3",
+          "size": 85101,
+          "sha256": "f63c90280f14d642500ab044c0ffc9d804e1bd7fe8d03fabde121fe5518fa7f2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/千卡_已完成目标消耗的百分之九十.mp3",
+          "size": 95853,
+          "sha256": "eae74c479df63b35ddf5d3171f0e2953f9ef47f496af2dc28ec663f3b07c495c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_最近一公里配速.mp3",
+          "size": 46317,
+          "sha256": "3dc2a464fb161b0728e48b6e32e86a23559cced99630b5353a5b9f53f0655808"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/心率较低.mp3",
+          "size": 66669,
+          "sha256": "2adfdae42cae5d2f3233daffc1cd7bb01c9939a847b5cb5338ecffe1ff54542b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/当前配速.mp3",
+          "size": 20589,
+          "sha256": "1ad010a4ea7981135f9376c053ab3ff44a1bd213b16a7dcb8ac3be9dfb947617"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/你已运动.mp3",
+          "size": 18285,
+          "sha256": "bf25e1b63e954c009a3dc0f419416c1ad50d9c64f5e88ced30400fd014a217a7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/做得很好_当前心率.mp3",
+          "size": 39405,
+          "sha256": "b0ef731820222600189638d050471a563372af26ee0e86514a5a12753bac2e38"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/用时.mp3",
+          "size": 15981,
+          "sha256": "8fabb96785a647d8cb6c4a16f5a90eb5f3f5b99b30338526bbeb08db1c96df62"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标的一半.mp3",
+          "size": 78957,
+          "sha256": "48d818f64bb7baf047a5f134200d30a2a47e3eefe9b6e4b81614b5cba3dbb7df"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标时长的百分之.mp3",
+          "size": 59373,
+          "sha256": "2aacb62e366df3e7d8dfe8faf13dae304559097ac453c7b2717aa3b8a9927af1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/课程已结束.mp3",
+          "size": 61677,
+          "sha256": "6d072d2c59734aa789a027738a53867c0404a1acabc95d88d26272a5601e2f40"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/做的不错_当前速度.mp3",
+          "size": 40557,
+          "sha256": "5d04f67b8d1f2e819105f42a0c3eb77f07c4b44e3fdd44274bd6d57f4e17d563"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/现在_慢跑.mp3",
+          "size": 25581,
+          "sha256": "9edcf083befcf9a709a01d8feb3bbe334f3d4798d73ff3a52a7b59c7c874c3bb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/当前心率.mp3",
+          "size": 17901,
+          "sha256": "1cacee738925ed75136d5a3e677e2ac3df320e23da26edaa6adb92fcd06c91b7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/次_分钟_保持住.mp3",
+          "size": 44397,
+          "sha256": "e08d3e2edf0c622dbc424842e20749848e7fe95752f51d97f36f4211514a48b7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/运动目标.mp3",
+          "size": 20205,
+          "sha256": "eb227c2c83721961e97f8ab4f231654a2263a0e42a673cde9c08bec22ffc468d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/千米每小时_请保持这个速度.mp3",
+          "size": 55917,
+          "sha256": "6333a78babaf39488fa2724b5d7007f906dc3618f81cbafced0f4740adf061a3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/恭喜你完成目标.mp3",
+          "size": 25965,
+          "sha256": "e4ef2f717b1b6e3f0be3c8e7540f0771e0117cc7f2a1172775f43cf01f113007"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_最近一公里速度.mp3",
+          "size": 46317,
+          "sha256": "14a4fddb17346d12bca355cf7a9603fe23895a70ed86887c9f92e2cec5f87f43"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/次_分钟.mp3",
+          "size": 24813,
+          "sha256": "49ad22a2e1c08e47b741aa6266594f1825238eb83b61f22ce9b6a6781d818522"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/接下来_慢跑.mp3",
+          "size": 26349,
+          "sha256": "017fa2dbce85bfbc1775e3b66a4b0d0475aa986f3a1cdd7589bc4a43d0a987bf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/分.mp3",
+          "size": 9453,
+          "sha256": "66978e5b75bceaedfde7f2c7d693e6fc7325a52f8203481b64eaf2631856bd13"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/公里_补充点能量.mp3",
+          "size": 52461,
+          "sha256": "628301b9e7248e2e236598e1fdcc550af50e6f26b4111866001223db591b2978"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到进阶跑走结合课程.mp3",
+          "size": 86637,
+          "sha256": "44cfe5fbbc0e0e71f74266bf748da03ed9ba8c7c11c5cf31a5961e38f25b875a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/现在_中速跑.mp3",
+          "size": 25581,
+          "sha256": "847402ffca32c1638f526d5fd32cb747ab3cf2c6052af9e4b2f615bd9f66bc50"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到基础跑走结合.mp3",
+          "size": 80877,
+          "sha256": "1bdb434299234618d5a29118d3343e1eb5bc19800715b62a524a2973a4b4a531"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒.mp3",
+          "size": 14445,
+          "sha256": "9bc4a8473ff9d282f4360f2744642123eefb5884424f67ecd793d22db26feafb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/千卡_已完成目标消耗的百分之.mp3",
+          "size": 61677,
+          "sha256": "62ed7ac1e182ea89f2f70236a102f4cb026666632c13b0d38c34c2e269fcebd4"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标的百分之九十.mp3",
+          "size": 85101,
+          "sha256": "e94673d95707f358369d1a73dcbbd0b4d00d80c60d9a5647bed9048318a96e90"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_消耗.mp3",
+          "size": 33261,
+          "sha256": "e437e983743418e0c59dedca8e4da23186cf0a1c2b4c7d8fcc31f3d87cb97da3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到基础间歇跑课程.mp3",
+          "size": 72813,
+          "sha256": "aeb6ca6551e9d5cc1720fe8f5893a087fcd744a0b55299c7bfe9df9fbdac32f8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/恭喜你完成.mp3",
+          "size": 20205,
+          "sha256": "a4328cb9e06bda3390d67add2d222e0744604c23867155858aa701e43f90cdd0"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标的百分之.mp3",
+          "size": 52077,
+          "sha256": "613af5459bddd4d7f9c9b3e2370b4cb255c874e9fa6908ded98d20067c6412cf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/千卡_已完成目标消耗的一半.mp3",
+          "size": 97773,
+          "sha256": "e841eff8975602994d2b321c56b55c01daf295064a81f4447a8e5757c6d39dcb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到进阶燃脂跑课程.mp3",
+          "size": 78189,
+          "sha256": "685774290975f476fafd3157bea896e50dc2aa00cebaec62e11aec273dc49357"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/现在_快走.mp3",
+          "size": 26349,
+          "sha256": "f1758d197cf0c920f5589d1a7a8f35a4d96968aabdfe528322c9a137d3ec481e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/当前速度.mp3",
+          "size": 20973,
+          "sha256": "a07faa4777027dfd307d21079ef2899a5a4917d42eddc88b94adb591a0829011"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/定位信号弱.mp3",
+          "size": 60525,
+          "sha256": "171b622f000cd4998106c9c805f51c189a31171ccabce0924960bfbb475d2b5e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到进阶有氧耐力跑.mp3",
+          "size": 76653,
+          "sha256": "5cb8d4ee95f1d5ee26ab37de68ec1f780cbbfb55ae089ec94021b05ccec9eee3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/心率较高_放轻松.mp3",
+          "size": 69357,
+          "sha256": "59381beb48543d4a2ceac6f907e32ea1b36511865b8b0864503dcb79579d62de"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/一百五.mp3",
+          "size": 13677,
+          "sha256": "9a377077e94645f2c28a1a3732a20547df09c0c1a6f4ff012ce28d420e7f671e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/休息一下吧.mp3",
+          "size": 18285,
+          "sha256": "35886f9f9192da9257435239e7dc588aba2ce1c338591711ce5db56274b38425"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到基础燃脂跑课程.mp3",
+          "size": 76653,
+          "sha256": "550b1a531b38cc1832a2c974d660bf9fd0d145349bc7b43ecbd2824a6a8ddc30"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/心率较高_请调整呼吸.mp3",
+          "size": 81645,
+          "sha256": "874e5e29fa84a4055017269d773eb092f69062f49bb9b81aa9299038be761c83"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/欢迎来到MIIT.mp3",
+          "size": 85101,
+          "sha256": "19b33d9006daa0b2bcd470242a7ce6bbec17b2b153a3a6e833e70136019c7ec0"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/定位已恢复.mp3",
+          "size": 22509,
+          "sha256": "5fbf07da649fa84fda0c900a2f4c5dd5720fa45ac10a6fa4da62bb9b5818f541"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/千米每小时.mp3",
+          "size": 26733,
+          "sha256": "e259740263f0c7bf6fe0b0730e7cac97e3c245eb83ce0dcd26bbdff5774a79cf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_请保持这个速度.mp3",
+          "size": 42861,
+          "sha256": "f7ecd84d489094aaff1e6528dbfdfe6f4b17f8ab5d93cbf24ae7be5e340867ab"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/最后_快走.mp3",
+          "size": 28653,
+          "sha256": "d08a0c2121fbd9874336d7989fb1e9f4afd9fc39a038e6a9de7b32fb69ad66cd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/run_course/audio/秒_已完成目标时长的一半.mp3",
+          "size": 88557,
+          "sha256": "4f5fec594c7d60212eed28e13edcaeb738a3b2e8c12625456dbd6664994ff52f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Robot.mp3",
+          "size": 28653,
+          "sha256": "fdfa367629db19904dd96a66fd0409ef3ff511904c62a7aaa1e137b8447d94f1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/camera_click.mp3",
+          "size": 4077,
+          "sha256": "dfa8291da8770a2a3780aef4b442cb549db875a4cd4d7c45b3cf602a37081072"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/AlexaAlarm.mp3",
+          "size": 33645,
+          "sha256": "8f7a6a2b61a390580f94c6cbdff4df06d9473008540104b586990165a5da2f12"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Clank.mp3",
+          "size": 16009,
+          "sha256": "69bd6c01c3f4f8482acce682cd6fb8cce9f7abbb6f8731c4b7626ea41fb24d37"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Fresh.mp3",
+          "size": 37101,
+          "sha256": "48ed1febbf971f48f4fb99e3ff1caa78382f70e0ba8ca58021c509d50b6d921c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Flute.mp3",
+          "size": 29037,
+          "sha256": "0aecb3bed885efa5ca00f77a22debffef975be087944ae6155b49d0ba5690e49"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/MiRemix.mp3",
+          "size": 314349,
+          "sha256": "3856447986fb046b93016fe9300dbf7b705df683b79cc238d91f83f70a2ab9e7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/AlexaReminder.mp3",
+          "size": 29037,
+          "sha256": "49fab1dc75c6ea7e18ef1632a416d4d96a7b6ada749a667471f95b1387128268"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/AlexaTimer.mp3",
+          "size": 33645,
+          "sha256": "80b88295dd5e77eff422d050a2f2ca4324b02761ea079743c76b5570b38e3d40"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/NotificationXylophone.mp3",
+          "size": 31341,
+          "sha256": "063c82908b7f643ab85764703ba57418a0be21f1c8a5cf57cced6fbc52da556e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/alarm_volume_adjust.mp3",
+          "size": 32493,
+          "sha256": "05574343c8b162b3d38d5fec732b61c42e4de2a489ee0836763ab23fb1304d9d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Bells-1s.mp3",
+          "size": 25581,
+          "sha256": "dcf4c1bc8536d87ddb6f5f15d8439e5009fc9608edc9d3d6987b274a98e1a559"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Expect.mp3",
+          "size": 64749,
+          "sha256": "a88d73c08287aae8bce5b4386f8ae2c43a8aa959d35ba0ba4d4c9280a02c1246"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/AlexaAlarm.wav",
+          "size": 384132,
+          "sha256": "36ee64f6948185aac124e69bba5a1155fa569339db11f7d9bc13a8359aaaa6e7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Sunrise.mp3",
+          "size": 274029,
+          "sha256": "81e0ff26889ed0622cc6944735fb9eb2256a7ec76086951587a739ff05bca4d4"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/Latona-15s.mp3",
+          "size": 236397,
+          "sha256": "68f42bbd6f239a7e0ee4a9988626d78902fafce4b6e09a39514fa7012114ea7f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/FadeIn.mp3",
+          "size": 15981,
+          "sha256": "48781170baf29749198298bb05fd27c8ed6deb4df51db4ee795b11330e43248f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/misc/media/AlexaTimer.wav",
+          "size": 384044,
+          "sha256": "7d7a8783f25682318d0e92842ab2581c654655e91888595aaf94fc6dee9f726d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/music/sp.wav",
+          "size": 534294,
+          "sha256": "0190610d66d41d84a15b0a981a8f324662826fe201675dc2be779cb6f1ded6eb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/music/slience.wav",
+          "size": 1158446,
+          "sha256": "f0d0f59e0d3b99471bf3110069be2700100df3cacb64625ded350dfe34e6fe7f"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/music/factory.wav",
+          "size": 1883738,
+          "sha256": "46aeb3a303a90c06bdb194cb075e49829bfb1ea0ea41fcf3864fcd393dda1091"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/music/1k_3s.wav",
+          "size": 296428,
+          "sha256": "ffe75d1d51e52005780aa6a8dca6634c68e9f204246ca81649871fb17f335323"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/music/runinspeaker.wav",
+          "size": 1963986,
+          "sha256": "2ef52747c75d5a1503eb919cde106d4b3b31f47fec927a9e74be8ee39844327e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/version/version.ini",
+          "size": 8,
+          "sha256": "186ae4a3e924bba36ba77bf8bb6b0e815afb3c5c1a58e7b89b7bd102cff853c7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/i18n/en_US/LC_MESSAGES/messages.mo",
+          "size": 136086,
+          "sha256": "f65abf43aeeb8af2887121a7f3cb9fbbd88409cec80be4a82c25b7fb8b86b894"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/i18n/zh_CN/LC_MESSAGES/messages.mo",
+          "size": 156318,
+          "sha256": "d8bc6f78d6255bd130bea19ae3a85a84719f56bb2e1206afcdb471a90def836e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/i18n/zh_TW/LC_MESSAGES/messages.mo",
+          "size": 140687,
+          "sha256": "8d105ad96e64e57cd2f7fb404df926f7637693ada566dd8adaf4c3e3077ff85b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/rainbow336.res",
+          "size": 679300,
+          "sha256": "c503d99f6e6f2f6467401b29e7659a91e5042ca2cb227af2f7fded5a274d2ec3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/charge.res",
+          "size": 102426,
+          "sha256": "b625cd01f161ce90070a302627221c9ad1829d92f1a94bee9945278d86bffc47"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/rainbow326.res",
+          "size": 679300,
+          "sha256": "c503d99f6e6f2f6467401b29e7659a91e5042ca2cb227af2f7fded5a274d2ec3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/heartrate.res",
+          "size": 1040473,
+          "sha256": "3a885cf2ce197afda42f0372ff6ac17b6aec55b3ec34573ef183475a0b9ac374"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/watch.res",
+          "size": 218764,
+          "sha256": "16f7fcaca2b324f4851f4e7d17d1429907b6502f415c80bf5061c2dbcdf71e8e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_widgets.res",
+          "size": 229468,
+          "sha256": "f2a28a0f0aca708b4dc99fd153d0800e9e573cf8f0bf643acbda7d43cb577afd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/miui_logo.bin",
+          "size": 57604,
+          "sha256": "0a7ff22b89f96b155b1524ccc26985edcc15349a82cc13381caf161d3a7511de"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/wxpay.res",
+          "size": 113353,
+          "sha256": "ee788464b654dad484b61e4d11728e976a250e51cfbf94c41e51d8470bf02511"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_widgets_preview.res",
+          "size": 195600,
+          "sha256": "36300c7232892928171b750bac9336d601946130b202c197eb3eca3cd81592be"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/timer.res",
+          "size": 178551,
+          "sha256": "b24232dae1ecc6c91708dbf0e298bf5e152c5fdd808753fcbacbb9b3eb78d975"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/stopwatch.res",
+          "size": 13325,
+          "sha256": "21c6d06a07d701514ce48df4112b4fd112371222f7a63a52befe7c486e911f0c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/easter_egg.res",
+          "size": 482668,
+          "sha256": "6d7fe413c8373c82baeed90edff6f144eb2ec7490e0079937c5144c175ed6f32"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/settings.res",
+          "size": 741775,
+          "sha256": "21457f6a6d9a4d0718837af9d43e94e353e8f634660472b2756b0544bb9624f7"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/phone.res",
+          "size": 51559,
+          "sha256": "245ca20e7f47de236e3fe478438bf6c30919c9e76fdd9f44eb75eb22bff66823"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/breath.res",
+          "size": 2088073,
+          "sha256": "65da42b7e72159068da58b2f572b0827f4b097991f7af9b0648a926abe4f4dd1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/weather.res",
+          "size": 2580233,
+          "sha256": "922b3ddfb45a5698eece1119122f44933c8b087baba4cbb155ec545f7380def3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/aivs.res",
+          "size": 581706,
+          "sha256": "4df6932fc23a3af7eec5190a7b21c145a232edf8f417144a193ab8c2c59b93d5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/perpetual_calendar.res",
+          "size": 3976,
+          "sha256": "7018aa6adad82f3fa396f7f2362d1442015ba710eb163a6b24c376cd58860e18"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/flashlight.res",
+          "size": 29498,
+          "sha256": "e1e7a3e2827ed5eed29e0266c5761f9229e4170810cf0c60b69464ed2a371707"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_warmup.res",
+          "size": 33304,
+          "sha256": "1951016e5cdf41d2a4626cdc509cdc2a91c626a3f2209626d58c7db1c9e22f4b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/alarm.res",
+          "size": 47212,
+          "sha256": "50d501e1721b03e41e2eee331e4316fa60fcfe1b3d7eeafe5350d4b04ec820df"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/phonemute.res",
+          "size": 26809,
+          "sha256": "c1f3086b22ae28c1432cdc5de3016e42dde96cfd269874de44dd7f8724d2f80c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/home.res",
+          "size": 2052,
+          "sha256": "c2de19248c4cd489ce6809fa9a359daac056b7c4b84c38714384983ef2f03e9e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/rainbow80.res",
+          "size": 62124,
+          "sha256": "b2edfa001fdd1d99e6ec6d1d202a738fcecab098f8149d9e8bb26fefff3f5072"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/trainstate.res",
+          "size": 28577,
+          "sha256": "1110ea34383eeffcecc9ccb090f29c173a38f312ba343fd3847d8ab3fc64bfbe"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/check_tool.res",
+          "size": 17685,
+          "sha256": "ef2424427c67f8e75d8f28930ed2fcfefdaaa29932f685269250a5aac9410263"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/nfccard.res",
+          "size": 2438661,
+          "sha256": "4c23935f7935d968483e1d317642e9beb176f6e110bbd933f25cfced56137c25"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/mi_home.res",
+          "size": 284156,
+          "sha256": "81aa717fbb462a0352751dc8f837ff1ea7dfd5fdb257ef2c6be13388c32b7c04"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/media.res",
+          "size": 645544,
+          "sha256": "4f1fa5a5c0a722db8eaa146f02852b1c927c8ce82e2c63644a2df399e120acb3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/activities.res",
+          "size": 482954,
+          "sha256": "c42c80058ffd4df9d4a189a4083053c1459b213cf5058df53cae08c1c554eb4c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/tomato_clock.res",
+          "size": 9445,
+          "sha256": "5fa9c4af6535230e1711de289b19f55eafc2a0dffc6ed8c8e32f2ad1e2db2efd"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/remote_camera.res",
+          "size": 547057,
+          "sha256": "97fcadb7d2af8e59e8ff78632c72ed6aa0c6cb12df71275c7101534f63c576a2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_realtime.res",
+          "size": 78754,
+          "sha256": "658ab92feb7d263d62e6ad89351d793bcd6f53dc62685da322cc9e50791725e8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_reminder.res",
+          "size": 138527,
+          "sha256": "f85076f63158092731d631c4cbf0d422f8a216d70ee4a055bcb3f271e37b4373"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_list.res",
+          "size": 830088,
+          "sha256": "1908d0c041a023f40c20239b00dffee2af55d8381aaf2b04fac5bbf6e77c5bbc"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/share.res",
+          "size": 159324,
+          "sha256": "c683707450681f2b20616a0a175387b07f45f13bb6cbd8c97fdb4009d3bfbaf9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/health.res",
+          "size": 17851,
+          "sha256": "baa445573b2df5b55935a4368d9afc2fc4607e613b32d1e4268c0bd18b366b70"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sleep.res",
+          "size": 330078,
+          "sha256": "cef3c441671548d97eaa07a703cf86b484dab03169545a351ce8616f357e73cf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/compass.res",
+          "size": 303392,
+          "sha256": "e9b17835fee488f4dcc537cd06b9bbd36f2776855e2f6f4d38ef93cb86a33352"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/common.res",
+          "size": 1743026,
+          "sha256": "f96606fa3cdda70775776875fae3e3f31cde1e4f2bfaec16093604303aa8325e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota.res",
+          "size": 27144,
+          "sha256": "0e522bea80db4a0b171a5009564b0ce300c6bf00cf0cd0e71672771852c06f1a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/pressure.res",
+          "size": 1363846,
+          "sha256": "9671372582a75435dd8ac9a2503b2d3c326191b81a42f5f7b1dbb2b290f7069d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/find_phone.res",
+          "size": 577451,
+          "sha256": "a72fa82c364934fa3fb7d354dcd7fc9a0b6f5fc357493272f303abf571512e26"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/setupwizard.res",
+          "size": 53196,
+          "sha256": "ac3f6a37d60b316d9094dcdf053223a6fbe1e12fda9077966c5b58e96076e9ce"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/womenhealth.res",
+          "size": 384496,
+          "sha256": "172e5a11e99768baf9d2744965e4cb8945088eef01c2824d46554fffdf929c32"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/todo.res",
+          "size": 2131,
+          "sha256": "50aef2ba532694aa0d6b335d7280c625045faa37cc8168c3369e67c2fa002bc6"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/pai.res",
+          "size": 292732,
+          "sha256": "e42d1166fd96761d6aacdafd141da7c2c37c92772942126e4dde31f7701c6aa3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/oxygen.res",
+          "size": 1165887,
+          "sha256": "1cb4eb2447aea716e20aefe7a0a65bc287d8a9acf0ce1e992394fd4acc45699e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/world_clock.res",
+          "size": 4202,
+          "sha256": "80c6e070dc0ac0895e94322e23795ddd3de8fa5e8094922f3a5536572eea7acc"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/rainbow160.res",
+          "size": 187444,
+          "sha256": "f5bbd153673803a3093d66fa1f34ea095014416e724fdcbf91c6dbf21a2e12a9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/alipay.res",
+          "size": 370047,
+          "sha256": "354f2fccb5790dc572e12cd15803126f59fa049a4e153b89cb008794f869ffaf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_record.res",
+          "size": 66178,
+          "sha256": "75678841af8cc39144c9a2dfb332d07941f5c5c8caa457cf4962e1cf4fcf7326"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_waiting.res",
+          "size": 49579,
+          "sha256": "70d3cb5f1a02f445390954f5a91cccb617a0c5d806e0253184411f18de34fe77"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/alexa.res",
+          "size": 374728,
+          "sha256": "feb1c5b591371514229e0e2a3a7ec87804846f3dd4912ac34eeca1f6e44a5420"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/system.res",
+          "size": 34263,
+          "sha256": "99470771d376c4c1bf4f566e03fd644337885ee5593c7bf789275a8d7f257c7e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/control_center.res",
+          "size": 342905,
+          "sha256": "fd3e1ff1e92142524f2f804d3e7ddf4a9581d32d04d0a713ebecceb5881b9e12"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/calendar.res",
+          "size": 208231,
+          "sha256": "6a91a8b6e3631d775d7ed2a6c7e9492b5df8a765c49fc79855bbc1ee98051c4e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/launcher.res",
+          "size": 357020,
+          "sha256": "aa9366bc403e1f548ff69c2f9fa529ab5e39fc67b3e70cb650ec327263e155d8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/notifications.res",
+          "size": 134371,
+          "sha256": "060749e66184c262013668fb0c581f8a6fddaa16e4d39824d9317c78e1320fd2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_setting.res",
+          "size": 73020,
+          "sha256": "50c460a22a7810706fdd85b68d22aaa68b1764c961cb1580e534be9f6989ad26"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/rainbow304.res",
+          "size": 599604,
+          "sha256": "41ca85385d4ff782bc39a8082f132b58ec4842a59039350dba3a7cd7d3151b06"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_transparent.res",
+          "size": 193888,
+          "sha256": "460ca3f7024d4db898f03622200fb565639b91d9afec27f9b1921984e4215ce2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/sport_course.res",
+          "size": 14447582,
+          "sha256": "7cc87ca654161c1e7721b9b79ae91ec5704d0cadfcbadc7a6bf9b486ed6ddae6"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/qige.bin",
+          "size": 702004,
+          "sha256": "72d66f18d57d370a625fd0baefeff2de7f135474bc53a4da12852c88c324afee"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd012.bin",
+          "size": 702004,
+          "sha256": "0609ad48a90864a7fbc9910321ff0bbcef05f262772aa345d7a792cbcc41466e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/btn_bg.bin",
+          "size": 26948,
+          "sha256": "e0ae8356618a7136816c4367f2ab91324182ac182cc9096ad53f725875314c6b"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd011.bin",
+          "size": 702004,
+          "sha256": "6c1f92a65176c1776196f7a82ea53387aac17d5ca2d2a667158d2f4c5b364b55"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd03.bin",
+          "size": 702004,
+          "sha256": "744c0c23bc51c99c9bfd208e572b45e4e8a729441adf110747818e1c00144dd3"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/warn.bin",
+          "size": 10244,
+          "sha256": "3bb29ac653d38643f66bb7cdc68b0b1abb7dbe8c7ebba8d0894d78149fb8737d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd01.bin",
+          "size": 702004,
+          "sha256": "694576d3198398a610802f643e55617a39eebf9e34e30503afb988b19e1857d2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/instruction.bin",
+          "size": 11668,
+          "sha256": "67ff3d214b1dce4ff18cee82bcde9cdefea76c7b7b8fab734d57d957d4619b52"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd07.bin",
+          "size": 702004,
+          "sha256": "1fbe0ab223c2fb5674cdb92cd832d2f3968607863ba796683a3ad1f561f89815"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd02.bin",
+          "size": 702004,
+          "sha256": "7a2074c105704a6a07fad74b6a0f963231e77923761400e1510099c816f1e612"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd010.bin",
+          "size": 702004,
+          "sha256": "3a0240b16ec70a06111ec2d1f0023d979b27e5c6426c19fe4432183f7dd7e260"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd08.bin",
+          "size": 702004,
+          "sha256": "6633c361def796be7bfa48987c48610f78a9a61185079d8728d8ebb549182ccf"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/true_btn.bin",
+          "size": 13828,
+          "sha256": "7a4503ee8d1bf034fa32253f8fb8b99c464657d649b7d9b12b4d2ec8c6eb3b67"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd05.bin",
+          "size": 702004,
+          "sha256": "ab38f2bf1db515d06f00901ecd69cd47d2f9a0f702f6c9101b91c6100904b33a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd013.bin",
+          "size": 702004,
+          "sha256": "dea9c6fd7fd4efc47160f8a78e73b29d9893b274b764971d9ff42764100ef2a2"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd06.bin",
+          "size": 702004,
+          "sha256": "6ee53dde08cf3a2afeb8099bf41239ef1ec968f1f159c89babb8f1e41db59356"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/tplcd09.bin",
+          "size": 702004,
+          "sha256": "6af286257201742f1033559ab17dfbf0184fb8ec8494dedf006a41cc538446bb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/factory/false_btn.bin",
+          "size": 13828,
+          "sha256": "544e0b7a6a7ab1c91132a3cd2d07df52f5337ed4bda7057d1ca297a2daf98c7e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/update_ok_ft.bin",
+          "size": 170692,
+          "sha256": "bbe70b1fdb7b044f48089fbce7c798e89041febf2ec5f6504957041f569d9e88"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num0.bin",
+          "size": 15140,
+          "sha256": "8002197df5260d31f3dee1c8136bcd6519ad5c7c9a4bdab1ce3fa0eeca817f14"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num6.bin",
+          "size": 15140,
+          "sha256": "c2c8bf2b62c80df1565e3bbee6413e4c2545cc88c101a0cfdc6cd3dfee8cf04a"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num5.bin",
+          "size": 15140,
+          "sha256": "60ab41d6523be122f820f59f1f0631af2e74c16ebc4180df291373d5aed60146"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num3.bin",
+          "size": 15140,
+          "sha256": "9e168979694ec7fe9f57c3a2d7836e5e703e320f21bfbb24aea7d27f5588b740"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num7.bin",
+          "size": 15140,
+          "sha256": "7a7c26dd92f9e4fe1d6a43527ab156045c07004625bda571621dae8d665c2265"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num9.bin",
+          "size": 15140,
+          "sha256": "4e2b8ae679754496d166bbd570751fa94648f6ae4e1dd5ebd4939e309e3ec207"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num1.bin",
+          "size": 15140,
+          "sha256": "e8e83f84de3954d07a4c3c54fe0bf95c39af9855cdd449cb2cabb404ad3851f1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num8.bin",
+          "size": 15140,
+          "sha256": "d48298f8ddbf7bc8d15173458950c680ba427c36f0a984c2534d7c63293c04e8"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/update_ok_en.bin",
+          "size": 170692,
+          "sha256": "32b666bf698511a453f3a997bb0f0876339c57d82ba12e09961425007132fda5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/updateing_en.bin",
+          "size": 170692,
+          "sha256": "6fa88278ca4bafa62f57132af2c805c7898a6cfb49d4945cdad38ff025bb62ad"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/percent.bin",
+          "size": 15140,
+          "sha256": "0e3a8e255f385d50f49af54d9b146158b1eb75337f70e084ef86850af5e5550e"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/updateing_zh.bin",
+          "size": 170692,
+          "sha256": "31efe752bd99da3cc2b71d4e291264c0f0ea8a08da83fd8a62704ca4205386b1"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/updateing_ft.bin",
+          "size": 170692,
+          "sha256": "cdaff2aa49ed66ee4aa5c47f56c0272bb7345484982353202c872a3b74483772"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num4.bin",
+          "size": 15140,
+          "sha256": "e0f0cfafad5d9ae812ba9c219385a2015f76e4b67fd5911d000355b5c5d9404c"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/num2.bin",
+          "size": 15140,
+          "sha256": "f2845d72931642a932a4f0e255b0779f7c36514da1ce61f6dbdadecda4dad4fb"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/image/ota/update_ok_zh.bin",
+          "size": 170692,
+          "sha256": "567a5affa18b446bd24a62adf4eeda04a87d1e7e94c8239e4e03375efad94af5"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/zoneinfo/zoneinfo.img",
+          "size": 518144,
+          "sha256": "9a0a1c1680d85ee76ea995247aa1b0c4b16a5b27196c0d28bf0d49676a50f94d"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/font/MiSansW_Regular.ttf",
+          "size": 9616956,
+          "sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/font/MiSansW_Demibold.ttf",
+          "size": 22616,
+          "sha256": "44f7458af7b839d838186e7e955d444c47e0a8ed365794cd01e266488b7c53f9"
+        },
+        {
+          "phase": "resources",
+          "path_utf8": "/system/font/MiSansW_Medium.ttf",
+          "size": 8053548,
+          "sha256": "2f9098ebe0064989ec924ae2d8f0db45ffa2ce6fa287ca61e7944c85b4565494"
+        }
+      ]
+    }
+  ]
+}

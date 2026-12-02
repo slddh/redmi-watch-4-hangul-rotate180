@@ -1,0 +1,2416 @@
+{
+  "status": "OFFLINE_CANDIDATE_ONLY_NOT_FLASHABLE_VERIFIED",
+  "original_sha256": "9fd4c84674c968640bb5f95c563f5232a4649ebacbab90597adfd74c9351a9c2",
+  "candidate_sha256": "f1109cbedb33bdd59d8270b5583e2087dc3bcc76981e80ea8006f487012549b7",
+  "original_size": 52606287,
+  "candidate_size": 53627202,
+  "size_increase": 1020915,
+  "modified_unpacked_resources": [
+    "/system/font/MiSansW_Regular.ttf"
+  ],
+  "no_op_repack_byte_exact": true,
+  "header_directory_crc_pass": true,
+  "per_entry_zip_crc_pass": 397,
+  "per_entry_external_crc_pass": 397,
+  "inner_container_crc_pass": true,
+  "outer_inner_length_field_updated": true,
+  "nonfont_resources_byte_identical": true,
+  "bootstrap_region_byte_identical": true,
+  "signature_trailer_original_256_bytes_retained": true,
+  "signature_validity_after_modification": "NOT_VERIFIED_EXPECT_INVALID_IF_COVERED",
+  "unknown_header_fields": "outer 68..75; inner 72..79 retained unchanged; semantics not established",
+  "device_partition_space_verified": false,
+  "safe_to_flash": false,
+  "entries": [
+    {
+      "name": "/data/ota/tp/tp_tm_firmware.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/data/ota/tp/icnt8918_vxn.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/data/ota/tp/hyn_vxn_firmware.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/data/ota/tp/icnt8918_tm.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/data/ota/sensorhub/vela_audio.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/data/ota/sensorhub/vela_sensor.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/data/ota/gps/bream.patch",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/data/ota/boot/vela_bl.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/data/ota/nfc/sn100.esfwu",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/data/ota/app/vela_ap.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/data/ota/app/vela_factory.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/watchface/365130001/resource.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/watchface/365170009/resource.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/watchface/365110003/resource.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/watchface/365130004/resource.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/watchface/aod/365150005/resource.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/watchface/aod/365150001/resource.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/watchface/aod/365150003/resource.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/watchface/aod/365150002/resource.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/watchface/aod/365150004/resource.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/watchface/365130002/resource.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/watchface/365130005/resource.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio.csv",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/10.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/2.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/40.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/70.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/9.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/60.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/4.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/3000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/400.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/4000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���_02.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/600.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������_���������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/50000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������������10������_������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/900.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/1.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/6000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/90000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/800.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/1000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/7.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/5000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/60000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/0.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������10������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/200.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/80000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/3.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/5.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/20000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/30.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������30������_���������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������10������_���������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/8000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/300.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/8.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/7000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/70000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������10������_������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/10000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������10���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/700.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/9000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������������_������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/90.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/2000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/30000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������������_���������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/100.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/50.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/20.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/500.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/40000.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/80.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/audio/6.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_210_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_95_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_25_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_35_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_115_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_420_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_90_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_40_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_400_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_190_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_200_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_15_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_75_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_70_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_150_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_300_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_260_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_360_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_60_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_50_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_160_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_30_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_440_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_180_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_380_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_460_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_240_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_130_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_220_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_20_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_10_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_100_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_230_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_105_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_45_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_170_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_85_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_480_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_55_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_65_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_280_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_120_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_5_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_80_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_110_per_2mins.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_140_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_320_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/sport/metronome/metronome_340_per_2mins.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/3_9_28.csv",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/1_4_35.csv",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/list.csv",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/2_7_35.csv",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/3_10_38.csv",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/2_8_65.csv",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/1_6_36.csv",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/0_2_23.csv",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/0_1_17.csv",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/1_5_45.csv",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/0_3_27.csv",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������_������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������_������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_������_������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������_������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������_���������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������_���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_���������������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_���������������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������_���������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������_������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_���������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������������_������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������_���������������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_���������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������_������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_���������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������_������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������_������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_������_���������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������_���������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_���������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������_������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������_���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������_���������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������_���������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_���������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_���������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������_������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������_������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������_���������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������_���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������������MIIT.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_���������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/������_������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/run_course/audio/���_������������������������������.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/Robot.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/camera_click.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/AlexaAlarm.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/Clank.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/Fresh.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/Flute.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/MiRemix.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/AlexaReminder.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/AlexaTimer.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/NotificationXylophone.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/alarm_volume_adjust.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/Bells-1s.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/Expect.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/AlexaAlarm.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/Sunrise.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/Latona-15s.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/FadeIn.mp3",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/misc/media/AlexaTimer.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/music/sp.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/music/slience.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/music/factory.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/music/1k_3s.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/music/runinspeaker.wav",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/version/version.ini",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/i18n/en_US/LC_MESSAGES/messages.mo",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/i18n/zh_CN/LC_MESSAGES/messages.mo",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/i18n/zh_TW/LC_MESSAGES/messages.mo",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/rainbow336.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/charge.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/rainbow326.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/heartrate.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/watch.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/sport_widgets.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/miui_logo.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/wxpay.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/sport_widgets_preview.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/timer.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/stopwatch.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/easter_egg.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/settings.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/phone.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/breath.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/weather.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/aivs.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/perpetual_calendar.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/flashlight.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/sport_warmup.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/alarm.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/phonemute.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/home.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/rainbow80.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/trainstate.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/check_tool.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/nfccard.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/mi_home.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/media.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/activities.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/tomato_clock.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/remote_camera.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/sport_realtime.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/sport_reminder.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/sport_list.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/share.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/health.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/sleep.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/compass.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/common.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/pressure.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/find_phone.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/setupwizard.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/womenhealth.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/todo.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/pai.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/oxygen.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/world_clock.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/rainbow160.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/alipay.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/sport_record.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/sport_waiting.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/alexa.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/system.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/control_center.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/calendar.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/launcher.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/notifications.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/sport_setting.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/rainbow304.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/sport_transparent.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/sport_course.res",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/qige.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/tplcd012.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/btn_bg.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/tplcd011.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/tplcd03.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/warn.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/tplcd01.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/instruction.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/tplcd07.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/tplcd02.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/tplcd010.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/tplcd08.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/true_btn.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/tplcd05.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/tplcd013.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/tplcd06.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/tplcd09.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/factory/false_btn.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/update_ok_ft.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/num0.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/num6.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/num5.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/num3.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/num7.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/num9.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/num1.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/num8.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/update_ok_en.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/updateing_en.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/percent.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/updateing_zh.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/updateing_ft.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/num4.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/num2.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/image/ota/update_ok_zh.bin",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/zoneinfo/zoneinfo.img",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/font/MiSansW_Regular.ttf",
+      "packed_identical_to_original": false,
+      "unpacked_identical_to_original": false,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/font/MiSansW_Demibold.ttf",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    },
+    {
+      "name": "/system/font/MiSansW_Medium.ttf",
+      "packed_identical_to_original": true,
+      "unpacked_identical_to_original": true,
+      "external_crc_ok": true
+    }
+  ],
+  "further_validation": {
+    "date": "2026-10-20",
+    "status": "SUPERSEDED_BY_V2_SIGNATURE_INVALID",
+    "rsa_signature_valid": false,
+    "resource_raw_size_field_stale": true,
+    "safe_to_flash": false,
+    "report": "继续验证报告_签名不通过.md"
+  }
+}

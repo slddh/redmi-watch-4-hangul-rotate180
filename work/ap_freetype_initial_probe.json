@@ -1,0 +1,62 @@
+[
+  {
+    "file": "MiSansW_Regular.ttf",
+    "sha256": "f9cdfc0152ccb644e0a6a38bbfcd869a079065eb56152ff03b3661a8af8f8551",
+    "FT_Init_FreeType_return": 0,
+    "FT_New_Face_return": 0,
+    "num_glyphs": 29602,
+    "selected_glyph_indices": {
+      "U+0041": 38,
+      "U+4E2D": 8100,
+      "U+6587": 14078,
+      "U+AC00": 0,
+      "U+D55C": 0,
+      "U+AE00": 0,
+      "U+D7A3": 0,
+      "U+3131": 0
+    },
+    "hooked_heap_peak_bytes": 130353,
+    "instructions": 75087,
+    "hook_calls": {
+      "malloc": 89,
+      "getenv": 1,
+      "open": 1,
+      "seek": 24,
+      "read": 42,
+      "free": 34,
+      "realloc": 5
+    },
+    "actual_freetype_code_executed": true,
+    "desktop_freetype_not_used": true
+  },
+  {
+    "file": "MiSansW_Regular.hangul.compact.experimental.ttf",
+    "sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882",
+    "FT_Init_FreeType_return": 0,
+    "FT_New_Face_return": 0,
+    "num_glyphs": 42335,
+    "selected_glyph_indices": {
+      "U+0041": 38,
+      "U+4E2D": 8100,
+      "U+6587": 14078,
+      "U+AC00": 29695,
+      "U+D55C": 31905,
+      "U+AE00": 29847,
+      "U+D7A3": 40866,
+      "U+3131": 29602
+    },
+    "hooked_heap_peak_bytes": 236669,
+    "instructions": 230728,
+    "hook_calls": {
+      "malloc": 89,
+      "getenv": 1,
+      "open": 1,
+      "seek": 24,
+      "read": 42,
+      "free": 34,
+      "realloc": 5
+    },
+    "actual_freetype_code_executed": true,
+    "desktop_freetype_not_used": true
+  }
+]

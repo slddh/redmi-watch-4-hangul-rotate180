@@ -1,0 +1,40 @@
+{
+  "scope": "unsigned board logo deltas and 32-bit startup asset from N65 1.6.161 v4",
+  "source_package_sha256": "e3ba9a487c44d8fe49b9919c73693a6c3750f51f8e5647dce01a380edbd6d11c",
+  "original_ap_sha256": "9e5548876c79c43c689745ab0289d1b21b9d087d7aabe993571e9ac8b10e181b",
+  "ap_with_rotated_board_logos_sha256": "979390618e50baac13b2d1fcf7582466e6d8b203e40a82ee131660c5518df2ad",
+  "board_ranges": [
+    {
+      "choice": 0,
+      "width": 256,
+      "height": 90,
+      "raw_ap_offset": "0x143a3c",
+      "length": 23040,
+      "indices_sha256_before": "026f3f7af170e0aac7914121b5ec944ed71b6851d1ca60dd7cc604a0633c10b4",
+      "indices_sha256_after": "e0a78f777bb2e37d4792f19ad1ab0ddb271cc52b0edab366c2d5cdf9e9430858"
+    },
+    {
+      "choice": 1,
+      "width": 384,
+      "height": 90,
+      "raw_ap_offset": "0x13af24",
+      "length": 34560,
+      "indices_sha256_before": "b834a604a33dde531b64f25b081271883d7e2a9b87c297bb77728b218c6ab11b",
+      "indices_sha256_after": "8bd0d386ba19fad645e3f19a4312fa512e913ef1ab64eb95b1fdaf7870b9aa54"
+    }
+  ],
+  "startup_original_sha256": "0a7ff22b89f96b155b1524ccc26985edcc15349a82cc13381caf161d3a7511de",
+  "startup_32bit_replacement_sha256": "4954456cc8595e726dc63e6c1424aa7285cb39dc584d66d714efa1f426fea961",
+  "startup_16bit_raw_input_sha256": "c95a65d3e502d282f0685e4c0fcac0e8518cf6b86b5f3b05115c0ef7086abd9d",
+  "model_resolution": [
+    390,
+    450
+  ],
+  "verified": [
+    "both stock board render paths with their real palettes",
+    "stock 32-bit startup drawing path",
+    "stock 16-bit startup drawing path with a separate raw input"
+  ],
+  "startup_16bit_uses_same_asset": true,
+  "startup_16bit_compatible_with_replacement": false
+}

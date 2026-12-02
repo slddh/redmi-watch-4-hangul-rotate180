@@ -1,0 +1,38 @@
+[
+  {
+    "entry_offset": 498152,
+    "type": 0,
+    "name": "/system/font/MiSansW_Regular.ttf",
+    "relative_offset": 41223176,
+    "absolute_offset": 41670816,
+    "packed_size": 5451022,
+    "magic": "504b030414000000",
+    "unpacked_size": 8073704,
+    "zip_crc_ok": true,
+    "sha256": "f9cdfc0152ccb644e0a6a38bbfcd869a079065eb56152ff03b3661a8af8f8551"
+  },
+  {
+    "entry_offset": 498280,
+    "type": 0,
+    "name": "/system/font/MiSansW_Demibold.ttf",
+    "relative_offset": 46674202,
+    "absolute_offset": 47121842,
+    "packed_size": 14167,
+    "magic": "504b030414000000",
+    "unpacked_size": 22616,
+    "zip_crc_ok": true,
+    "sha256": "44f7458af7b839d838186e7e955d444c47e0a8ed365794cd01e266488b7c53f9"
+  },
+  {
+    "entry_offset": 498408,
+    "type": 0,
+    "name": "/system/font/MiSansW_Medium.ttf",
+    "relative_offset": 46688373,
+    "absolute_offset": 47136013,
+    "packed_size": 5470006,
+    "magic": "504b030414000000",
+    "unpacked_size": 8053548,
+    "zip_crc_ok": true,
+    "sha256": "2f9098ebe0064989ec924ae2d8f0db45ffa2ce6fa287ca61e7944c85b4565494"
+  }
+]

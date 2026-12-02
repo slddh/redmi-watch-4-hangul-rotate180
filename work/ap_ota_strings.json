@@ -1,0 +1,706 @@
+[
+  [
+    982000,
+    "ota_progress_current"
+  ],
+  [
+    982024,
+    "[%s] %s: rx error, %lu"
+  ],
+  [
+    982048,
+    "%s/anim%d.bin"
+  ],
+  [
+    982064,
+    "receiving.ota"
+  ],
+  [
+    982080,
+    "[%s] %s: ota ing: %lu/%lu, ---> %lu%%"
+  ],
+  [
+    982120,
+    "[%s] %s: ota end: %lu/%lu, ---> %lu%%"
+  ],
+  [
+    982160,
+    "/data/mass"
+  ],
+  [
+    982176,
+    "[%s] %s: rename ota file from %s to %s start"
+  ],
+  [
+    982224,
+    "/data/ota/b621_ota.bin"
+  ],
+  [
+    982248,
+    "/data/ota/"
+  ],
+  [
+    982260,
+    "[%s] %s: errno:%d,%s->%s"
+  ],
+  [
+    982288,
+    "[%s] %s: rename ota file from %s to %s rename_ret:%d dir_ret:%d done"
+  ],
+  [
+    982360,
+    "[%s] %s: ota fail"
+  ],
+  [
+    982380,
+    "know.ota"
+  ],
+  [
+    982392,
+    "[%s] %s: unknown ota status"
+  ],
+  [
+    982424,
+    "[%s] %s: file_type:%d,jump_ota_page:%d"
+  ],
+  [
+    982464,
+    "[%s] %s: file_md5 is %s"
+  ],
+  [
+    982492,
+    "[%s] %s: battery_number is %d, is_playing:%d"
+  ],
+  [
+    982540,
+    "/data/mass/tmp"
+  ],
+  [
+    982556,
+    "[%s] %s: Respond with prepare ota."
+  ],
+  [
+    982592,
+    "[%s] %s: ota_type:%d"
+  ],
+  [
+    982616,
+    "%s/silent_ota/%s"
+  ],
+  [
+    982636,
+    "[%s] %s: path1 file: %s"
+  ],
+  [
+    982664,
+    "[%s] %s: path2 file: %s"
+  ],
+  [
+    982692,
+    "[%s] %s: 0x%02x"
+  ],
+  [
+    982712,
+    "%s/silent_ota/"
+  ],
+  [
+    982728,
+    "[%s] %s: Prepare ota cb"
+  ],
+  [
+    982756,
+    "prepare_ota_cb"
+  ],
+  [
+    982772,
+    "force_upgrade_cb"
+  ],
+  [
+    982792,
+    "ota_mass_data_page_handle"
+  ],
+  [
+    982820,
+    "ota_status_handle"
+  ],
+  [
+    982840,
+    "ota_file_rename"
+  ],
+  [
+    982856,
+    "ota_reboot_device_timer_cb"
+  ],
+  [
+    982884,
+    "clear_ota_page_context"
+  ],
+  [
+    982908,
+    "ota_upgrade_fail_cb"
+  ],
+  [
+    982928,
+    "ota_timer_cb"
+  ],
+  [
+    982944,
+    "[%s] %s: on_reminder_destroy"
+  ],
+  [
+    982976,
+    "[%s] %s: exit"
+  ],
+  [
+    982992,
+    "[%s] %s: cancel_reason:%d"
+  ],
+  [
+    983020,
+    "reminder.ota"
+  ],
+  [
+    983036,
+    "[%s] %s: silent_id:%d"
+  ],
+  [
+    983060,
+    "ready.ota"
+  ],
+  [
+    983072,
+    "newest.ota"
+  ],
+  [
+    983084,
+    "S:/system/image/notifications/otaupdata.bin"
+  ],
+  [
+    983128,
+    "S:/system/image/ota/reminder.bin"
+  ],
+  [
+    983164,
+    "[%s] %s: on_reminder_create"
+  ],
+  [
+    983196,
+    "[%s] %s: ota on create start"
+  ],
+  [
+    983228,
+    "[%s] %s: ota on create fail"
+  ],
+  [
+    983260,
+    "S:/system/image/ota/updating.bin"
+  ],
+  [
+    983296,
+    "upgrading.ota"
+  ],
+  [
+    983312,
+    "button_event_cb"
+  ],
+  [
+    983328,
+    "insert_message"
+  ],
+  [
+    983344,
+    "on_reminder_silent_ota_destroy"
+  ],
+  [
+    983376,
+    "on_create"
+  ],
+  [
+    983388,
+    "on_reminder_create"
+  ],
+  [
+    983408,
+    "on_reminder_destroy"
+  ],
+  [
+    983428,
+    "persist.ota_done"
+  ],
+  [
+    983448,
+    "[%s] %s: ## ota_done:%d"
+  ],
+  [
+    983476,
+    "[%s] %s: %04d%02d%02d%02d%02d%02d"
+  ],
+  [
+    983512,
+    "[%s] %s: ## pTm->tm_hour: %d, ## time good"
+  ],
+  [
+    983556,
+    "[%s] %s: ## pTm->tm_hour: %d, ## time bad"
+  ],
+  [
+    983600,
+    "[%s] %s: ## path is %s"
+  ],
+  [
+    983624,
+    "[%s] %s: ## find ota packet, file is %s"
+  ],
+  [
+    983668,
+    "[%s] %s: ## file is %s"
+  ],
+  [
+    983692,
+    "[%s] %s: ## ota_mkdir_err is %d->%s"
+  ],
+  [
+    983732,
+    "[%s] %s: ## silent_ota_file_rename_err is %d->%s"
+  ],
+  [
+    983784,
+    "ota_silent"
+  ],
+  [
+    983796,
+    "[%s] %s: ## delete alarm for silent ota"
+  ],
+  [
+    983840,
+    "[%s] %s: ## silent ota is exist"
+  ],
+  [
+    983876,
+    "[%s] %s: ## silent ota is not exist"
+  ],
+  [
+    983916,
+    "[%s] %s: ## device_wrist is on"
+  ],
+  [
+    983948,
+    "[%s] %s: ## device_wrist is off"
+  ],
+  [
+    983984,
+    "[%s] %s: new power_manager_get_battery_level is %d"
+  ],
+  [
+    984036,
+    "[%s] %s: ## battery is low"
+  ],
+  [
+    984064,
+    "[%s] %s: ## battery is enough"
+  ],
+  [
+    984096,
+    "[%s] %s: ## charging:%d"
+  ],
+  [
+    984124,
+    "[%s] %s: ## charging"
+  ],
+  [
+    984148,
+    "[%s] %s: ## not charging"
+  ],
+  [
+    984176,
+    "[%s] %s: ## device_active:%d"
+  ],
+  [
+    984208,
+    "[%s] %s: ## device_active is on"
+  ],
+  [
+    984244,
+    "[%s] %s: ## device_active is off"
+  ],
+  [
+    984280,
+    "[%s] %s: ## fail to start alarm, ret = %llu"
+  ],
+  [
+    984324,
+    "[%s] %s: %s, alarm id [%llu]"
+  ],
+  [
+    984356,
+    "## start alarm to ready for silent ota"
+  ],
+  [
+    984396,
+    "## restart alarm for silent ota"
+  ],
+  [
+    984432,
+    "[%s] %s: battery  : %d"
+  ],
+  [
+    984456,
+    "[%s] %s: charging : %d"
+  ],
+  [
+    984480,
+    "[%s] %s: wrist    : %d"
+  ],
+  [
+    984504,
+    "[%s] %s: ## device_active %d(0touch,1btn,2crown)"
+  ],
+  [
+    984556,
+    "[%s] %s: ## device_active = false"
+  ],
+  [
+    984592,
+    "[%s] %s: ## wrist on"
+  ],
+  [
+    984616,
+    "[%s] %s: ## wrist off"
+  ],
+  [
+    984640,
+    "[%s] %s: silent ota and wrist is off again, nothing todo"
+  ],
+  [
+    984700,
+    "[%s] %s: ## receive silent ota data"
+  ],
+  [
+    984740,
+    "[%s] %s: ## battery_state_cb change"
+  ],
+  [
+    984780,
+    "[%s] %s: silent ota ing, don't check again"
+  ],
+  [
+    984824,
+    "[%s] %s: cur version is %s"
+  ],
+  [
+    984852,
+    "[%s] %s: new version is %s"
+  ],
+  [
+    984880,
+    "[%s] %s: new version is the same as 0"
+  ],
+  [
+    984920,
+    "[%s] %s: the same"
+  ],
+  [
+    984940,
+    "[%s] %s: to high"
+  ],
+  [
+    984960,
+    "[%s] %s: to low"
+  ],
+  [
+    984988,
+    "[%s] %s: uv_fs_statfs fail, statfs result is %zd --- %s"
+  ],
+  [
+    985048,
+    "[%s] %s: ## disk_free = %f MB = %f GB, disk_available = %f MB = %f GB"
+  ],
+  [
+    985120,
+    "[%s] %s: data path size is not enough"
+  ],
+  [
+    985160,
+    "[%s] %s: ## %s is exist, try to find ota data"
+  ],
+  [
+    985208,
+    "[%s] %s: ## file is the same"
+  ],
+  [
+    985240,
+    "[%s] %s: ## file is the different"
+  ],
+  [
+    985276,
+    "[%s] %s: ## %s is not exist"
+  ],
+  [
+    985308,
+    "[%s] %s: file %s is not exist"
+  ],
+  [
+    985340,
+    "[%s] %s: ## %s is exist, remove"
+  ],
+  [
+    985376,
+    "[%s] %s: ## mkdir %s fail"
+  ],
+  [
+    985404,
+    "[%s] %s: ## src_path file: %s"
+  ],
+  [
+    985436,
+    "[%s] %s: ## new_path file: %s"
+  ],
+  [
+    985468,
+    "alarm_cb"
+  ],
+  [
+    985480,
+    "start_alarm"
+  ],
+  [
+    985492,
+    "wrist_state_cb"
+  ],
+  [
+    985508,
+    "battery_is_fine"
+  ],
+  [
+    985524,
+    "battery_state_cb"
+  ],
+  [
+    985544,
+    "input_listener_cb"
+  ],
+  [
+    985564,
+    "receive_silent_ota_mass_data"
+  ],
+  [
+    985596,
+    "check_is_duplicate"
+  ],
+  [
+    985616,
+    "check_is_low_storage"
+  ],
+  [
+    985640,
+    "check_is_low_version"
+  ],
+  [
+    985664,
+    "check_is_low_battery"
+  ],
+  [
+    985688,
+    "is_charging"
+  ],
+  [
+    985700,
+    "time_is_fine"
+  ],
+  [
+    985716,
+    "device_wrist_on"
+  ],
+  [
+    985732,
+    "device_is_active"
+  ],
+  [
+    985752,
+    "silent_ota_condition_check"
+  ],
+  [
+    985780,
+    "silent_ota_file_is_exist"
+  ],
+  [
+    985808,
+    "enter_home_cb"
+  ],
+  [
+    985824,
+    "silent_ota_data_cb"
+  ],
+  [
+    985844,
+    "vela_sensor.bin"
+  ],
+  [
+    985860,
+    "file_name too len"
+  ],
+  [
+    985880,
+    "update sensorhub:%s"
+  ],
+  [
+    985904,
+    "/dev/flash_sensor_sec"
+  ],
+  [
+    985928,
+    "sensorhub update failed"
+  ],
+  [
+    985956,
+    "open %s error"
+  ],
+  [
+    985972,
+    "size %d error"
+  ],
+  [
+    985988,
+    "open dev %s error"
+  ],
+  [
+    986008,
+    "copy rerror: offset=%lu, %d != %d"
+  ],
+  [
+    986044,
+    "write magic"
+  ],
+  [
+    986060,
+    "copy werror: offset=%lu, %d != %d"
+  ],
+  [
+    986096,
+    "write offset:%lu rlen:%d wlen:%d"
+  ],
+  [
+    986132,
+    "open2 dev %s error"
+  ],
+  [
+    986156,
+    "rerror: offset=%lu, %d != %d"
+  ],
+  [
+    986188,
+    "crc error: 0x%lx != 0x%lx"
+  ],
+  [
+    986216,
+    "verify ok!"
+  ],
+  [
+    986228,
+    "verify start..."
+  ],
+  [
+    986248,
+    "vela_ap.bin"
+  ],
+  [
+    986260,
+    "update app:%s"
+  ],
+  [
+    986276,
+    "/dev/flash_ap"
+  ],
+  [
+    986292,
+    "app update failed"
+  ],
+  [
+    986312,
+    "vela_bl.bin"
+  ],
+  [
+    986324,
+    "update boot:%s"
+  ],
+  [
+    986340,
+    "/dev/flash_bl"
+  ],
+  [
+    986356,
+    "boot update failed"
+  ],
+  [
+    986376,
+    "[%s] %s: phone/sos left button click! sos_status %d"
+  ],
+  [
+    986432,
+    "[%s] %s: stop ready_alarm"
+  ],
+  [
+    986460,
+    "cancel_sos_call.phone"
+  ],
+  [
+    986484,
+    "%d/seconds_ready_dial.phone"
+  ],
+  [
+    986512,
+    "%d/ready_dial.phone"
+  ],
+  [
+    986532,
+    "sos_calling_now.phone"
+  ],
+  [
+    986556,
+    "S:/system/image/phone/icon_cel.rle"
+  ],
+  [
+    986592,
+    "S:/system/image/phone/icon_answer.rle"
+  ],
+  [
+    986632,
+    "call_end.phone"
+  ],
+  [
+    986648,
+    "[%s] %s: phone/sos show dialing. sos_status %d"
+  ],
+  [
+    986696,
+    "dialing.phone"
+  ],
+  [
+    986712,
+    "S:/system/image/phone/icon_reject_light.rle"
+  ],
+  [
+    986756,
+    "S:/system/image/phone/icon_voice.rle"
+  ],
+  [
+    986796,
+    "[%s] %s: ready_alarm_cb dial_count_down %d, sos_status %d"
+  ],
+  [
+    986856,
+    "[%s] %s: phone/sos right button click!"
+  ],
+  [
+    986896,
+    "[%s] %s: to dialing"
+  ],
+  [
+    986916,
+    "[%s] %s: phone/sos show calling."
+  ],
+  [
+    986952,
+    "[%s] %s: mic_btn_cb clicked mic_on_off is %d"
+  ]
+]

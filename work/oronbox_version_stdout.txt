@@ -1,0 +1,2 @@
+2026-10-20 19:50:24.885 INFO  [cli] oronbox.Application – OronBox process started version=1.1.3 builder=runneradmin platform=windows mode=release role=cli launch=nogui
+{"name":"OronBox","version":"1.1.3","commit":"26dd89e","builder":"runneradmin","protocolVersion":6}

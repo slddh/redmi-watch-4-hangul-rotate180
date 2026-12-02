@@ -1,0 +1,238 @@
+[
+  {
+    "font": "MiSansW_Demibold.ttf",
+    "tables": [
+      "DSIG",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "cmap_formats": [
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        3,
+        1,
+        4
+      ]
+    ],
+    "mapped_codepoints": 220,
+    "coverage": {
+      "Hangul_syllables": {
+        "present": 0,
+        "range_size": 11172
+      },
+      "Hangul_Jamo": {
+        "present": 0,
+        "range_size": 256
+      },
+      "Hangul_compatibility": {
+        "present": 0,
+        "range_size": 96
+      },
+      "CJK_basic": {
+        "present": 0,
+        "range_size": 20992
+      }
+    },
+    "test": {
+      "한": false,
+      "국": false,
+      "어": false,
+      "알": false,
+      "림": false,
+      "안": false,
+      "녕": false,
+      "하": false,
+      "세": false,
+      "요": false,
+      "中": false,
+      "文": false,
+      "通": false,
+      "知": false
+    }
+  },
+  {
+    "font": "MiSansW_Medium.ttf",
+    "tables": [
+      "FFTM",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep",
+      "vhea",
+      "vmtx"
+    ],
+    "cmap_formats": [
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        4,
+        12
+      ],
+      [
+        1,
+        0,
+        6
+      ],
+      [
+        3,
+        1,
+        4
+      ],
+      [
+        3,
+        10,
+        12
+      ]
+    ],
+    "mapped_codepoints": 29414,
+    "coverage": {
+      "Hangul_syllables": {
+        "present": 0,
+        "range_size": 11172
+      },
+      "Hangul_Jamo": {
+        "present": 0,
+        "range_size": 256
+      },
+      "Hangul_compatibility": {
+        "present": 0,
+        "range_size": 96
+      },
+      "CJK_basic": {
+        "present": 20976,
+        "range_size": 20992
+      }
+    },
+    "test": {
+      "한": false,
+      "국": false,
+      "어": false,
+      "알": false,
+      "림": false,
+      "안": false,
+      "녕": false,
+      "하": false,
+      "세": false,
+      "요": false,
+      "中": true,
+      "文": true,
+      "通": true,
+      "知": true
+    }
+  },
+  {
+    "font": "MiSansW_Regular.ttf",
+    "tables": [
+      "FFTM",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep",
+      "vhea",
+      "vmtx"
+    ],
+    "cmap_formats": [
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        4,
+        12
+      ],
+      [
+        1,
+        0,
+        6
+      ],
+      [
+        3,
+        1,
+        4
+      ],
+      [
+        3,
+        10,
+        12
+      ]
+    ],
+    "mapped_codepoints": 29414,
+    "coverage": {
+      "Hangul_syllables": {
+        "present": 0,
+        "range_size": 11172
+      },
+      "Hangul_Jamo": {
+        "present": 0,
+        "range_size": 256
+      },
+      "Hangul_compatibility": {
+        "present": 0,
+        "range_size": 96
+      },
+      "CJK_basic": {
+        "present": 20976,
+        "range_size": 20992
+      }
+    },
+    "test": {
+      "한": false,
+      "국": false,
+      "어": false,
+      "알": false,
+      "림": false,
+      "안": false,
+      "녕": false,
+      "하": false,
+      "세": false,
+      "요": false,
+      "中": true,
+      "文": true,
+      "通": true,
+      "知": true
+    }
+  }
+]

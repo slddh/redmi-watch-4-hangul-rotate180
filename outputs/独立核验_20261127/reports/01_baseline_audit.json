@@ -1,0 +1,345 @@
+{
+  "scope": "只读基线与四包容器/签名/组件逐条独立对比（未连接手表）",
+  "stock_provenance_record": {
+    "release": "https://github.com/hrk666666/firmware-archives-public/releases/tag/firmware-lchz.watch.n65-v1.6.161-009912ec",
+    "tag": "firmware-lchz.watch.n65-v1.6.161-009912ec",
+    "body": "欢迎使用 Redmi Watch 4，感谢您的支持。为了一些必要的设备体验优化，我们强烈推荐您升级至此版本。\n\n更新日志：\n1. 修复已知问题",
+    "asset": {
+      "name": "lchz.watch.n65_v1.6.161_full_9fd4c846.bin",
+      "size": 52606287,
+      "digest": "sha256:9fd4c84674c968640bb5f95c563f5232a4649ebacbab90597adfd74c9351a9c2",
+      "browser_download_url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-lchz.watch.n65-v1.6.161-009912ec/lchz.watch.n65_v1.6.161_full_9fd4c846.bin",
+      "created_at": "2026-08-20T15:13:46Z"
+    }
+  },
+  "provenance_note": "本地原厂文件与公开存档发布页元数据（大小/SHA-256）及包内内置原厂 RSA-2048 公钥自洽，但无小米在线官方签名公钥独立外部对照。",
+  "rsa_negative_control_single_bit_flip_rejected": true,
+  "stock_rsa_pubkey_sha256": "cdb2c3e2ddeed7ff9fff8fad7a64968f7d3ff58743624c3512bc253e39ffc973",
+  "v4_v5_local_rsa_pubkey_sha256": "297cbd81709c7b8f617ba4121cb6dcd67de7db6d61b1a918ab443e49abea51fb",
+  "container_name_collision_audit": {
+    "entry_count": 397,
+    "unique_raw_name_bytes": 397,
+    "unique_utf8_replace_names": 397,
+    "utf8_replace_collision_groups": 0,
+    "colliding_entry_indices_sample": {},
+    "conclusion": "非 UTF-8 音频文件名用 UTF-8(replace) 解码会产生重名组，必须按容器索引/偏移/原始字节识别。"
+  },
+  "packages": {
+    "stock": {
+      "path": "C:\\Users\\HU\\Documents\\Codex\\2026-10-20\\referenced-chatgpt-conversation-this-is-an-3\\outputs\\原始固件备份\\lchz.watch.n65_v1.6.161_full_9fd4c846.bin",
+      "size_bytes": 52606287,
+      "sha256": "9fd4c84674c968640bb5f95c563f5232a4649ebacbab90597adfd74c9351a9c2",
+      "outer_magic_hex": "605a5a7e",
+      "version_ascii": "1.6.161",
+      "entry_count": 397,
+      "all_in_bounds": true,
+      "all_zip_crc_ok": true,
+      "all_ext_crc_ok": true,
+      "updater_crc_ok": true,
+      "directory_crc_ok": true,
+      "inner_container_crc_ok": true,
+      "totals_match": true,
+      "header_totals_bytes": [
+        14173068,
+        91701456
+      ],
+      "free_space_field_bytes": 26954882,
+      "free_space_matches_formula": true,
+      "inner_size_matches_cursor": true,
+      "updater_sha256": "7ef23032331df714e4bc45a892bad1559504908582316aa06c2476a62da15a3c",
+      "embedded_rsa_pubkey_sha256": "cdb2c3e2ddeed7ff9fff8fad7a64968f7d3ff58743624c3512bc253e39ffc973",
+      "matches_stock_rsa_pubkey": true,
+      "signed_payload_sha256": "41ccd3e9789c4eb4352206c4b3645b90e1dc5ce6634893c2d9d977ee6a2bc555",
+      "signature_is_all_zero": false,
+      "trailer_hex": "805a5a7e",
+      "stock_rsa_signature_valid": true,
+      "embedded_rsa_signature_valid": true
+    },
+    "v4": {
+      "path": "C:\\Users\\HU\\Documents\\Codex\\2026-10-20\\referenced-chatgpt-conversation-this-is-an-3\\outputs\\韩文离线候选\\n65_1.6.161_hangul_v4_compact.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED",
+      "size_bytes": 53052271,
+      "sha256": "e3ba9a487c44d8fe49b9919c73693a6c3750f51f8e5647dce01a380edbd6d11c",
+      "outer_magic_hex": "605a5a7e",
+      "version_ascii": "1.6.161",
+      "entry_count": 397,
+      "all_in_bounds": true,
+      "all_zip_crc_ok": true,
+      "all_ext_crc_ok": true,
+      "updater_crc_ok": true,
+      "directory_crc_ok": true,
+      "inner_container_crc_ok": true,
+      "totals_match": true,
+      "header_totals_bytes": [
+        14173068,
+        93244708
+      ],
+      "free_space_field_bytes": 26954882,
+      "free_space_matches_formula": true,
+      "inner_size_matches_cursor": true,
+      "updater_sha256": "157b64b027bfbdd48d8aa26deccf1f28bdd9bc8586ca36979fb60b67f8cd4b8c",
+      "embedded_rsa_pubkey_sha256": "297cbd81709c7b8f617ba4121cb6dcd67de7db6d61b1a918ab443e49abea51fb",
+      "matches_stock_rsa_pubkey": false,
+      "signed_payload_sha256": "947266c1ef04d83c61a6dd8d73339e8879f787ab29d0b6a639e17a68e720a4f7",
+      "signature_is_all_zero": false,
+      "trailer_hex": "805a5a7e",
+      "stock_rsa_signature_valid": false,
+      "embedded_rsa_signature_valid": true
+    },
+    "v5": {
+      "path": "C:\\Users\\HU\\Documents\\Codex\\2026-10-20\\referenced-chatgpt-conversation-this-is-an-3\\outputs\\韩文离线候选\\n65_1.6.161_hangul_v5_rotate180.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED",
+      "size_bytes": 53051625,
+      "sha256": "74de191cc5da1eedf4e50a6a61f11c205beb94b5e0e8f43641ab84caf71d351d",
+      "outer_magic_hex": "605a5a7e",
+      "version_ascii": "1.6.161",
+      "entry_count": 397,
+      "all_in_bounds": true,
+      "all_zip_crc_ok": true,
+      "all_ext_crc_ok": true,
+      "updater_crc_ok": true,
+      "directory_crc_ok": true,
+      "inner_container_crc_ok": true,
+      "totals_match": true,
+      "header_totals_bytes": [
+        14173068,
+        93244708
+      ],
+      "free_space_field_bytes": 26954882,
+      "free_space_matches_formula": true,
+      "inner_size_matches_cursor": true,
+      "updater_sha256": "157b64b027bfbdd48d8aa26deccf1f28bdd9bc8586ca36979fb60b67f8cd4b8c",
+      "embedded_rsa_pubkey_sha256": "297cbd81709c7b8f617ba4121cb6dcd67de7db6d61b1a918ab443e49abea51fb",
+      "matches_stock_rsa_pubkey": false,
+      "signed_payload_sha256": "bfbd0cc6d0e7bd98c06eb5e44e9e106ac4f31c74cff9244ec95628d0802a4642",
+      "signature_is_all_zero": false,
+      "trailer_hex": "805a5a7e",
+      "stock_rsa_signature_valid": false,
+      "embedded_rsa_signature_valid": true
+    },
+    "fix": {
+      "path": "C:\\Users\\HU\\Documents\\Codex\\2026-10-20\\referenced-chatgpt-conversation-this-is-an-3\\outputs\\韩文离线候选\\n65_1.6.161_hangul_rotate180_refresh_fix.bin.UNSIGNED_DO_NOT_FLASH",
+      "size_bytes": 53047840,
+      "sha256": "3628a9592664a5d9115c8e2ad0c2ad7427312c80c91d9d35fb0bbf7b384f0c1d",
+      "outer_magic_hex": "605a5a7e",
+      "version_ascii": "1.6.161",
+      "entry_count": 397,
+      "all_in_bounds": true,
+      "all_zip_crc_ok": true,
+      "all_ext_crc_ok": true,
+      "updater_crc_ok": true,
+      "directory_crc_ok": true,
+      "inner_container_crc_ok": true,
+      "totals_match": true,
+      "header_totals_bytes": [
+        14173068,
+        93244708
+      ],
+      "free_space_field_bytes": 26954882,
+      "free_space_matches_formula": true,
+      "inner_size_matches_cursor": true,
+      "updater_sha256": "7ef23032331df714e4bc45a892bad1559504908582316aa06c2476a62da15a3c",
+      "embedded_rsa_pubkey_sha256": "cdb2c3e2ddeed7ff9fff8fad7a64968f7d3ff58743624c3512bc253e39ffc973",
+      "matches_stock_rsa_pubkey": true,
+      "signed_payload_sha256": "969cf139636dcd77cc91cd70eaee7fd3955748afafcae11cf731cdde423f6abb",
+      "signature_is_all_zero": true,
+      "trailer_hex": "805a5a7e",
+      "stock_rsa_signature_valid": false,
+      "embedded_rsa_signature_valid": false
+    }
+  },
+  "comparisons": {
+    "stock_vs_v4": {
+      "pair": "stock -> v4",
+      "same_directory_layout": true,
+      "unchanged_compressed_entries": 396,
+      "changed_entries_count": 1,
+      "changed_entries": [
+        {
+          "index": 394,
+          "entry_offset": 498152,
+          "raw_name_hex": "2f73797374656d2f666f6e742f4d6953616e73575f526567756c61722e747466",
+          "display_name": "/system/font/MiSansW_Regular.ttf",
+          "archive_changed": true,
+          "raw_changed": true,
+          "stock_archive_size": 5451022,
+          "v4_archive_size": 5897006,
+          "stock_raw_size": 8073704,
+          "v4_raw_size": 9616956,
+          "stock_raw_sha256": "f9cdfc0152ccb644e0a6a38bbfcd869a079065eb56152ff03b3661a8af8f8551",
+          "v4_raw_sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882"
+        }
+      ],
+      "updater_byte_identical": false,
+      "updater_diff_byte_count": 473,
+      "updater_diff_span": [
+        124176,
+        124687
+      ]
+    },
+    "stock_vs_v5": {
+      "pair": "stock -> v5",
+      "same_directory_layout": true,
+      "unchanged_compressed_entries": 395,
+      "changed_entries_count": 2,
+      "changed_entries": [
+        {
+          "index": 9,
+          "entry_offset": 448872,
+          "raw_name_hex": "2f646174612f6f74612f6170702f76656c615f61702e62696e",
+          "display_name": "/data/ota/app/vela_ap.bin",
+          "archive_changed": true,
+          "raw_changed": true,
+          "stock_archive_size": 3920942,
+          "v5_archive_size": 3920296,
+          "stock_raw_size": 6824468,
+          "v5_raw_size": 6824468,
+          "stock_raw_sha256": "9e5548876c79c43c689745ab0289d1b21b9d087d7aabe993571e9ac8b10e181b",
+          "v5_raw_sha256": "420c576fb3aaae9eb8c1baace07d70dfc3e2fc05a8db5a9aca2562669f6e5b98"
+        },
+        {
+          "index": 394,
+          "entry_offset": 498152,
+          "raw_name_hex": "2f73797374656d2f666f6e742f4d6953616e73575f526567756c61722e747466",
+          "display_name": "/system/font/MiSansW_Regular.ttf",
+          "archive_changed": true,
+          "raw_changed": true,
+          "stock_archive_size": 5451022,
+          "v5_archive_size": 5897006,
+          "stock_raw_size": 8073704,
+          "v5_raw_size": 9616956,
+          "stock_raw_sha256": "f9cdfc0152ccb644e0a6a38bbfcd869a079065eb56152ff03b3661a8af8f8551",
+          "v5_raw_sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882"
+        }
+      ],
+      "updater_byte_identical": false,
+      "updater_diff_byte_count": 473,
+      "updater_diff_span": [
+        124176,
+        124687
+      ]
+    },
+    "stock_vs_fix": {
+      "pair": "stock -> fix",
+      "same_directory_layout": true,
+      "unchanged_compressed_entries": 395,
+      "changed_entries_count": 2,
+      "changed_entries": [
+        {
+          "index": 9,
+          "entry_offset": 448872,
+          "raw_name_hex": "2f646174612f6f74612f6170702f76656c615f61702e62696e",
+          "display_name": "/data/ota/app/vela_ap.bin",
+          "archive_changed": true,
+          "raw_changed": true,
+          "stock_archive_size": 3920942,
+          "fix_archive_size": 3916511,
+          "stock_raw_size": 6824468,
+          "fix_raw_size": 6824468,
+          "stock_raw_sha256": "9e5548876c79c43c689745ab0289d1b21b9d087d7aabe993571e9ac8b10e181b",
+          "fix_raw_sha256": "fb3f93bfe608e3637dcfcd7365447e050b6f8d3be2d226cfd1db9593bc5a3088"
+        },
+        {
+          "index": 394,
+          "entry_offset": 498152,
+          "raw_name_hex": "2f73797374656d2f666f6e742f4d6953616e73575f526567756c61722e747466",
+          "display_name": "/system/font/MiSansW_Regular.ttf",
+          "archive_changed": true,
+          "raw_changed": true,
+          "stock_archive_size": 5451022,
+          "fix_archive_size": 5897006,
+          "stock_raw_size": 8073704,
+          "fix_raw_size": 9616956,
+          "stock_raw_sha256": "f9cdfc0152ccb644e0a6a38bbfcd869a079065eb56152ff03b3661a8af8f8551",
+          "fix_raw_sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882"
+        }
+      ],
+      "updater_byte_identical": true,
+      "updater_diff_byte_count": 0,
+      "updater_diff_span": null
+    },
+    "v4_vs_v5": {
+      "pair": "v4 -> v5",
+      "same_directory_layout": true,
+      "unchanged_compressed_entries": 396,
+      "changed_entries_count": 1,
+      "changed_entries": [
+        {
+          "index": 9,
+          "entry_offset": 448872,
+          "raw_name_hex": "2f646174612f6f74612f6170702f76656c615f61702e62696e",
+          "display_name": "/data/ota/app/vela_ap.bin",
+          "archive_changed": true,
+          "raw_changed": true,
+          "v4_archive_size": 3920942,
+          "v5_archive_size": 3920296,
+          "v4_raw_size": 6824468,
+          "v5_raw_size": 6824468,
+          "v4_raw_sha256": "9e5548876c79c43c689745ab0289d1b21b9d087d7aabe993571e9ac8b10e181b",
+          "v5_raw_sha256": "420c576fb3aaae9eb8c1baace07d70dfc3e2fc05a8db5a9aca2562669f6e5b98"
+        }
+      ],
+      "updater_byte_identical": true,
+      "updater_diff_byte_count": 0,
+      "updater_diff_span": null
+    },
+    "v4_vs_fix": {
+      "pair": "v4 -> fix",
+      "same_directory_layout": true,
+      "unchanged_compressed_entries": 396,
+      "changed_entries_count": 1,
+      "changed_entries": [
+        {
+          "index": 9,
+          "entry_offset": 448872,
+          "raw_name_hex": "2f646174612f6f74612f6170702f76656c615f61702e62696e",
+          "display_name": "/data/ota/app/vela_ap.bin",
+          "archive_changed": true,
+          "raw_changed": true,
+          "v4_archive_size": 3920942,
+          "fix_archive_size": 3916511,
+          "v4_raw_size": 6824468,
+          "fix_raw_size": 6824468,
+          "v4_raw_sha256": "9e5548876c79c43c689745ab0289d1b21b9d087d7aabe993571e9ac8b10e181b",
+          "fix_raw_sha256": "fb3f93bfe608e3637dcfcd7365447e050b6f8d3be2d226cfd1db9593bc5a3088"
+        }
+      ],
+      "updater_byte_identical": false,
+      "updater_diff_byte_count": 473,
+      "updater_diff_span": [
+        124176,
+        124687
+      ]
+    }
+  },
+  "critical_cn_and_boot_components": {
+    "nfc_sn100": {
+      "path": "/data/ota/nfc/sn100.esfwu",
+      "all_four_identical": true,
+      "raw_sha256": {
+        "stock": "70aba356dff7f5909f15eea91f3c0e5aba0644ee98837cf37362b34ab960ec24",
+        "v4": "70aba356dff7f5909f15eea91f3c0e5aba0644ee98837cf37362b34ab960ec24",
+        "v5": "70aba356dff7f5909f15eea91f3c0e5aba0644ee98837cf37362b34ab960ec24",
+        "fix": "70aba356dff7f5909f15eea91f3c0e5aba0644ee98837cf37362b34ab960ec24"
+      }
+    },
+    "bootloader_vela_bl": {
+      "path": "/data/ota/boot/vela_bl.bin",
+      "all_four_identical": true,
+      "raw_sha256": {
+        "stock": "286b02362fd5b7c4a6366d9565f02d10764b1d07c7dc7ff14b4eef221caf31cd",
+        "v4": "286b02362fd5b7c4a6366d9565f02d10764b1d07c7dc7ff14b4eef221caf31cd",
+        "v5": "286b02362fd5b7c4a6366d9565f02d10764b1d07c7dc7ff14b4eef221caf31cd",
+        "fix": "286b02362fd5b7c4a6366d9565f02d10764b1d07c7dc7ff14b4eef221caf31cd"
+      }
+    },
+    "factory_vela_factory": {
+      "path": "/data/ota/app/vela_factory.bin",
+      "all_four_identical": true,
+      "raw_sha256": {
+        "stock": "e5cffeb43aaded2d225feac81f8838b803b1e09b141169daa839c699b5746320",
+        "v4": "e5cffeb43aaded2d225feac81f8838b803b1e09b141169daa839c699b5746320",
+        "v5": "e5cffeb43aaded2d225feac81f8838b803b1e09b141169daa839c699b5746320",
+        "fix": "e5cffeb43aaded2d225feac81f8838b803b1e09b141169daa839c699b5746320"
+      }
+    }
+  }
+}

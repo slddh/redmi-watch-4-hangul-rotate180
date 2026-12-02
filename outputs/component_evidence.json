@@ -1,0 +1,1114 @@
+[
+  {
+    "name": "/data/ota/boot/vela_bl.bin",
+    "size": 418464,
+    "matches": [
+      {
+        "offset": 67664,
+        "text": "verify start..."
+      },
+      {
+        "offset": 67729,
+        "text": "verify ok!"
+      },
+      {
+        "offset": 69860,
+        "text": "if=<infile> of=<outfile> [bs=<sectsize>] [count=<sectors>] [skip=<sectors>] [verify]"
+      },
+      {
+        "offset": 70768,
+        "text": "dd_verify"
+      },
+      {
+        "offset": 85898,
+        "text": "yaffs: Verifying object header tags %p obj %p oh %p"
+      },
+      {
+        "offset": 86302,
+        "text": "yaffs/yaffs/yaffs_verify.c"
+      },
+      {
+        "offset": 86648,
+        "text": "yaffs: No object to verify"
+      },
+      {
+        "offset": 111737,
+        "text": "[%d] ota bin crc read error(%d)"
+      }
+    ]
+  },
+  {
+    "name": "/data/ota/app/vela_ap.bin",
+    "size": 6824468,
+    "matches": [
+      {
+        "offset": 442412,
+        "text": "[HYN][%s]hynitron_firmware_verify_bin_data fail = %d  "
+      },
+      {
+        "offset": 483368,
+        "text": "if=<infile> of=<outfile> [bs=<sectsize>] [count=<sectors>] [skip=<sectors>] [verify]"
+      },
+      {
+        "offset": 486120,
+        "text": "dd_verify"
+      },
+      {
+        "offset": 487104,
+        "text": "Universal time: %s %s"
+      },
+      {
+        "offset": 515412,
+        "text": "[crypto:%d]rsa encrypt returned -0x%04x"
+      },
+      {
+        "offset": 515584,
+        "text": "[crypto:%d]Verify mdtype=%s, type=%d"
+      },
+      {
+        "offset": 515624,
+        "text": "[crypto:%d]rsa verify failed returned -0x%04x"
+      },
+      {
+        "offset": 515776,
+        "text": "ext/src/app_verify.c"
+      },
+      {
+        "offset": 516224,
+        "text": "app_verify_info"
+      },
+      {
+        "offset": 516240,
+        "text": "unzGetGlobalInfo64(app_verify_info->zFile, &zGlobalInfo) == UNZ_OK"
+      },
+      {
+        "offset": 516308,
+        "text": "unzGetCurrentFileInfo64(app_verify_info->zFile, &zFileInfo, fileName, sizeof(path) - strlen(path), NULL, 0, NULL, 0) == UNZ_OK"
+      },
+      {
+        "offset": 516468,
+        "text": "unzOpenCurrentFile(app_verify_info->zFile) == UNZ_OK"
+      },
+      {
+        "offset": 516524,
+        "text": "(res = unzReadCurrentFile(app_verify_info->zFile, (voidp)fileData, fileLength)) >= 0"
+      },
+      {
+        "offset": 516692,
+        "text": "read(fd, &app_block.signature_block.length, 4) > 0"
+      },
+      {
+        "offset": 516744,
+        "text": "(app_block.signature_block.data = malloc(app_block.signature_block.length)) != NULL"
+      },
+      {
+        "offset": 516828,
+        "text": "(read(fd, app_block.signature_block.data, app_block.signature_block.length)) > 0"
+      },
+      {
+        "offset": 517112,
+        "text": "(res = mbedtls_pk_verify(&pk, mbedtls_md_get_type(mdinfo), md, mbedtls_md_get_size(mdinfo), signature->data, signature->length)) == 0"
+      },
+      {
+        "offset": 517248,
+        "text": "signature_info.digests_signatures_algorithm_id == signature_info.signatures_algorithm_id"
+      },
+      {
+        "offset": 517384,
+        "text": "app_block_digest_verification(app_verify_info, &signature_info.one_digest) == 0"
+      },
+      {
+        "offset": 517464,
+        "text": "(res = app_unzip(app_verify_info->zFile, app_verify_info->pkg_path)) == 0"
+      },
+      {
+        "offset": 517540,
+        "text": "(res = verify_block_signature(&signature_info.public_key, &signature_info.signed_data, &signature_info.signatures_content))== 0"
+      },
+      {
+        "offset": 517668,
+        "text": "app_verification(app_verify_info) == 0"
+      },
+      {
+        "offset": 517708,
+        "text": "(app_verify_info->fingerprint = malloc(mbedtls_md_get_size(mdinfo))) != NULL"
+      },
+      {
+        "offset": 517824,
+        "text": "app_verify_info = (app_verify_t *)calloc(1, sizeof(app_verify_t))"
+      },
+      {
+        "offset": 517920,
+        "text": "(app_verify_info->zFile = unzOpen64(app_path)) != NULL"
+      },
+      {
+        "offset": 517976,
+        "text": "unzGetGlobalInfo64(app_verify_info->zFile, &app_verify_info->zGlobalInfo) == UNZ_OK"
+      },
+      {
+        "offset": 518060,
+        "text": "app_verify_info->app_path = strdup(app_path)"
+      },
+      {
+        "offset": 518108,
+        "text": "app_verify_info->pkg_path = strdup(pkg_path)"
+      },
+      {
+        "offset": 578800,
+        "text": "hmacSHA256"
+      },
+      {
+        "offset": 578984,
+        "text": "id-sha256"
+      },
+      {
+        "offset": 579396,
+        "text": "rsaEncryption"
+      },
+      {
+        "offset": 579488,
+        "text": "md5WithRSAEncryption"
+      },
+      {
+        "offset": 579512,
+        "text": "RSA with MD5"
+      },
+      {
+        "offset": 579540,
+        "text": "sha-1WithRSAEncryption"
+      },
+      {
+        "offset": 579564,
+        "text": "RSA with SHA1"
+      },
+      {
+        "offset": 579592,
+        "text": "sha224WithRSAEncryption"
+      },
+      {
+        "offset": 579616,
+        "text": "RSA with SHA-224"
+      },
+      {
+        "offset": 579648,
+        "text": "sha256WithRSAEncryption"
+      },
+      {
+        "offset": 579672,
+        "text": "RSA with SHA-256"
+      },
+      {
+        "offset": 579704,
+        "text": "sha384WithRSAEncryption"
+      },
+      {
+        "offset": 579728,
+        "text": "RSA with SHA-384"
+      },
+      {
+        "offset": 579760,
+        "text": "sha512WithRSAEncryption"
+      },
+      {
+        "offset": 579784,
+        "text": "RSA with SHA-512"
+      },
+      {
+        "offset": 579916,
+        "text": "ecdsa-with-SHA256"
+      },
+      {
+        "offset": 579936,
+        "text": "ECDSA with SHA256"
+      },
+      {
+        "offset": 580072,
+        "text": "RSASSA-PSS"
+      },
+      {
+        "offset": 583196,
+        "text": "-----END RSA PRIVATE KEY-----"
+      },
+      {
+        "offset": 583228,
+        "text": "-----BEGIN RSA PRIVATE KEY-----"
+      },
+      {
+        "offset": 583456,
+        "text": "-----END RSA PUBLIC KEY-----"
+      },
+      {
+        "offset": 583488,
+        "text": "-----BEGIN RSA PUBLIC KEY-----"
+      },
+      {
+        "offset": 587224,
+        "text": "RSA-alt"
+      },
+      {
+        "offset": 596496,
+        "text": "ERROR: Failed to verify files"
+      },
+      {
+        "offset": 617400,
+        "text": "IO error while writing dirty pages, rollback your database"
+      },
+      {
+        "offset": 617592,
+        "text": "Cannot rollback journal file '%s' due to a read-only database handle"
+      },
+      {
+        "offset": 617852,
+        "text": "Cannot acquire an exclusive lock on the database while journal rollback"
+      },
+      {
+        "offset": 618748,
+        "text": "IO error while writing hot dirty pages, rollback your database"
+      },
+      {
+        "offset": 618812,
+        "text": "Please perform a rollback"
+      },
+      {
+        "offset": 620516,
+        "text": "db_rollback"
+      },
+      {
+        "offset": 624224,
+        "text": "font-format"
+      },
+      {
+        "offset": 626980,
+        "text": "FontDirectory"
+      },
+      {
+        "offset": 627016,
+        "text": "%!PS-AdobeFont"
+      },
+      {
+        "offset": 627032,
+        "text": "%!FontType"
+      },
+      {
+        "offset": 627416,
+        "text": "FontName"
+      },
+      {
+        "offset": 627440,
+        "text": "FontType"
+      },
+      {
+        "offset": 627464,
+        "text": "FontBBox"
+      },
+      {
+        "offset": 627500,
+        "text": "FontMatrix"
+      },
+      {
+        "offset": 627616,
+        "text": "postscript-font-name"
+      },
+      {
+        "offset": 634075,
+        "text": ";CIDFontName"
+      },
+      {
+        "offset": 634088,
+        "text": "%!PS-Adobe-3.0 Resource-CIDFont"
+      },
+      {
+        "offset": 634148,
+        "text": "%ADOBeginFontDict"
+      },
+      {
+        "offset": 634188,
+        "text": "CIDFontVersion"
+      },
+      {
+        "offset": 634204,
+        "text": "CIDFontType"
+      },
+      {
+        "offset": 636628,
+        "text": "%!PS-TrueTypeFont"
+      },
+      {
+        "offset": 637536,
+        "text": "winfonts"
+      },
+      {
+        "offset": 638812,
+        "text": "FONT_ASCENT"
+      },
+      {
+        "offset": 638824,
+        "text": "FONT_DESCENT"
+      },
+      {
+        "offset": 638888,
+        "text": "ENDFONT"
+      },
+      {
+        "offset": 638940,
+        "text": "STARTFONT"
+      },
+      {
+        "offset": 638968,
+        "text": "FONTBOUNDINGBOX"
+      },
+      {
+        "offset": 639032,
+        "text": "DEVICE_FONT_NAME"
+      },
+      {
+        "offset": 639064,
+        "text": "FONTNAME_REGISTRY"
+      },
+      {
+        "offset": 663112,
+        "text": "StartFontMetrics"
+      },
+      {
+        "offset": 663300,
+        "text": "EndFontMetrics"
+      },
+      {
+        "offset": 663368,
+        "text": "IsBaseFont"
+      },
+      {
+        "offset": 663380,
+        "text": "IsCIDFont"
+      },
+      {
+        "offset": 722297,
+        "text": "ampersand"
+      },
+      {
+        "offset": 723898,
+        "text": "ampersandsmall"
+      },
+      {
+        "offset": 735488,
+        "text": "NxpFwDnld  :Signature Mismatch!!"
+      },
+      {
+        "offset": 738368,
+        "text": "NxpFwDnld  :Signature Mismatch Error received!!"
+      },
+      {
+        "offset": 772300,
+        "text": "dsc->font == NULL"
+      },
+      {
+        "offset": 774496,
+        "text": "Can't draw sub-pixel rendered letter because LV_USE_FONT_SUBPX == 0 in lv_conf.h"
+      },
+      {
+        "offset": 775972,
+        "text": "font != NULL"
+      },
+      {
+        "offset": 776000,
+        "text": "LV_FREETYPE_FONT_DSC_HAS_MAGIC_NUM(dsc)"
+      },
+      {
+        "offset": 776280,
+        "text": "lv_freetype_is_outline_font"
+      },
+      {
+        "offset": 776852,
+        "text": "malloc failed for lv_freetype_font_dsc"
+      },
+      {
+        "offset": 776980,
+        "text": "lv_freetype_font_del"
+      },
+      {
+        "offset": 777064,
+        "text": "lv_freetype_font_create"
+      },
+      {
+        "offset": 778228,
+        "text": "invalid signature"
+      },
+      {
+        "offset": 781436,
+        "text": "lvgl/src/extra/others/imgfont/lv_imgfont.c"
+      },
+      {
+        "offset": 781480,
+        "text": "imgfont_get_glyph_dsc"
+      },
+      {
+        "offset": 781504,
+        "text": "imgfont_get_glyph_bitmap"
+      },
+      {
+        "offset": 781532,
+        "text": "./lvgl/src/font/lv_font.c"
+      },
+      {
+        "offset": 781560,
+        "text": "font_p != NULL"
+      },
+      {
+        "offset": 781592,
+        "text": "lv_font_get_glyph_width"
+      },
+      {
+        "offset": 781616,
+        "text": "lv_font_get_glyph_dsc"
+      },
+      {
+        "offset": 781640,
+        "text": "lv_font_get_glyph_bitmap"
+      },
+      {
+        "offset": 781668,
+        "text": "./lvgl/src/font/lv_font_fmt_txt.c"
+      },
+      {
+        "offset": 781704,
+        "text": "Compressed fonts is used but LV_USE_FONT_COMPRESSED is not enabled in lv_conf.h"
+      },
+      {
+        "offset": 781784,
+        "text": "lv_font_get_bitmap_fmt_txt"
+      },
+      {
+        "offset": 800708,
+        "text": "%s/font"
+      },
+      {
+        "offset": 800716,
+        "text": "ext/lvx_font_manager.c"
+      },
+      {
+        "offset": 800740,
+        "text": "g_font_manager != NULL"
+      },
+      {
+        "offset": 800776,
+        "text": "Use LV_FONT_DEFAULT(%p)"
+      },
+      {
+        "offset": 800800,
+        "text": "delfont is NULL"
+      },
+      {
+        "offset": 800816,
+        "text": "lvx_font_destroy"
+      },
+      {
+        "offset": 800836,
+        "text": "lvx_font_create_core"
+      },
+      {
+        "offset": 800860,
+        "text": "lvx_font_create"
+      },
+      {
+        "offset": 800876,
+        "text": "ext/font_manager/font_cache.c"
+      },
+      {
+        "offset": 800908,
+        "text": "malloc failed for font_cache_manager_t"
+      },
+      {
+        "offset": 800964,
+        "text": "font_cache_manager_remove_tail"
+      },
+      {
+        "offset": 800996,
+        "text": "font_cache_manager_set_reuse"
+      },
+      {
+        "offset": 801028,
+        "text": "font_cache_manager_get_reuse"
+      },
+      {
+        "offset": 801060,
+        "text": "font_cache_manager_create"
+      },
+      {
+        "offset": 801088,
+        "text": "ext/font_manager/font_manager.c"
+      },
+      {
+        "offset": 801164,
+        "text": "Can't access font file: %s"
+      },
+      {
+        "offset": 801192,
+        "text": "Freetype font init failed, name: %s, weight: %d, style: %d"
+      },
+      {
+        "offset": 801252,
+        "text": "malloc failed for font_manager_t"
+      },
+      {
+        "offset": 801288,
+        "text": "/etc/font_config.json"
+      },
+      {
+        "offset": 801352,
+        "text": "No record found for font: %p(%d), it was not created by font manager"
+      },
+      {
+        "offset": 801424,
+        "text": "No font_family_config detected"
+      },
+      {
+        "offset": 801456,
+        "text": "font_manager_delete_font_family"
+      },
+      {
+        "offset": 801488,
+        "text": "font_manager_create_font_family"
+      },
+      {
+        "offset": 801520,
+        "text": "font_manager_create_font"
+      },
+      {
+        "offset": 801548,
+        "text": "font_manager_set_base_path"
+      },
+      {
+        "offset": 801576,
+        "text": "font_manager_create"
+      },
+      {
+        "offset": 801596,
+        "text": "font_manager_drop_font"
+      },
+      {
+        "offset": 801620,
+        "text": "font_manager_delete_font"
+      },
+      {
+        "offset": 801648,
+        "text": "font_manager_generate_font_file_path"
+      },
+      {
+        "offset": 801688,
+        "text": "font_manager_check_font_file"
+      },
+      {
+        "offset": 801720,
+        "text": "font_manager_create_font_warpper"
+      },
+      {
+        "offset": 801756,
+        "text": "ext/font_manager/font_utils.c"
+      },
+      {
+        "offset": 801916,
+        "text": "malloc failed for font_utils_json_obj_t"
+      },
+      {
+        "offset": 802008,
+        "text": "malloc failed for font_emoji_config_t"
+      },
+      {
+        "offset": 802084,
+        "text": "can't get valuestring item: font-name"
+      },
+      {
+        "offset": 802448,
+        "text": "font-family"
+      },
+      {
+        "offset": 802460,
+        "text": "font-family is empty"
+      },
+      {
+        "offset": 802484,
+        "text": "malloc failed for font_family_config_t"
+      },
+      {
+        "offset": 802524,
+        "text": "malloc failed for config->font_family_arr"
+      },
+      {
+        "offset": 802568,
+        "text": "can't get font_family_arr item[%d]"
+      },
+      {
+        "offset": 802636,
+        "text": "malloc failed for font_family->fallback_arr"
+      },
+      {
+        "offset": 802752,
+        "text": "font_utils_ft_info_is_equal"
+      },
+      {
+        "offset": 802780,
+        "text": "font_utils_json_font_family_free"
+      },
+      {
+        "offset": 802816,
+        "text": "font_utils_json_emoji_config_free"
+      },
+      {
+        "offset": 802852,
+        "text": "font_utils_json_get_font_family_config"
+      },
+      {
+        "offset": 802892,
+        "text": "font_utils_json_get_emoji_config"
+      },
+      {
+        "offset": 802928,
+        "text": "font_utils_json_obj_delete"
+      },
+      {
+        "offset": 802956,
+        "text": "font_utils_json_obj_create"
+      },
+      {
+        "offset": 802984,
+        "text": "ext/font_manager/font_emoji.c"
+      },
+      {
+        "offset": 803132,
+        "text": "malloc failed for font_emoji_manager_t"
+      },
+      {
+        "offset": 803172,
+        "text": "imgfont != NULL"
+      },
+      {
+        "offset": 803188,
+        "text": "font_emoji_manager_delete_font"
+      },
+      {
+        "offset": 803236,
+        "text": "get_imgfont_cb"
+      },
+      {
+        "offset": 803252,
+        "text": "font_emoji_manager_create_font"
+      },
+      {
+        "offset": 803284,
+        "text": "font_emoji_manager_create"
+      },
+      {
+        "offset": 810120,
+        "text": "file: %s signature len = %lu error"
+      },
+      {
+        "offset": 810168,
+        "text": "file: %s signature = 0X%lX error"
+      },
+      {
+        "offset": 811116,
+        "text": "incorrect PNG signature, it's no PNG or corrupted"
+      },
+      {
+        "offset": 814568,
+        "text": "PNG specification does not allow RGB ICC profile on gray color types and vice versa"
+      },
+      {
+        "offset": 831052,
+        "text": "fontcolor"
+      },
+      {
+        "offset": 831064,
+        "text": "fontsize"
+      },
+      {
+        "offset": 852057,
+        "text": "hklmnpstRsa/ca/s"
+      },
+      {
+        "offset": 986216,
+        "text": "verify ok!"
+      },
+      {
+        "offset": 986228,
+        "text": "verify start..."
+      },
+      {
+        "offset": 1071384,
+        "text": "preload_font_cb"
+      },
+      {
+        "offset": 1112900,
+        "text": "[%s] %s: info_str %s sha256 error"
+      },
+      {
+        "offset": 1112936,
+        "text": "[%s] %s: info_sha256_str %s"
+      },
+      {
+        "offset": 1131420,
+        "text": "[%s] %s: verify trial auth sign"
+      },
+      {
+        "offset": 1131496,
+        "text": "[%s] %s: verify auth sign"
+      },
+      {
+        "offset": 1132212,
+        "text": "[%s] %s: deal_verify_info"
+      },
+      {
+        "offset": 1132528,
+        "text": "[%s] %s: verify failed ret %d!"
+      },
+      {
+        "offset": 1132560,
+        "text": "[%s] %s: verify success ret %d!"
+      },
+      {
+        "offset": 1133272,
+        "text": "deal_verify_info"
+      },
+      {
+        "offset": 1261048,
+        "text": "[%s] %s: font index is over range %d max is %d"
+      },
+      {
+        "offset": 1261096,
+        "text": "[%s] %s: failed to creat miwear font: %s"
+      },
+      {
+        "offset": 1261192,
+        "text": "miwear_font_create"
+      },
+      {
+        "offset": 1283748,
+        "text": "yaffs: Verifying object header tags %p obj %p oh %p"
+      },
+      {
+        "offset": 1284168,
+        "text": "yaffs/yaffs/yaffs_verify.c"
+      },
+      {
+        "offset": 1284328,
+        "text": "yaffs: No object to verify"
+      },
+      {
+        "offset": 1361736,
+        "text": "font_config.json"
+      },
+      {
+        "offset": 1361791,
+        "text": "            \"font-name\": \"Emoji_Local\","
+      },
+      {
+        "offset": 1362124,
+        "text": "    \"font-family\": [{"
+      },
+      {
+        "offset": 1362146,
+        "text": "            \"font-name\": \"MiSansW_Demibold\","
+      },
+      {
+        "offset": 1362317,
+        "text": "            \"font-name\": \"MiSansW_Semibold\","
+      },
+      {
+        "offset": 1362488,
+        "text": "            \"font-name\": \"MiSansW_Medium\","
+      },
+      {
+        "offset": 1362657,
+        "text": "            \"font-name\": \"MiSansW_Regular\","
+      },
+      {
+        "offset": 1440600,
+        "text": "crypto.verify base64 failed"
+      },
+      {
+        "offset": 1440668,
+        "text": "crypto.sign invalid parameter signature"
+      },
+      {
+        "offset": 1440820,
+        "text": "crypto.rsa invalid parameter key"
+      },
+      {
+        "offset": 1440856,
+        "text": "crypto.rsa invalid parameter text"
+      },
+      {
+        "offset": 1440892,
+        "text": "crypto.rsa decode base64 failed"
+      },
+      {
+        "offset": 1440928,
+        "text": "crypto.rsa decrypt failed"
+      },
+      {
+        "offset": 1440956,
+        "text": "crypto.rsa encrypt failed"
+      },
+      {
+        "offset": 1440984,
+        "text": "crypto.rsa encode base64 failed"
+      },
+      {
+        "offset": 1441416,
+        "text": "rsa_encrypt"
+      },
+      {
+        "offset": 1441428,
+        "text": "rsa_decrypt"
+      },
+      {
+        "offset": 1441440,
+        "text": "rsa_sign"
+      },
+      {
+        "offset": 1441452,
+        "text": "rsa_sign_file"
+      },
+      {
+        "offset": 1441468,
+        "text": "rsa_verify"
+      },
+      {
+        "offset": 1441480,
+        "text": "rsa_verify_file"
+      },
+      {
+        "offset": 1481112,
+        "text": "rsa_encrypt"
+      },
+      {
+        "offset": 1481132,
+        "text": "rsa_decrypt"
+      },
+      {
+        "offset": 1481207,
+        "text": "rsa_signParguments hashType  text  key are needed"
+      },
+      {
+        "offset": 1481257,
+        "text": "signature"
+      },
+      {
+        "offset": 1481267,
+        "text": "rsa_verifyfarguments hashType  signature  text  key are neededFarguments hashtype  text are needed.argument text is needed"
+      },
+      {
+        "offset": 1583812,
+        "text": "[AIOTJS] [%s:%d] %s: rollback failed %d !!!!!!"
+      },
+      {
+        "offset": 1583860,
+        "text": "[AIOTJS] [%s:%d] %s: intall: %s rollback!"
+      },
+      {
+        "offset": 1586020,
+        "text": "[AIOTJS] [%s:%d] %s: app_verify_init failed !"
+      },
+      {
+        "offset": 1586308,
+        "text": "[AIOTJS] [%s:%d] app_verify_unzip failed: %d"
+      },
+      {
+        "offset": 1586356,
+        "text": "[AIOTJS] [%s:%d] app_verify_unzip success."
+      },
+      {
+        "offset": 1594888,
+        "text": "fontFamily"
+      },
+      {
+        "offset": 1594900,
+        "text": "fontSize"
+      },
+      {
+        "offset": 1594912,
+        "text": "fontStyle"
+      },
+      {
+        "offset": 1594924,
+        "text": "fontWeight"
+      },
+      {
+        "offset": 1595564,
+        "text": "selectedFontSize"
+      },
+      {
+        "offset": 1622952,
+        "text": "Font:FontSize is 0, use default size = %d"
+      },
+      {
+        "offset": 1622996,
+        "text": "create font error(%s, %u, %u)"
+      },
+      {
+        "offset": 1625224,
+        "text": "font-size"
+      },
+      {
+        "offset": 1625236,
+        "text": "font-style"
+      },
+      {
+        "offset": 1625248,
+        "text": "font-weight"
+      },
+      {
+        "offset": 1625796,
+        "text": "selected-font-size"
+      },
+      {
+        "offset": 1650396,
+        "text": "[%s] %s: succeeded to verify"
+      },
+      {
+        "offset": 1650468,
+        "text": "pin_verify_failed_lock_device"
+      },
+      {
+        "offset": 1650500,
+        "text": "[%s] %s: failed to verify, failed count=%d"
+      },
+      {
+        "offset": 1650544,
+        "text": "[%s] %s: failed to verify, need wait %d second"
+      },
+      {
+        "offset": 1651424,
+        "text": "lockscreen_manager_verify_pin"
+      },
+      {
+        "offset": 1672172,
+        "text": "[%s] %s: verify reason failed!"
+      },
+      {
+        "offset": 1682976,
+        "text": "watchface_traversal_slot_resource"
+      },
+      {
+        "offset": 1686796,
+        "text": "[%s] %s: resource_manager_traversal_slot failed"
+      },
+      {
+        "offset": 1690656,
+        "text": "[%s] %s: verify failed %d"
+      },
+      {
+        "offset": 1690684,
+        "text": "[%s] %s: failed to verify sign!"
+      },
+      {
+        "offset": 1691228,
+        "text": "[%s] %s: verify some device info successfully "
+      },
+      {
+        "offset": 1691276,
+        "text": "[%s] %s: verify signature successfully, auth info %s sign %s "
+      },
+      {
+        "offset": 1691584,
+        "text": "[%s] %s: calculate sha256 sum for total length %lu %.2f KB %.2f MB cost %lu ms"
+      },
+      {
+        "offset": 1691764,
+        "text": "[%s] %s: verify wf successfully."
+      },
+      {
+        "offset": 1691924,
+        "text": "watchface_manager_verify_file"
+      },
+      {
+        "offset": 1691956,
+        "text": "verify_secret_id"
+      },
+      {
+        "offset": 1691992,
+        "text": "auth_info_parse_verify"
+      },
+      {
+        "offset": 1692016,
+        "text": "rsa_verify"
+      },
+      {
+        "offset": 1692040,
+        "text": "watchface_manager_verify_auth_info_sign"
+      },
+      {
+        "offset": 1697283,
+        "text": "A[%s] %s: failed to create font: %s"
+      },
+      {
+        "offset": 1697360,
+        "text": "make_font"
+      },
+      {
+        "offset": 1699152,
+        "text": "resource_manager_traversal_slot"
+      },
+      {
+        "offset": 1701284,
+        "text": "[%s] %s: not support this fontid %d"
+      },
+      {
+        "offset": 1701324,
+        "text": "[%s] %s: not support this fontweight %d"
+      },
+      {
+        "offset": 1701368,
+        "text": "[%s] %s: create font(%s) failed"
+      },
+      {
+        "offset": 1704136,
+        "text": "get_font_name"
+      },
+      {
+        "offset": 1729452,
+        "text": "cannot create font."
+      },
+      {
+        "offset": 1730420,
+        "text": "BUILTIN_FONT"
+      },
+      {
+        "offset": 1733276,
+        "text": "text_font"
+      },
+      {
+        "offset": 1774060,
+        "text": "[%s] %s: not font path==%s"
+      },
+      {
+        "offset": 1774843,
+        "text": "wxcodepay error wxcodepay_verify_context failed"
+      },
+      {
+        "offset": 1785626,
+        "text": "wxcodepay error wxcodepay_verify_seed seed invalid"
+      },
+      {
+        "offset": 1785678,
+        "text": "wxcodepay error wxcodepay_verify_seed seed_length invalid"
+      },
+      {
+        "offset": 1785737,
+        "text": "wxcodepay error wxcodepay_verify_context failed appid_len:%d, openid_len:%d, nick_len:%d, logid_len:%d, verify_seed:%d"
+      },
+      {
+        "offset": 1785857,
+        "text": "wxcodepay error wxcodepay_verify_context failed bind_token_len=0"
+      },
+      {
+        "offset": 1787500,
+        "text": "%d:[OTP][%s] %s %s[%d]:\"len_signature: %d\""
+      },
+      {
+        "offset": 1787544,
+        "text": "%d:[OTP][%s] %s %s[%d]:\"verify param error\""
+      }
+    ]
+  }
+]

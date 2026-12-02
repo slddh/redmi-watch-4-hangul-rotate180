@@ -1,0 +1,27 @@
+{
+  "status": "COMPACT_LOCAL_FONT_EXPERIMENT",
+  "output_size": 9616956,
+  "output_sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882",
+  "original_size": 8073704,
+  "font_size_increase": 1543252,
+  "previous_expanded_font_size": 12765180,
+  "added_modern_syllables": 11172,
+  "added_compatibility_jamo": 93,
+  "additional_support_glyphs": 1468,
+  "new_total_glyphs": 42335,
+  "composites_preserved_instead_of_flattened": true,
+  "donor_hinting_removed": true,
+  "checks": {
+    "original_glyph_order_prefix_unchanged": true,
+    "original_cmap_preserved": true,
+    "original_hmetrics_preserved": true,
+    "original_vmetrics_preserved": true,
+    "original_glyph_bytes_preserved": true,
+    "all_modern_hangul_present": true
+  },
+  "sfnt_checksum_pass": true,
+  "limitations": [
+    "Desktop results only; embedded renderer and device memory remain unverified",
+    "No conjoining Jamo/GSUB/GPOS additions"
+  ]
+}

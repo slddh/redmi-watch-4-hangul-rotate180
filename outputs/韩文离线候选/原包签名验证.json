@@ -1,0 +1,16 @@
+{
+  "key_source": "original OTA bootstrap ASCII RSA public modulus at component offset 124176",
+  "key_bits": 2048,
+  "exponent": 65537,
+  "public_key_pem_sha256": "cdb2c3e2ddeed7ff9fff8fad7a64968f7d3ff58743624c3512bc253e39ffc973",
+  "scheme": "RSASSA-PKCS1-v1_5 with SHA256",
+  "original_signature_verified_ranges": [
+    {
+      "start": 0,
+      "end_exclusive": 52606027,
+      "length": 52606027,
+      "sha256": "41ccd3e9789c4eb4352206c4b3645b90e1dc5ce6634893c2d9d977ee6a2bc555"
+    }
+  ],
+  "decoded_digest": "41ccd3e9789c4eb4352206c4b3645b90e1dc5ce6634893c2d9d977ee6a2bc555"
+}

@@ -1,0 +1,54 @@
+{
+  "inference": "Outer header +68 equals sum of raw firmware entries (opt bit0x40) plus maximum packed resource entry. It matches the virtual logical filesystem peak while executing the real unpack control flow for both original and v4.",
+  "original_package_generator_code_obtained": false,
+  "hardware_capacity_verified": false,
+  "important_limitations": [
+    "Logical file bytes exclude filesystem/NAND overhead and allocation rounding",
+    "Existing system files, OS mount behavior and bad blocks are not represented by an initially empty virtual filesystem",
+    "The firmware package already occupies /data when the gate runs; this is an additional free-space comparison, not the total capacity required for receipt",
+    "The unchanged largest sport_course.res resource dominates the budget; v4 font compression remains smaller"
+  ],
+  "system_resource_raw_growth_bytes": 1543252,
+  "results": [
+    {
+      "file": "lchz.watch.n65_v1.6.161_full_9fd4c846.bin",
+      "sha256": "9fd4c84674c968640bb5f95c563f5232a4649ebacbab90597adfd74c9351a9c2",
+      "entries": 397,
+      "firmware_raw_bytes": 14173068,
+      "resource_raw_bytes": 91701456,
+      "largest_resource_zip": {
+        "path": "/system/image/sport_course.res",
+        "packed_bytes": 12781814,
+        "raw_bytes": 14447582
+      },
+      "regular_font": {
+        "packed_bytes": 5451022,
+        "raw_bytes": 8073704
+      },
+      "inferred_budget_bytes": 26954882,
+      "outer_68_actual_bytes": 26954882,
+      "actual_instruction_virtual_fs_peak_extra_data_bytes": 26954882,
+      "budget_match": true
+    },
+    {
+      "file": "n65_1.6.161_hangul_v4_compact.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED",
+      "sha256": "e3ba9a487c44d8fe49b9919c73693a6c3750f51f8e5647dce01a380edbd6d11c",
+      "entries": 397,
+      "firmware_raw_bytes": 14173068,
+      "resource_raw_bytes": 93244708,
+      "largest_resource_zip": {
+        "path": "/system/image/sport_course.res",
+        "packed_bytes": 12781814,
+        "raw_bytes": 14447582
+      },
+      "regular_font": {
+        "packed_bytes": 5897006,
+        "raw_bytes": 9616956
+      },
+      "inferred_budget_bytes": 26954882,
+      "outer_68_actual_bytes": 26954882,
+      "actual_instruction_virtual_fs_peak_extra_data_bytes": 26954882,
+      "budget_match": true
+    }
+  ]
+}

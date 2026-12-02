@@ -1,0 +1,65 @@
+{
+  "status": "FIRMWARE_ENGINE_OFFLINE_PASS_DEVICE_NOT_VERIFIED",
+  "stock_ap_sha256": "9e5548876c79c43c689745ab0289d1b21b9d087d7aabe993571e9ac8b10e181b",
+  "v4_package_sha256": "e3ba9a487c44d8fe49b9919c73693a6c3750f51f8e5647dce01a380edbd6d11c",
+  "font_sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882",
+  "scope": "Actual stock AP FreeType initialization, font-file open, character mapping, glyph loading and grayscale rasterization instructions execute in Unicorn. No desktop FreeType substitution. Allocation/environment/file system calls are explicit virtual hooks.",
+  "pixel_sizes": [
+    18,
+    24,
+    32,
+    40
+  ],
+  "hangul_syllables": 11172,
+  "hangul_raster_pass_count": 44688,
+  "compat_letters": 93,
+  "compat_raster_pass_count": 372,
+  "blank_hangul_or_compat_glyphs": 0,
+  "line_box_overflow_count": 0,
+  "line_metrics_from_actual_lvgl_font_creation": {
+    "18": [
+      24,
+      6
+    ],
+    "24": [
+      32,
+      7
+    ],
+    "32": [
+      42,
+      10
+    ],
+    "40": [
+      53,
+      12
+    ]
+  },
+  "original_cmap_checks_per_font": 29414,
+  "original_cmap_mismatches": 0,
+  "selected_original_bitmap_and_metric_equal_cases": 12,
+  "direct_freetype_allocation_peak_bytes": 252662,
+  "lvgl_selected_four_size_allocation_peak_bytes": {
+    "original": 557179,
+    "candidate": 1007655,
+    "increase": 450476
+  },
+  "font_engine_functions_flash_addresses": {
+    "FT_Init_FreeType": "0x0c3c1c7c",
+    "FT_New_Face": "0x0c3c7b24",
+    "FT_Get_Char_Index": "0x0c3c4bb0",
+    "FT_Set_Char_Size": "0x0c3c48c8",
+    "FT_Load_Glyph": "0x0c3c599c"
+  },
+  "raw_full_results_workspace_file": "work/ap_freetype_full_hangul.json",
+  "raw_full_results_sha256": "8dd064ce06630ad52c064d27e10654a155902fd9520caf9a1d1ce7b57d518c5e",
+  "limitations": [
+    "Execution is on a computer, not on the physical watch",
+    "Actual notification application, font-family fallback selection, GPU composition, Bluetooth transfer and boot trust are not tested",
+    "Isolated allocation counts exclude device allocator metadata, OS, GPU and concurrent tasks; real free RAM remains unknown",
+    "Hangul precomposed syllables and compatibility letters covered; decomposed Jamo shaping is not established",
+    "No verified flash backup, physical factory transport or complete recovery procedure"
+  ],
+  "physical_device_commands_sent": false,
+  "device_secret_files_read": false,
+  "safe_to_flash_proven": false
+}

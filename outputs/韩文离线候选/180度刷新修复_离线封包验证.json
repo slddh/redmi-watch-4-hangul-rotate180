@@ -1,0 +1,21 @@
+{
+  "file": "n65_1.6.161_hangul_rotate180_refresh_fix.bin.UNSIGNED_DO_NOT_FLASH",
+  "status": "UNSIGNED_OFFLINE_IMAGE_DO_NOT_FLASH",
+  "sha256": "3628a9592664a5d9115c8e2ad0c2ad7427312c80c91d9d35fb0bbf7b384f0c1d",
+  "size_bytes": 53047840,
+  "stock_sha256": "9fd4c84674c968640bb5f95c563f5232a4649ebacbab90597adfd74c9351a9c2",
+  "original_updater_byte_identical": true,
+  "signature_slot_empty": true,
+  "resources_verified": 397,
+  "unchanged_compressed_resources": 395,
+  "changed_resources": [
+    "/data/ota/app/vela_ap.bin",
+    "/system/font/MiSansW_Regular.ttf"
+  ],
+  "corrected_ap_sha256": "fb3f93bfe608e3637dcfcd7365447e050b6f8d3be2d226cfd1db9593bc5a3088",
+  "hangul_font_matches_v4": true,
+  "hangul_font_sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882",
+  "directory_and_container_crc_valid": true,
+  "free_space_field_bytes": 26954882,
+  "device_tested": false
+}

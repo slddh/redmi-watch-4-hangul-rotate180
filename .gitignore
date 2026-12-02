@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 私钥与签名材料（签名公钥与签名文件保留）
+*.pem.key
+private*.pem
+local_research_signer.pem
+work/local_signer/
+
+# 第三方依赖二进制
+work/analysis_deps/
+
+# 临时文件
+*.tmp
+*.log
+*.swp

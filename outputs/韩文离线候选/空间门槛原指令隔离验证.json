@@ -1,0 +1,82 @@
+{
+  "scope": "Execute actual unmodified OTA instructions at 0x67e6e through space decision; statfs/cleanup/log/errno are mocked. No hardware.",
+  "threshold_bytes": 26954882,
+  "cleanup_trigger_at_or_below_bytes": 32197762,
+  "limitations": [
+    "Virtual statfs values use a 1-byte block to test exact byte boundaries; hardware block geometry unknown",
+    "Does not account for real YAFFS allocation, NAND bad blocks, system capacity or device RAM",
+    "Does not prove package generator formula"
+  ],
+  "results": [
+    {
+      "case": "threshold_minus_1",
+      "free_bytes_first": 26954881,
+      "free_bytes_second": null,
+      "cleanup_callback_available": false,
+      "statfs_error_injected": false,
+      "statfs_calls": 2,
+      "cleanup_calls": 0,
+      "outcome": "REJECT"
+    },
+    {
+      "case": "threshold_exact",
+      "free_bytes_first": 26954882,
+      "free_bytes_second": null,
+      "cleanup_callback_available": false,
+      "statfs_error_injected": false,
+      "statfs_calls": 2,
+      "cleanup_calls": 0,
+      "outcome": "ACCEPT"
+    },
+    {
+      "case": "cleanup_margin_exact",
+      "free_bytes_first": 32197762,
+      "free_bytes_second": null,
+      "cleanup_callback_available": true,
+      "statfs_error_injected": false,
+      "statfs_calls": 2,
+      "cleanup_calls": 1,
+      "outcome": "ACCEPT"
+    },
+    {
+      "case": "cleanup_margin_plus_1",
+      "free_bytes_first": 32197763,
+      "free_bytes_second": null,
+      "cleanup_callback_available": true,
+      "statfs_error_injected": false,
+      "statfs_calls": 1,
+      "cleanup_calls": 0,
+      "outcome": "ACCEPT"
+    },
+    {
+      "case": "cleanup_recovers_enough",
+      "free_bytes_first": 26954881,
+      "free_bytes_second": 26954882,
+      "cleanup_callback_available": true,
+      "statfs_error_injected": false,
+      "statfs_calls": 2,
+      "cleanup_calls": 1,
+      "outcome": "ACCEPT"
+    },
+    {
+      "case": "cleanup_still_insufficient",
+      "free_bytes_first": 26954881,
+      "free_bytes_second": 26954881,
+      "cleanup_callback_available": true,
+      "statfs_error_injected": false,
+      "statfs_calls": 2,
+      "cleanup_calls": 1,
+      "outcome": "REJECT"
+    },
+    {
+      "case": "statfs_failure",
+      "free_bytes_first": 0,
+      "free_bytes_second": null,
+      "cleanup_callback_available": false,
+      "statfs_error_injected": true,
+      "statfs_calls": 1,
+      "cleanup_calls": 0,
+      "outcome": "REJECT"
+    }
+  ]
+}

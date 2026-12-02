@@ -1,0 +1,73 @@
+{
+  "scope": "unsigned N65 v4 AP delta; not an OTA or a device integration",
+  "base_v4_sha256": "e3ba9a487c44d8fe49b9919c73693a6c3750f51f8e5647dce01a380edbd6d11c",
+  "base_ap_sha256": "9e5548876c79c43c689745ab0289d1b21b9d087d7aabe993571e9ac8b10e181b",
+  "patched_ap_sha256": "0ca63b252662b9ded1858db07e99d5b338771aa0edadb3000a6d3d26b555b427",
+  "board_ranges": [
+    {
+      "choice": 0,
+      "width": 256,
+      "height": 90,
+      "raw_ap_offset": "0x143a3c",
+      "length": 23040,
+      "indices_sha256_before": "026f3f7af170e0aac7914121b5ec944ed71b6851d1ca60dd7cc604a0633c10b4",
+      "indices_sha256_after": "e0a78f777bb2e37d4792f19ad1ab0ddb271cc52b0edab366c2d5cdf9e9430858"
+    },
+    {
+      "choice": 1,
+      "width": 384,
+      "height": 90,
+      "raw_ap_offset": "0x13af24",
+      "length": 34560,
+      "indices_sha256_before": "b834a604a33dde531b64f25b081271883d7e2a9b87c297bb77728b218c6ab11b",
+      "indices_sha256_after": "8bd0d386ba19fad645e3f19a4312fa512e913ef1ab64eb95b1fdaf7870b9aa54"
+    }
+  ],
+  "boot_and_rounder": {
+    "offset": "0x25ab7c",
+    "size": 270,
+    "sha256": "36d32cf374d544bf38a0ac01616b693a0a536765fd75ce7e418efbfd08c021b7"
+  },
+  "fbdev_initializer": {
+    "offset": "0x55212",
+    "size": 12,
+    "before": "23f0410343f0010384f82c30",
+    "after": "05f205fd00bf00bf00bf00bf",
+    "sha256": "0b361aeda5356dc21194c2ab92dbeaeba30aa9aedf8bbf5b2eef3033abfbd458"
+  },
+  "installer_address": "0x25ac20",
+  "installer_and_callback_size": 78,
+  "boot_render_cases": [
+    {
+      "bits_per_pixel": 16,
+      "stride_pixels": 390,
+      "checked_pixels": 175500
+    },
+    {
+      "bits_per_pixel": 16,
+      "stride_pixels": 398,
+      "checked_pixels": 175500
+    },
+    {
+      "bits_per_pixel": 32,
+      "stride_pixels": 390,
+      "checked_pixels": 175500
+    },
+    {
+      "bits_per_pixel": 32,
+      "stride_pixels": 398,
+      "checked_pixels": 175500
+    }
+  ],
+  "full_redraw_with_firmware_initializer": {
+    "dirty_rectangles_queued": 1,
+    "second_frame_clip": [
+      0,
+      0,
+      389,
+      449
+    ],
+    "second_frame_wrong_pixels": 0
+  },
+  "touch_points_using_the_installed_flags": 6
+}

@@ -1,0 +1,101 @@
+{
+  "scope": "Execute a selected package-supplied BL path starting with OTA state=3, real constant boot configuration, real wrapper parser and real copy/readback/CRC decision code, ending at OTA entry. Virtual file IO and peripheral no-op hooks only.",
+  "limitations": [
+    "BL taken from downloaded package, not read from the current watch",
+    "Boot state preconditions are supplied by emulator; preceding boot paths are not covered",
+    "Flash driver, ROM, secure-world and hardware/peripheral behaviors are not emulated",
+    "Virtual loader acceptance is NOT proof of physical-device flashability or recoverability"
+  ],
+  "results": [
+    {
+      "file": "lchz.watch.n65_v1.6.161_full_9fd4c846.bin",
+      "sha256": "9fd4c84674c968640bb5f95c563f5232a4649ebacbab90597adfd74c9351a9c2",
+      "reached_ota_entry": true,
+      "actual_bl_wrapper_parse_executed": true,
+      "actual_bl_copy_and_crc_decision_executed": true,
+      "bootstrap_size": 447544,
+      "ota_slot_limit_from_binary": 524288,
+      "readback_crc_pass": true,
+      "virtual_flash_magic": "1cec57be",
+      "rest_of_virtual_flash_matches_bootstrap": true,
+      "instructions": 508,
+      "hook_calls": {
+        "log": 12,
+        "peripheral_pre": 1,
+        "open": 4,
+        "read": 12,
+        "seek": 4,
+        "close": 4,
+        "errno": 1,
+        "malloc": 1,
+        "write": 5,
+        "crc_update": 5,
+        "free": 1,
+        "peripheral_post": 1,
+        "peripheral_zero": 1,
+        "peripheral_cache": 1,
+        "peripheral_jump_pre": 1
+      }
+    },
+    {
+      "file": "n65_1.6.161_hangul_v3.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED",
+      "sha256": "772eb1e1bf4c6f06315c477a0a20580895758c88f20f64d2dbd58bbd9e90d523",
+      "reached_ota_entry": true,
+      "actual_bl_wrapper_parse_executed": true,
+      "actual_bl_copy_and_crc_decision_executed": true,
+      "bootstrap_size": 447544,
+      "ota_slot_limit_from_binary": 524288,
+      "readback_crc_pass": true,
+      "virtual_flash_magic": "1cec57be",
+      "rest_of_virtual_flash_matches_bootstrap": true,
+      "instructions": 508,
+      "hook_calls": {
+        "log": 12,
+        "peripheral_pre": 1,
+        "open": 4,
+        "read": 12,
+        "seek": 4,
+        "close": 4,
+        "errno": 1,
+        "malloc": 1,
+        "write": 5,
+        "crc_update": 5,
+        "free": 1,
+        "peripheral_post": 1,
+        "peripheral_zero": 1,
+        "peripheral_cache": 1,
+        "peripheral_jump_pre": 1
+      }
+    },
+    {
+      "file": "n65_1.6.161_hangul_v4_compact.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED",
+      "sha256": "e3ba9a487c44d8fe49b9919c73693a6c3750f51f8e5647dce01a380edbd6d11c",
+      "reached_ota_entry": true,
+      "actual_bl_wrapper_parse_executed": true,
+      "actual_bl_copy_and_crc_decision_executed": true,
+      "bootstrap_size": 447544,
+      "ota_slot_limit_from_binary": 524288,
+      "readback_crc_pass": true,
+      "virtual_flash_magic": "1cec57be",
+      "rest_of_virtual_flash_matches_bootstrap": true,
+      "instructions": 508,
+      "hook_calls": {
+        "log": 12,
+        "peripheral_pre": 1,
+        "open": 4,
+        "read": 12,
+        "seek": 4,
+        "close": 4,
+        "errno": 1,
+        "malloc": 1,
+        "write": 5,
+        "crc_update": 5,
+        "free": 1,
+        "peripheral_post": 1,
+        "peripheral_zero": 1,
+        "peripheral_cache": 1,
+        "peripheral_jump_pre": 1
+      }
+    }
+  ]
+}

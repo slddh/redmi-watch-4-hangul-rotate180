@@ -1,0 +1,56 @@
+{
+  "scope": "Offline fault injection into package-supplied BL selected OTA state=3 path. Only virtual files and memory are accessed.",
+  "source_v4_sha256": "e3ba9a487c44d8fe49b9919c73693a6c3750f51f8e5647dce01a380edbd6d11c",
+  "results": [
+    {
+      "case": "v4_control.virtual-only",
+      "reached_ota_entry": true,
+      "stop_reason": "jump_to_ota_entry",
+      "virtual_flash_write_calls": 5,
+      "virtual_flash_bytes_changed": 441165,
+      "readback_crc_pass": true,
+      "crc_error_logged": false,
+      "copy_read_error_logged": false,
+      "instructions": 508
+    },
+    {
+      "case": "bad_outer_magic.virtual-only",
+      "reached_ota_entry": false,
+      "stop_reason": "loader_error_path",
+      "virtual_flash_write_calls": 0,
+      "virtual_flash_bytes_changed": 0,
+      "readback_crc_pass": false,
+      "crc_error_logged": false,
+      "copy_read_error_logged": false,
+      "instructions": 63
+    },
+    {
+      "case": "corrupt_bootstrap_crc.virtual-only",
+      "reached_ota_entry": false,
+      "stop_reason": "loader_error_path",
+      "virtual_flash_write_calls": 5,
+      "virtual_flash_bytes_changed": 441165,
+      "readback_crc_pass": false,
+      "crc_error_logged": true,
+      "copy_read_error_logged": false,
+      "instructions": 487
+    },
+    {
+      "case": "truncated_bootstrap.virtual-only",
+      "reached_ota_entry": false,
+      "stop_reason": "loader_error_path",
+      "virtual_flash_write_calls": 0,
+      "virtual_flash_bytes_changed": 0,
+      "readback_crc_pass": false,
+      "crc_error_logged": false,
+      "copy_read_error_logged": false,
+      "instructions": 79
+    }
+  ],
+  "limitations": [
+    "BL is from package, not read from watch",
+    "Stop at first loader error branch; later recovery paths are not executed",
+    "Does not simulate power loss, hardware flash errors, NAND behavior, secure boot or full update",
+    "No physical device query or write was issued"
+  ]
+}

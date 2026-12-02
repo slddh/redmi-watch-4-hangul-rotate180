@@ -1,0 +1,139 @@
+002c1c7c push.w     {r4, r5, r6, r7, r8, lr}
+002c1c80 add        r7, sp, #0
+002c1c82 mov        r5, r0
+002c1c84 bl         #0x2c1b08
+002c1c88 cbz        r0, #0x2c1cbe
+002c1c8a mov        r1, r5
+002c1c8c mov        r4, r0
+002c1c8e bl         #0x2c514c
+002c1c92 mov        r8, r0
+002c1c94 cbnz       r0, #0x2c1cb6
+002c1c96 ldr        r6, [r5]
+002c1c98 ldr        r4, [pc, #0x2c] ; literal[2c1cc8]=3c08a1f8
+002c1c9a ldr        r1, [pc, #0x30] ; literal[2c1ccc]=3c09234c
+002c1c9c mov        r0, r6
+002c1c9e bl         #0x2c4f2c
+002c1ca2 ldr        r1, [r4, #4]!
+002c1ca6 cmp        r1, #0
+002c1ca8 bne        #0x2c1c9c
+002c1caa ldr        r0, [r5]
+002c1cac bl         #0x2c1b68
+002c1cb0 mov        r0, r8
+002c1cb2 pop.w      {r4, r5, r6, r7, r8, pc}
+002c1cb6 mov        r0, r4
+002c1cb8 bl         #0x2c1b44
+002c1cbc b          #0x2c1caa
+002c1cbe mov.w      r8, #7
+002c1cc2 mov        r0, r8
+002c1cc4 pop.w      {r4, r5, r6, r7, r8, pc}
+002c1cc8 adr        r1, #0x3e0
+002c1cca subs       r4, #8
+002c1ccc movs       r3, #0x4c
+002c1cce subs       r4, #9
+002c1cd0 cbz        r0, #0x2c1ce6
+002c1cd2 push       {r3, r4, r7, lr}
+002c1cd4 ldr        r4, [r0]
+002c1cd6 add        r7, sp, #0
+002c1cd8 bl         #0x2c5194
+002c1cdc mov        r0, r4
+002c1cde bl         #0x2c1b44
+002c1ce2 movs       r0, #0
+002c1ce4 pop        {r3, r4, r7, pc}
+002c1ce6 movs       r0, #0x21
+002c1ce8 bx         lr
+002c1cea nop        
+002c1cec push       {r7}
+002c1cee ldr        r2, [r0]
+002c1cf0 add        r7, sp, #0
+002c1cf2 ldrb       r3, [r2]
+002c1cf4 cbz        r3, #0x2c1d0e
+002c1cf6 movs       r0, #0
+002c1cf8 rsb        r0, r0, r0, lsl #5
+002c1cfc add        r0, r3
+002c1cfe ldrb       r3, [r2, #1]!
+002c1d02 cmp        r3, #0
+002c1d04 bne        #0x2c1cf8
+002c1d06 mov        sp, r7
+002c1d08 ldr        r7, [sp], #4
+002c1d0c bx         lr
+002c1d0e mov        r0, r3
+002c1d10 mov        sp, r7
+002c1d12 ldr        r7, [sp], #4
+002c1d16 bx         lr
+002c1d18 push       {r7}
+002c1d1a ldr        r0, [r0]
+002c1d1c add        r7, sp, #0
+002c1d1e uxtb       r3, r0
+002c1d20 rsb        r2, r3, r3, lsl #5
+002c1d24 ubfx       r3, r0, #8, #8
+002c1d28 add        r3, r2
+002c1d2a rsb        r2, r3, r3, lsl #5
+002c1d2e ubfx       r3, r0, #0x10, #8
+002c1d32 add        r3, r2
+002c1d34 rsb        r3, r3, r3, lsl #5
+002c1d38 add.w      r0, r3, r0, lsr #24
+002c1d3c mov        sp, r7
+002c1d3e ldr        r7, [sp], #4
+002c1d42 bx         lr
+002c1d44 push       {r7}
+002c1d46 ldr        r3, [r1]
+002c1d48 ldr        r0, [r0]
+002c1d4a add        r7, sp, #0
+002c1d4c subs       r0, r0, r3
+002c1d4e clz        r0, r0
+002c1d52 lsrs       r0, r0, #5
+002c1d54 mov        sp, r7
+002c1d56 ldr        r7, [sp], #4
+002c1d5a bx         lr
+002c1d5c push       {r3, r4, r7, lr}
+002c1d5e ldr        r1, [r0]
+002c1d60 mov        r4, r0
+002c1d62 add        r7, sp, #0
+002c1d64 cbz        r1, #0x2c1d6c
+002c1d66 ldr        r0, [r0, #0x1c]
+002c1d68 ldr        r3, [r0, #8]
+002c1d6a blx        r3
+002c1d6c movs       r3, #0
+002c1d6e strd       r3, r3, [r4]
+002c1d72 str        r3, [r4, #0x18]
+002c1d74 pop        {r3, r4, r7, pc}
+002c1d76 nop        
+002c1d78 push       {r7, lr}
+002c1d7a ldr        r2, [r1, #8]
+002c1d7c ldrsh.w    r3, [r0, #0x46]
+002c1d80 add        r7, sp, #0
+002c1d82 smull      ip, lr, r2, r3
+002c1d86 asr.w      r3, lr, #0x1f
+002c1d8a add.w      r3, r3, #0x8000
+002c1d8e adds.w     ip, ip, r3
+002c1d92 adc        lr, lr, #0
+002c1d96 lsr.w      r3, ip, #0x10
+002c1d9a orr.w      r3, r3, lr, lsl #16
+002c1d9e adds       r3, #0x3f
+002c1da0 bic        r3, r3, #0x3f
+002c1da4 str        r3, [r1, #0xc]
+002c1da6 ldrsh.w    r3, [r0, #0x48]
+002c1daa smull      ip, lr, r2, r3
+002c1dae asr.w      r3, lr, #0x1f
+002c1db2 add.w      r3, r3, #0x8000
+002c1db6 adds.w     ip, ip, r3
+002c1dba adc        lr, lr, #0
+002c1dbe lsr.w      r3, ip, #0x10
+002c1dc2 orr.w      r3, r3, lr, lsl #16
+002c1dc6 bic        r3, r3, #0x3f
+002c1dca str        r3, [r1, #0x10]
+002c1dcc ldrsh.w    r3, [r0, #0x4a]
+002c1dd0 smull      ip, lr, r2, r3
+002c1dd4 asr.w      r3, lr, #0x1f
+002c1dd8 add.w      r3, r3, #0x8000
+002c1ddc adds.w     ip, ip, r3
+002c1de0 adc        lr, lr, #0
+002c1de4 lsr.w      r3, ip, #0x10
+002c1de8 orr.w      r3, r3, lr, lsl #16
+002c1dec adds       r3, #0x20
+002c1dee bic        r3, r3, #0x3f
+002c1df2 str        r3, [r1, #0x14]
+002c1df4 ldrsh.w    r3, [r0, #0x4c]
+002c1df8 ldr        r2, [r1, #4]
+002c1dfa smull      r0, ip, r2, r3
+002c1dfe .byte      0x4f, 0xea

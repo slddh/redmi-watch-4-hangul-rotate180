@@ -1,0 +1,46 @@
+{
+  "emoji-list": [
+    {
+      "font-name": "Emoji_Local",
+      "path": "/resource/system/emoji/",
+      "ext": ".bin",
+      "match-size": {
+        "min": 30,
+        "max": 40
+      },
+      "unicode-range": {
+        "begin": 40960,
+        "end": 41060
+      }
+    }
+  ],
+  "font-family": [
+    {
+      "font-name": "MiSansW_Demibold",
+      "fallback": [
+        "MiSansW_Regular",
+        "Emoji_Local"
+      ]
+    },
+    {
+      "font-name": "MiSansW_Semibold",
+      "fallback": [
+        "MiSansW_Regular",
+        "Emoji_Local"
+      ]
+    },
+    {
+      "font-name": "MiSansW_Medium",
+      "fallback": [
+        "MiSansW_Regular",
+        "Emoji_Local"
+      ]
+    },
+    {
+      "font-name": "MiSansW_Regular",
+      "fallback": [
+        "Emoji_Local"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+from pathlib import Path
+p=Path('work/emulate_ota_verify.py');s=p.read_text(encoding='utf-8-sig');s=s.replace("OUT/'n65_1.6.161_hangul_v3.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED']", "OUT/'n65_1.6.161_hangul_v3.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED',OUT/'n65_1.6.161_hangul_v4_compact.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED']");s=s.replace('==[1,0,1]','==[1,0,1,1]');p.write_text(s,encoding='utf8')
+p=Path('work/emulate_bl_loader.py');s=p.read_text(encoding='utf-8-sig');s=s.replace("OUT/'n65_1.6.161_hangul_v3.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED']", "OUT/'n65_1.6.161_hangul_v3.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED',OUT/'n65_1.6.161_hangul_v4_compact.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED']");p.write_text(s,encoding='utf8')

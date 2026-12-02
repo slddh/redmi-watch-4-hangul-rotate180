@@ -1,0 +1,119 @@
+{
+  "scope": "独立汇编编译重建完整镜像、二次解包校验、原厂 RSA 验签及设备恢复能力审计",
+  "artifact_status": "未签名、仅供离线验证、不可刷写",
+  "rebuilt_artifact": {
+    "path": "C:\\Users\\HU\\Documents\\Codex\\2026-10-20\\referenced-chatgpt-conversation-this-is-an-3\\outputs\\独立核验_20261127\\artifacts\\n65_1.6.161_hangul_rotate180_refresh_fix_rebuilt.bin.UNSIGNED_DO_NOT_FLASH",
+    "size_bytes": 53047840,
+    "sha256": "3628a9592664a5d9115c8e2ad0c2ad7427312c80c91d9d35fb0bbf7b384f0c1d",
+    "matches_historical_unsigned_fix_byte_for_byte": true,
+    "historical_unsigned_fix_sha256": "3628a9592664a5d9115c8e2ad0c2ad7427312c80c91d9d35fb0bbf7b384f0c1d"
+  },
+  "ap_rebuild_details": {
+    "board_logos": [
+      {
+        "offset": "0x143a3c",
+        "size": 23040,
+        "shape": [
+          256,
+          90
+        ]
+      },
+      {
+        "offset": "0x13af24",
+        "size": 34560,
+        "shape": [
+          384,
+          90
+        ]
+      }
+    ],
+    "startup_draw_offset": "0x25ab7c",
+    "startup_draw_bytes": 270,
+    "wrapper_offset": "0x25ac20",
+    "wrapper_bytes": 104,
+    "fbdev_init_offset": "0x55212",
+    "fbdev_flush_entry_offset": "0x54ef4",
+    "rebuilt_ap_sha256": "fb3f93bfe608e3637dcfcd7365447e050b6f8d3be2d226cfd1db9593bc5a3088"
+  },
+  "secondary_unpack_verification": {
+    "entries_verified": 397,
+    "unchanged_compressed_resources": 395,
+    "unchanged_unpacked_resources": 395,
+    "changed_resources": [
+      "/data/ota/app/vela_ap.bin",
+      "/system/font/MiSansW_Regular.ttf"
+    ],
+    "unpacked_ap_sha256": "fb3f93bfe608e3637dcfcd7365447e050b6f8d3be2d226cfd1db9593bc5a3088",
+    "unpacked_font_sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882",
+    "updater_byte_identical_to_stock": true,
+    "all_crc_and_totals_valid": true,
+    "free_space_field_bytes": 26954882
+  },
+  "signature_verification": {
+    "signature_slot_empty": true,
+    "stock_rsa2048_pkcs1_v15_sha256_valid": false,
+    "authorized_signing_available": false,
+    "can_flash_safely": false,
+    "blocking_reasons": [
+      "缺少小米官方 RSA-2048 私钥或厂商授权签名通道，原厂验签拒绝未签名/本地密钥包",
+      "缺少在无法开机或蓝牙失联时的可信官方恢复/救砖手段",
+      "屏幕 180° 刷新时序、实际 FPS/功耗、AOD/关机充电/低电/恢复界面与物理触控均尚未在真机实测"
+    ]
+  },
+  "recovery_and_rollback_audit": {
+    "updater_ota_log_patterns": [
+      "[%d] ota_upgrade start 0x%x\n",
+      "[%d] ota_upgrade_rollback failed type:%d\n",
+      "[%d] ota_upgrade_rollback start 0x%x\n",
+      "[%d] ota_upgrade_target failed(%ld) retry(%d)\n",
+      "[%d] ota_upgrade_target start type:%d\n",
+      "[%d] ota_upgrade_target(%d) cb is null(0x%lx, 0x%lx)\n"
+    ],
+    "factory_at_ota_handler_0x146df0": {
+      "disassembly": [
+        "0x146df0: push {r7, lr}",
+        "0x146df2: sub sp, #8",
+        "0x146df4: ldr r3, [pc, #0x34]",
+        "0x146df6: add r7, sp, #0",
+        "0x146df8: ldr r0, [pc, #0x34]",
+        "0x146dfa: ldr r3, [r3]",
+        "0x146dfc: str r3, [r7, #4]",
+        "0x146dfe: mov.w r3, #0",
+        "0x146e02: bl #0xc24553c",
+        "0x146e06: ldr r0, [pc, #0x2c]",
+        "0x146e08: bl #0xc22a6fc",
+        "0x146e0c: ldr r0, [pc, #0x28]",
+        "0x146e0e: bl #0xc24553c",
+        "0x146e12: ldr r3, [pc, #0x18]",
+        "0x146e14: ldr r2, [r3]",
+        "0x146e16: ldr r3, [r7, #4]",
+        "0x146e18: eors r2, r3",
+        "0x146e1a: mov.w r3, #0",
+        "0x146e1e: beq #0xc246e24"
+      ],
+      "conclusion": "仅输出日志并执行 shell 'reboot 1'，自身不实现固件上传或整机救砖恢复。"
+    },
+    "bootloader_vela_bl": {
+      "size_bytes": 418464,
+      "sha256": "286b02362fd5b7c4a6366d9565f02d10764b1d07c7dc7ff14b4eef221caf31cd",
+      "findings": "仅见内部串口/DMA/校验打印，未发现可面向普通用户的无认证 USB/按键离线救砖协议。"
+    },
+    "oronbox_upload_semantics": {
+      "source_file": "C:\\Users\\HU\\Documents\\Codex\\2026-10-20\\referenced-chatgpt-conversation-this-is-an-3\\work\\query_source\\lib__src__device__xiaomi__components__install_system.dart",
+      "uses_bluetooth_spp_only": true,
+      "sends_prepare_ota_force_true": true,
+      "allows_missing_result_after_30s_timeout": true,
+      "meaning": "依赖手表正常开机并连上蓝牙 SPP；且发送完成后若等待 30 秒无回包会直接正常返回，不能单独作为升级成功或设备可启动的证明。"
+    },
+    "resource_failure_rollback_evidence": {
+      "source_record": "C:\\Users\\HU\\Documents\\Codex\\2026-10-20\\referenced-chatgpt-conversation-this-is-an-3\\outputs\\韩文离线候选\\资源失败与组件回滚控制流程验证.json",
+      "injected_failure_step_sequence": [
+        5,
+        4,
+        8
+      ],
+      "finding": "外层控制函数 (0x67cb8) 在资源解压阶段失败后会发出 6 组固件组件回滚请求并清理 /data 临时包，但不会还原已被替换/删除的 /system/font/MiSansW_Regular.ttf，且外层控制函数在成功与失败分支均返回 1。"
+    },
+    "overall_recovery_conclusion": "未确立可信恢复途径：原厂 BIN 文件只是离线静态恢复素材，不能单独证明设备在无法开机或蓝牙失联时可恢复；用户无备用机，也无官方线刷/售后恢复工具可用于本机兜底。"
+  }
+}

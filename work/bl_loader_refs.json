@@ -1,0 +1,30 @@
+{
+  "data_base": 1006585416,
+  "refs": [
+    {
+      "string_offset": 111705,
+      "pointer_offset": 391572,
+      "text": "[%d] ota bin head error(0x%lx)\n"
+    },
+    {
+      "string_offset": 111737,
+      "pointer_offset": 391576,
+      "text": "[%d] ota bin crc read error(%d)\n"
+    },
+    {
+      "string_offset": 111770,
+      "pointer_offset": 391580,
+      "text": "[%d] ota bin offset:%ld size:%ld\n"
+    },
+    {
+      "string_offset": 68052,
+      "pointer_offset": 112680,
+      "text": "/data/ota/b621_ota.bin"
+    },
+    {
+      "string_offset": 67702,
+      "pointer_offset": 233152,
+      "text": "crc error: 0x%lx != 0x%lx\n"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "Execute real factory image handler reached by its AT OTA command table entry, with logging and shell primitive hooks. No physical device or host shell command executed.",
+  "factory_image_sha256": "e5cffeb43aaded2d225feac81f8838b803b1e09b141169daa839c699b5746320",
+  "handler_raw_offset": "0x146df0",
+  "command_table_entry_raw_offset": "0x5e190",
+  "handler_return": 1,
+  "log_formats": [
+    "^OTA: start\r\n",
+    "OK\r\n"
+  ],
+  "virtual_shell_requests": [
+    "reboot 1"
+  ],
+  "instructions": 26,
+  "conclusion": "This handler requests a reboot command; it does not implement firmware upload or a complete restore procedure.",
+  "limitations": [
+    "Shell reboot behavior is not executed; boot mode meaning and hardware transition not established by this test",
+    "Factory transport availability and package upload path not verified",
+    "An OK log and callback return are not evidence of recovery completion"
+  ]
+}

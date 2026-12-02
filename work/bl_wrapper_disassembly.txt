@@ -1,0 +1,343 @@
+0005f674 .byte     0xe5, 0xfa
+0005f676 bl        #0x2fb78
+0005f67a movs      r3, #1
+0005f67c strb      r3, [r4]
+0005f67e pop       {r4, pc}
+0005f680 ldrh      r1, [r2, #0x2a]
+0005f682 movs      r0, #0
+0005f684 str       r2, [sp, #0xb4]
+0005f686 lsrs      r5, r0, #0x10
+0005f688 push      {r4, lr}
+0005f68a movs      r1, #1
+0005f68c movs      r0, #0
+0005f68e bl        #0x5fa80
+0005f692 movs      r0, #0
+0005f694 bl        #0x5fbd8
+0005f698 cmp.w     r0, #0x800000
+0005f69c mov       r4, r0
+0005f69e bhs       #0x5f6dc
+0005f6a0 ldr       r1, [pc, #0x58]
+0005f6a2 movw      r0, #0x4041
+0005f6a6 bl        #0x593b8
+0005f6aa mov       r3, r4
+0005f6ac mov.w     r2, #0x800000
+0005f6b0 ldr       r1, [pc, #0x4c]
+0005f6b2 movw      r0, #0x4042
+0005f6b6 bl        #0x593b8
+0005f6ba mov       r2, r4
+0005f6bc ldr       r1, [pc, #0x44]
+0005f6be movw      r0, #0x4041
+0005f6c2 bl        #0x593b8
+0005f6c6 ldr       r1, [pc, #0x40]
+0005f6c8 movs      r0, #1
+0005f6ca bl        #0x593b8
+0005f6ce movs      r3, #0
+0005f6d0 mov.w     r1, #0x162
+0005f6d4 ldr       r2, [pc, #0x34]
+0005f6d6 ldr       r0, [pc, #0x38]
+0005f6d8 bl        #0x1d808
+0005f6dc bl        #0xef8
+0005f6e0 bl        #0x5afa0
+0005f6e4 bl        #0x5fa78
+0005f6e8 bl        #0x5a7bc
+0005f6ec bl        #0x5aa3c
+0005f6f0 bl        #0x5a940
+0005f6f4 pop.w     {r4, lr}
+0005f6f8 b.w       #0x35930
+0005f6fc orrs      ip, ip, #0x20000
+0005f700 eor       ip, r3, #0x20000
+0005f704 .byte     0xcb, 0xf4
+0005f706 subs      r4, #0
+0005f708 ldrsb     r3, [r7, r1]
+0005f70a subs      r4, #0
+0005f70c ldrsb     r7, [r1, r6]
+0005f70e subs      r4, #0
+0005f710 .byte     0x3a, 0xf5
+0005f712 subs      r4, #0
+0005f714 push      {r3, lr}
+0005f716 bl        #0x591dc
+0005f71a ldr       r3, [pc, #0x14]
+0005f71c str       r0, [r3]
+0005f71e bl        #0x5fac0
+0005f722 bl        #0x5f688
+0005f726 movs      r2, #1
+0005f728 ldr       r3, [pc, #8]
+0005f72a strb      r2, [r3]
+0005f72c pop       {r3, pc}
+0005f72e nop       
+0005f730 bpl       #0x5f6bc
+0005f732 subs      r4, #1
+0005f734 ldrh      r0, [r2, #0x2a]
+0005f736 movs      r0, #0
+0005f738 push      {r0, r1, r2, r3, r4, lr}
+0005f73a ldr       r3, [pc, #0xac]
+0005f73c ldr       r4, [pc, #0xac]
+0005f73e ldr       r3, [r3]
+0005f740 str       r3, [sp, #0xc]
+0005f742 mov.w     r3, #0
+0005f746 bl        #0x5f658
+0005f74a bl        #0x5f714
+0005f74e ldr       r1, [pc, #0xa0]
+0005f750 mov       r0, r1
+0005f752 bl        #0x5e29c
+0005f756 movs      r1, #7
+0005f758 movs      r0, #0
+0005f75a bl        #0x5fb60
+0005f75e movs      r1, #0
+0005f760 movs      r0, #5
+0005f762 bl        #0x5faf8
+0005f766 ldr       r1, [pc, #0x8c]
+0005f768 mov       r2, r0
+0005f76a movs      r0, #0x41
+0005f76c bl        #0x593b8
+0005f770 movs      r1, #0xf
+0005f772 ldr       r0, [r4]
+0005f774 bl        #0x59236
+0005f778 mov.w     r2, #-1
+0005f77c movs      r1, #0
+0005f77e mov       r0, sp
+0005f780 bl        #0x59270
+0005f784 ldrd      r2, r3, [sp]
+0005f788 cmp       r2, #8
+0005f78a bne       #0x5f798
+0005f78c lsls      r2, r3, #0x1d
+0005f78e bmi       #0x5f798
+0005f790 lsls      r3, r3, #0x1c
+0005f792 bpl       #0x5f770
+0005f794 movs      r4, #2
+0005f796 b         #0x5f79a
+0005f798 movs      r4, #1
+0005f79a mov       r2, r4
+0005f79c movw      r0, #0x4c1
+0005f7a0 ldr       r1, [pc, #0x54]
+0005f7a2 bl        #0x593b8
+0005f7a6 cmp       r4, #1
+0005f7a8 bne       #0x5f7d2
+0005f7aa ldr       r1, [pc, #0x50]
+0005f7ac movw      r0, #0x4c1
+0005f7b0 bl        #0x593b8
+0005f7b4 mov.w     r0, #0x10000
+0005f7b8 bl        #0x5bef8
+0005f7bc bl        #0x5fc50
+0005f7c0 ldr       r3, [pc, #0x24]
+0005f7c2 ldr       r2, [r3]
+0005f7c4 ldr       r3, [sp, #0xc]
+0005f7c6 eors      r2, r3
+0005f7c8 mov.w     r3, #0
+0005f7cc beq       #0x5f7e2
+0005f7ce bl        #0x5fcb0
+0005f7d2 ldr       r1, [pc, #0x2c]
+0005f7d4 movw      r0, #0x4c1
+0005f7d8 bl        #0x593b8
+0005f7dc bl        #0x5fca0
+0005f7e0 b         #0x5f7c0
+0005f7e2 movs      r0, #0
+0005f7e4 add       sp, #0x10
+0005f7e6 pop       {r4, pc}
+0005f7e8 ldrb      r0, [r7, #2]
+0005f7ea movs      r0, #0
+0005f7ec bpl       #0x5f778
+0005f7ee subs      r4, #1
+0005f7f0 str       r3, [sp, #0x380]
+0005f7f2 movs      r4, r0
+0005f7f4 adc       ip, lr, #0x20000
+0005f7f8 .byte     0x22, 0xf5
+0005f7fa subs      r4, #0
+0005f7fc .byte     0x30, 0xf5
+0005f7fe subs      r4, #0
+0005f800 ldr       r5, [pc, #0x10]
+0005f802 subs      r4, #0
+0005f804 push      {r0, r1, r2, r3, r4, r5, r6, lr}
+0005f806 movs      r2, #0
+0005f808 movs      r3, #0
+0005f80a strd      r2, r3, [sp]
+0005f80e movs      r2, #0
+0005f810 mov.w     r3, #0x40000000
+0005f814 strd      r2, r3, [sp, #8]
+0005f818 movs      r2, #0
+0005f81a ldr       r3, [pc, #0x58]
+0005f81c strd      r2, r3, [sp, #0x10]
+0005f820 ldrd      r0, r1, [sp, #8]
+0005f824 ldrd      r2, r3, [sp, #0x10]
+0005f828 bl        #0x56d98
+0005f82c strd      r0, r1, [sp]
+0005f830 ldrd      r2, r3, [sp]
+0005f834 bl        #0x5bec8
+0005f838 lsls      r3, r0, #9
+0005f83a ittt      mi
+0005f83c movmi     r2, #1
+0005f83e ldrmi     r3, [pc, #0x38]
+0005f840 strmi     r2, [r3]
+0005f842 bl        #0x5fae8
+0005f846 bl        #0x5f9d0
+0005f84a bl        #0x5fa58
+0005f84e movs      r0, #3
+0005f850 bl        #0x5fc20
+0005f854 movs      r0, #6
+0005f856 bl        #0x5fd40
+0005f85a bl        #0x5fa20
+0005f85e cmp       r0, #1
+0005f860 bhi       #0x5f868
+0005f862 movs      r0, #0
+0005f864 bl        #0x5e3b0
+0005f868 bl        #0x5fca8
+0005f86c bl        #0x593b4
+0005f870 bl        #0x1cc44
+0005f874 movs      r0, r0
+0005f876 ands      r0, r1
+0005f878 ldrh      r0, [r3, #0xe]
+0005f87a movs      r0, #0
+0005f87c movs      r1, #0
+0005f87e ldr       r0, [pc, #4]
+0005f880 b.w       #0x59130
+0005f884 .byte     0xa8, 0xff
+0005f886 subs      r4, #0
+0005f888 push      {r3, lr}
+0005f88a mov       r2, r0
+0005f88c ldr       r1, [pc, #0x10]
+0005f88e movw      r0, #0x4c1
+0005f892 bl        #0x593b8
+0005f896 bl        #0x5fc50
+0005f89a movs      r0, #0
+0005f89c pop       {r3, pc}
+0005f89e nop       
+0005f8a0 sbc       ip, r2, #0x20000
+0005f8a4 push      {r3, lr}
+0005f8a6 movs      r0, #0
+0005f8a8 bl        #0x5fad8
+0005f8ac pop.w     {r3, lr}
+0005f8b0 movs      r1, #3
+0005f8b2 movs      r0, #0
+0005f8b4 b.w       #0x5fb60
+0005f8b8 push.w    {r4, r5, r6, r7, r8, lr}
+0005f8bc mov       r8, r0
+0005f8be mov       r6, r2
+0005f8c0 mov       r4, r3
+0005f8c2 mov       r7, r1
+0005f8c4 sub       sp, #0x68
+0005f8c6 cbz       r1, #0x5f8ea
+0005f8c8 cbz       r2, #0x5f8ea
+0005f8ca cmp       r3, #0
+0005f8cc beq       #0x5f984
+0005f8ce movs      r1, #1
+0005f8d0 bl        #0x3f2f0
+0005f8d4 subs      r5, r0, #0
+0005f8d6 bge       #0x5f8f2
+0005f8d8 bl        #0x2c730
+0005f8dc str       r5, [sp]
+0005f8de ldr       r2, [r0]
+0005f8e0 mov       r3, r8
+0005f8e2 movs      r0, #4
+0005f8e4 ldr       r1, [pc, #0xa0]
+0005f8e6 bl        #0x30858
+0005f8ea movs      r0, #0
+0005f8ec add       sp, #0x68
+0005f8ee pop.w     {r4, r5, r6, r7, r8, pc}
+0005f8f2 movs      r2, #0x5c
+0005f8f4 add       r1, sp, #0xc
+0005f8f6 bl        #0x3f468
+0005f8fa cmp       r0, #0x5c
+0005f8fc mov       r8, r0
+0005f8fe beq       #0x5f918
+0005f900 bl        #0x2c730
+0005f904 mov       r3, r8
+0005f906 ldr       r2, [r0]
+0005f908 ldr       r1, [pc, #0x80]
+0005f90a movs      r0, #4
+0005f90c bl        #0x30858
+0005f910 mov       r0, r5
+0005f912 bl        #0x3e280
+0005f916 b         #0x5f8ea
+0005f918 ldr       r3, [pc, #0x74]
+0005f91a ldr       r2, [sp, #0xc]
+0005f91c cmp       r2, r3
+0005f91e beq       #0x5f92c
+0005f920 bl        #0x2c730
+0005f924 ldr       r3, [sp, #0xc]
+0005f926 ldr       r2, [r0]
+0005f928 ldr       r1, [pc, #0x68]
+0005f92a b         #0x5f90a
+0005f92c mov.w     r8, #0
+0005f930 ldrd      r2, r3, [sp, #0x58]
+0005f934 mov       r0, r5
+0005f936 add       r2, r3
+0005f938 str.w     r8, [sp]
+0005f93c mov       r3, r8
+0005f93e bl        #0x3ef10
+0005f942 mov       r1, r4
+0005f944 movs      r2, #4
+0005f946 mov       r0, r5
+0005f948 bl        #0x3f468
+0005f94c cmp       r0, #4
+0005f94e mov       r4, r0
+0005f950 beq       #0x5f95e
+0005f952 bl        #0x2c730
+0005f956 mov       r3, r4
+0005f958 ldr       r2, [r0]
+0005f95a ldr       r1, [pc, #0x3c]
+0005f95c b         #0x5f90a
+0005f95e mov       r0, r5
+0005f960 bl        #0x3e280
+0005f964 bl        #0x2c730
+0005f968 ldr       r3, [sp, #0x5c]
+0005f96a ldr       r1, [pc, #0x30]
+0005f96c str       r3, [sp]
+0005f96e ldr       r2, [r0]
+0005f970 ldr       r3, [sp, #0x58]
+0005f972 mov       r0, r4
+0005f974 bl        #0x30858
+0005f978 ldr       r3, [sp, #0x58]
+0005f97a movs      r0, #1
+0005f97c str       r3, [r7]
+0005f97e ldr       r3, [sp, #0x5c]
+0005f980 str       r3, [r6]
+0005f982 b         #0x5f8ec
+0005f984 mov       r0, r3
+0005f986 b         #0x5f8ec
+0005f988 sub.w     ip, r8, #0x20000
+0005f98c .byte     0x84, 0xfa
+0005f98e subs      r4, #0
+0005f990 ldrh      r0, [r4, r1]
+0005f992 ldrb      r2, [r3, #0x19]
+0005f994 .byte     0xa1, 0xfa
+0005f996 subs      r4, #0
+0005f998 .byte     0xc1, 0xfa
+0005f99a subs      r4, #0
+0005f99c .byte     0xe2, 0xfa
+0005f99e subs      r4, #0
+0005f9a0 ldr.w     pc, [pc, #-0x0]
+0005f9a4 str       r5, [r7, #0x38]
+0005f9a6 movs      r0, r4
+0005f9a8 ldr.w     pc, [pc, #-0x0]
+0005f9ac lsrs      r1, r6, #0x13
+0005f9ae movs      r0, r4
+0005f9b0 ldr.w     pc, [pc, #-0x0]
+0005f9b4 ldr       r3, [r3, #0x38]
+0005f9b6 movs      r0, r4
+0005f9b8 ldr.w     pc, [pc, #-0x0]
+0005f9bc lsrs      r1, r5, #0x15
+0005f9be movs      r0, r4
+0005f9c0 ldr.w     pc, [pc, #-0x0]
+0005f9c4 adds      r2, #0xe9
+0005f9c6 movs      r0, r4
+0005f9c8 ldr.w     pc, [pc, #-0x0]
+0005f9cc lsrs      r5, r1, #0x13
+0005f9ce movs      r0, r4
+0005f9d0 ldr.w     pc, [pc, #-0x0]
+0005f9d4 cmp       r3, #0xa5
+0005f9d6 movs      r0, r4
+0005f9d8 ldr.w     pc, [pc, #-0x0]
+0005f9dc lsrs      r5, r2, #0x1b
+0005f9de movs      r0, r4
+0005f9e0 ldr.w     pc, [pc, #-0x0]
+0005f9e4 adds      r2, #0x91
+0005f9e6 movs      r0, r4
+0005f9e8 ldr.w     pc, [pc, #-0x0]
+0005f9ec ldrsb     r5, [r5, r4]
+0005f9ee movs      r0, r4
+0005f9f0 ldr.w     pc, [pc, #-0x0]
+0005f9f4 lsrs      r1, r3, #0x16
+0005f9f6 movs      r0, r4
+0005f9f8 ldr.w     pc, [pc, #-0x0]
+0005f9fc lsrs      r1, r2, #0x17
+0005f9fe movs      r0, r4

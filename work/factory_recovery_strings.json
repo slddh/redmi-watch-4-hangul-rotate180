@@ -1,0 +1,1374 @@
+[
+  {
+    "offset": 40415,
+    "text": "hal_norflash_read"
+  },
+  {
+    "offset": 40475,
+    "text": "hal_norflash_write_resume"
+  },
+  {
+    "offset": 40501,
+    "text": "hal_norflash_write_suspend"
+  },
+  {
+    "offset": 53292,
+    "text": "%s: %d, hal_norflash_write_suspend failed,result = %d"
+  },
+  {
+    "offset": 288690,
+    "text": "DOMAIN%d           WAKE         SLEEP         TOTAL"
+  },
+  {
+    "offset": 289432,
+    "text": "    %s buffer, total %d, pending %d"
+  },
+  {
+    "offset": 291918,
+    "text": "service_factory_read_sensorCaldata_light error"
+  },
+  {
+    "offset": 293927,
+    "text": "[crown] service_factory_read_sensorCaldata_crown is 0"
+  },
+  {
+    "offset": 294337,
+    "text": "[crown]Calibrate failed, please test if for the second time,g_totaldata:%d"
+  },
+  {
+    "offset": 294462,
+    "text": "[crown]Register write 0x09 failed.g_totaldata:%d"
+  },
+  {
+    "offset": 294553,
+    "text": "[crown]Register write 0x0D failed.g_totaldata:%d"
+  },
+  {
+    "offset": 294740,
+    "text": "[crown]service_factory_write_sensorCaldata_crown failed"
+  },
+  {
+    "offset": 295346,
+    "text": "[panel recover_cb] recover panel success, times = %d"
+  },
+  {
+    "offset": 295400,
+    "text": "[panel recover_cb] recover panel failed, times = %d, will retry"
+  },
+  {
+    "offset": 295465,
+    "text": "[panel recover_cb] recover panel %d times failed !"
+  },
+  {
+    "offset": 296665,
+    "text": "[touch_lowhalf]jump to upgrade sequence fail"
+  },
+  {
+    "offset": 296865,
+    "text": "[touch_lowhalf]tp upgrade finished!"
+  },
+  {
+    "offset": 296903,
+    "text": "[touch_lowhalf]ESD has opend, because tp upgrade finished!"
+  },
+  {
+    "offset": 296963,
+    "text": "[touch_lowhalf]upgrade failed : so retry... (%d)"
+  },
+  {
+    "offset": 297106,
+    "text": "[touch_lowhalf]tp_tm_frimware ready to upgrade!!!"
+  },
+  {
+    "offset": 299885,
+    "text": "[touch_lowhalf]test %d node total failed"
+  },
+  {
+    "offset": 302938,
+    "text": "[touch_lowhalf]ICNT8918 start upgrade"
+  },
+  {
+    "offset": 303695,
+    "text": "[touch_lowhalf]Calc data in flash from 0x%06lx size %zu crc failed %d try to validate by direct readback"
+  },
+  {
+    "offset": 306296,
+    "text": "[HYN][%s]get_factory_test_result fail."
+  },
+  {
+    "offset": 308641,
+    "text": "---get_factory_test_result enter,node_num=%d."
+  },
+  {
+    "offset": 309152,
+    "text": "hynitron_upgrade_read_information"
+  },
+  {
+    "offset": 309186,
+    "text": "hynitron_upgrade_firmware"
+  },
+  {
+    "offset": 309255,
+    "text": "get_factory_test_result"
+  },
+  {
+    "offset": 316862,
+    "text": "`AffZA%s: Enter rotary_motor_ioctl, cmd is %d"
+  },
+  {
+    "offset": 316909,
+    "text": "%s: Enter rotary_motor_fault_clear"
+  },
+  {
+    "offset": 316945,
+    "text": "%s: Enter rotary_motor_fault_get"
+  },
+  {
+    "offset": 316979,
+    "text": "%s: Enter rotary_motor_state_get"
+  },
+  {
+    "offset": 317013,
+    "text": "%s: Enter rotary_motor_fault_set"
+  },
+  {
+    "offset": 317047,
+    "text": "%s: Enter rotary_motor_limits_set"
+  },
+  {
+    "offset": 317082,
+    "text": "%s: Enter rotary_motor_mode_set"
+  },
+  {
+    "offset": 317115,
+    "text": "%s: Enter rotary_motor_shutdown"
+  },
+  {
+    "offset": 317148,
+    "text": "%s: Enter rotary_motor_setup"
+  },
+  {
+    "offset": 317178,
+    "text": "%s: Enter rotary_motor_params_set"
+  },
+  {
+    "offset": 317428,
+    "text": "%s: Enter rotary_motor_stop"
+  },
+  {
+    "offset": 317457,
+    "text": "%s: Rotary reset fail"
+  },
+  {
+    "offset": 317630,
+    "text": "%s: Enter rotary_motor_start"
+  },
+  {
+    "offset": 317900,
+    "text": "%s: Enter rotary_motor_initialize"
+  },
+  {
+    "offset": 317988,
+    "text": "rotary_motor_setup"
+  },
+  {
+    "offset": 318007,
+    "text": "rotary_motor_shutdown"
+  },
+  {
+    "offset": 318055,
+    "text": "rotary_stop"
+  },
+  {
+    "offset": 318067,
+    "text": "rotary_reset"
+  },
+  {
+    "offset": 318080,
+    "text": "rotary_motor_start"
+  },
+  {
+    "offset": 318099,
+    "text": "rotary_motor_params_set"
+  },
+  {
+    "offset": 318123,
+    "text": "rotary_motor_mode_set"
+  },
+  {
+    "offset": 318145,
+    "text": "rotary_motor_limits_set"
+  },
+  {
+    "offset": 318169,
+    "text": "rotary_motor_fault_set"
+  },
+  {
+    "offset": 318192,
+    "text": "rotary_motor_state_get"
+  },
+  {
+    "offset": 318215,
+    "text": "rotary_motor_fault_get"
+  },
+  {
+    "offset": 318238,
+    "text": "rotary_motor_stop"
+  },
+  {
+    "offset": 318256,
+    "text": "rotary_motor_fault_clear"
+  },
+  {
+    "offset": 318281,
+    "text": "rotary_motor_ioctl"
+  },
+  {
+    "offset": 318300,
+    "text": "rotary_motor_register"
+  },
+  {
+    "offset": 318338,
+    "text": "rotary_peroid_stop"
+  },
+  {
+    "offset": 318377,
+    "text": "rotary_timer_start"
+  },
+  {
+    "offset": 318396,
+    "text": "rotary_start"
+  },
+  {
+    "offset": 318409,
+    "text": "rotary_peroid_start"
+  },
+  {
+    "offset": 318429,
+    "text": "rotary_timer_stop"
+  },
+  {
+    "offset": 321401,
+    "text": "[FS1818]Audio: FS1818 recoverty settings"
+  },
+  {
+    "offset": 326561,
+    "text": "Total Size"
+  },
+  {
+    "offset": 326572,
+    "text": "Total Blks"
+  },
+  {
+    "offset": 327113,
+    "text": "OTA REBOOT happens!!!"
+  },
+  {
+    "offset": 328424,
+    "text": "flash_ota"
+  },
+  {
+    "offset": 351799,
+    "text": "Total number of received Message:%d/%d"
+  },
+  {
+    "offset": 359010,
+    "text": "Cannot open file <%s> for read %d"
+  },
+  {
+    "offset": 359837,
+    "text": "recovery"
+  },
+  {
+    "offset": 360235,
+    "text": "resolved protocol is unknown"
+  },
+  {
+    "offset": 360554,
+    "text": "file already exists"
+  },
+  {
+    "offset": 361018,
+    "text": "protocol not available"
+  },
+  {
+    "offset": 361289,
+    "text": "protocol error"
+  },
+  {
+    "offset": 361304,
+    "text": "protocol not supported"
+  },
+  {
+    "offset": 361327,
+    "text": "protocol wrong type for socket"
+  },
+  {
+    "offset": 362852,
+    "text": "besbt rotate 0x123 0x456 width height [0~1]"
+  },
+  {
+    "offset": 362919,
+    "text": "rotate_90_test %p -> %p PRIu32 use %s"
+  },
+  {
+    "offset": 363137,
+    "text": "dma2d_rotate_90"
+  },
+  {
+    "offset": 363556,
+    "text": "/tmp/factory.prop"
+  },
+  {
+    "offset": 363622,
+    "text": "ro.factory.mac_bt"
+  },
+  {
+    "offset": 363696,
+    "text": "ro.factory.ble_static_addr"
+  },
+  {
+    "offset": 363799,
+    "text": "ro.factory.sensor_accel0"
+  },
+  {
+    "offset": 363837,
+    "text": "ro.factory.sensor_gyro0"
+  },
+  {
+    "offset": 363861,
+    "text": "ro.factory.sensor_baro0"
+  },
+  {
+    "offset": 363892,
+    "text": "ro.factory.sensor_light0"
+  },
+  {
+    "offset": 363917,
+    "text": "ro.factory.sensor_ots0"
+  },
+  {
+    "offset": 363947,
+    "text": "ro.factory.audio_par"
+  },
+  {
+    "offset": 363976,
+    "text": "ro.factory.psn"
+  },
+  {
+    "offset": 363998,
+    "text": "ro.factory.did"
+  },
+  {
+    "offset": 364013,
+    "text": "ro.factory.key"
+  },
+  {
+    "offset": 364028,
+    "text": "ro.factory.fsn"
+  },
+  {
+    "offset": 364043,
+    "text": "ro.factory.markey"
+  },
+  {
+    "offset": 364061,
+    "text": "ro.factory.sku"
+  },
+  {
+    "offset": 364107,
+    "text": "%s=factory"
+  },
+  {
+    "offset": 364147,
+    "text": "ro.factory.cywee_ges_key"
+  },
+  {
+    "offset": 376844,
+    "text": "**Partition[%s] Total Size:%ld KB Free Size:%ld KB"
+  },
+  {
+    "offset": 376928,
+    "text": "****************Factory start!****************"
+  },
+  {
+    "offset": 378557,
+    "text": "[NV][service_factory_init] data init finish(%d %d)!"
+  },
+  {
+    "offset": 379101,
+    "text": "service_flash_write_data error:%ld"
+  },
+  {
+    "offset": 379272,
+    "text": "service_flash_read_balance"
+  },
+  {
+    "offset": 379332,
+    "text": "service_flash_read_data"
+  },
+  {
+    "offset": 379392,
+    "text": "service_flash_write_balance"
+  },
+  {
+    "offset": 379476,
+    "text": "service_flash_write_data"
+  },
+  {
+    "offset": 379733,
+    "text": "[fac runin factory_highfile]stop factory_highfile load"
+  },
+  {
+    "offset": 380155,
+    "text": "AT: recovery_time:%d"
+  },
+  {
+    "offset": 380178,
+    "text": "AT train recovery_time"
+  },
+  {
+    "offset": 380430,
+    "text": "/system/app/vela_factory.bin"
+  },
+  {
+    "offset": 380479,
+    "text": "/system/app/vela_ota.bin"
+  },
+  {
+    "offset": 380551,
+    "text": "FACTORY"
+  },
+  {
+    "offset": 381231,
+    "text": "[fac runin factory_highfile] pthread_create failed: %d"
+  },
+  {
+    "offset": 381286,
+    "text": "factory_highfile"
+  },
+  {
+    "offset": 381584,
+    "text": "^OTA: start"
+  },
+  {
+    "offset": 382563,
+    "text": "AT^OTA_UPDATE"
+  },
+  {
+    "offset": 382754,
+    "text": "AT^SET_TRAIN_RECOVERY_TIME"
+  },
+  {
+    "offset": 383679,
+    "text": "AT^TPUPGRADE"
+  },
+  {
+    "offset": 384651,
+    "text": "AT^GPSOTA"
+  },
+  {
+    "offset": 387340,
+    "text": "persist.factory.lcdon_time_set"
+  },
+  {
+    "offset": 387685,
+    "text": "service_factory_write_sensorCaldata_light error"
+  },
+  {
+    "offset": 388171,
+    "text": "persist.factory.rftest.bt_rx"
+  },
+  {
+    "offset": 388200,
+    "text": "persist.factory.rftest.ble_rx"
+  },
+  {
+    "offset": 388657,
+    "text": "trans gps ota cmd OK"
+  },
+  {
+    "offset": 388680,
+    "text": "trans gps ota cmd fail"
+  },
+  {
+    "offset": 388927,
+    "text": "sensor_gps_factory"
+  },
+  {
+    "offset": 389145,
+    "text": "^TPUPGRADE:"
+  },
+  {
+    "offset": 390319,
+    "text": "service_factory_write_sensorCaldata_smartpa error"
+  },
+  {
+    "offset": 391001,
+    "text": "service_factory_read_sensorCaldata_acc error"
+  },
+  {
+    "offset": 391046,
+    "text": "service_factory_read_sensorCaldata_gyro error"
+  },
+  {
+    "offset": 391092,
+    "text": "service_factory_write_sensorCaldata_acc error"
+  },
+  {
+    "offset": 391138,
+    "text": "service_factory_write_sensorCaldata_gyro error"
+  },
+  {
+    "offset": 393520,
+    "text": "       Total space allocated from system = %lu"
+  },
+  {
+    "offset": 393664,
+    "text": "       Total allocated space             = %lu"
+  },
+  {
+    "offset": 393712,
+    "text": "       Total non-inuse space             = %lu"
+  },
+  {
+    "offset": 395835,
+    "text": "Cannot rollback journal file '%s' due to a read-only database handle"
+  },
+  {
+    "offset": 398042,
+    "text": "db_total_records"
+  },
+  {
+    "offset": 401988,
+    "text": "ERROR: Failed to open file for reading: %d"
+  },
+  {
+    "offset": 403019,
+    "text": "Total file size: %llu"
+  },
+  {
+    "offset": 406948,
+    "text": "Input file read error"
+  },
+  {
+    "offset": 409257,
+    "text": "At marker 0x%02x, recovery action %d"
+  },
+  {
+    "offset": 510287,
+    "text": "Idotaccent"
+  },
+  {
+    "offset": 511119,
+    "text": "dotaccent"
+  },
+  {
+    "offset": 512842,
+    "text": "Dotaccentsmall"
+  },
+  {
+    "offset": 515040,
+    "text": "boot_mode:%d safe_mode:%d abnormal_reset:%d debug_mode:%d flash_abnormal:%d crash_flag:%d"
+  },
+  {
+    "offset": 515317,
+    "text": "_factory_entry_shipmode_cb"
+  },
+  {
+    "offset": 515361,
+    "text": "ota_fail_cont  NULL"
+  },
+  {
+    "offset": 515481,
+    "text": "ota_fail_cont NULL"
+  },
+  {
+    "offset": 515561,
+    "text": "/system/image/factory/false_btn.bin"
+  },
+  {
+    "offset": 515597,
+    "text": "/system/image/factory/true_btn.bin"
+  },
+  {
+    "offset": 515664,
+    "text": "/system/image/factory/warn.bin"
+  },
+  {
+    "offset": 515724,
+    "text": "/system/image/factory/instruction.bin"
+  },
+  {
+    "offset": 515797,
+    "text": "/system/image/factory/btn_bg.bin"
+  },
+  {
+    "offset": 515885,
+    "text": "app_ota_fail_init"
+  },
+  {
+    "offset": 516086,
+    "text": "factory_msg_queue"
+  },
+  {
+    "offset": 516354,
+    "text": "[factory]del runin_quit_page_timer"
+  },
+  {
+    "offset": 516389,
+    "text": "[factory]timer_count_down[%d] in runin_quit_page_timer_cb"
+  },
+  {
+    "offset": 516770,
+    "text": "in factory_mmi_main_page_init"
+  },
+  {
+    "offset": 516800,
+    "text": "after create factory btn area cont"
+  },
+  {
+    "offset": 516835,
+    "text": "finish create factory_mmi_main_page_init"
+  },
+  {
+    "offset": 517683,
+    "text": "/data/user/factory_runin_file.txt"
+  },
+  {
+    "offset": 517891,
+    "text": "/data/user/factory_runin_fail_log.txt"
+  },
+  {
+    "offset": 518133,
+    "text": "factory_mmi_main_page_event_cb--evt code:%d"
+  },
+  {
+    "offset": 518179,
+    "text": "in factory screen gesture event, page type[%d]"
+  },
+  {
+    "offset": 518226,
+    "text": "in case FACTORY_MMI_QRCODE_PAGE"
+  },
+  {
+    "offset": 518258,
+    "text": "before trans to factory_mmi_main_page_init"
+  },
+  {
+    "offset": 518356,
+    "text": "factory_mmi_main_page_event_cb--evt msg type:%d"
+  },
+  {
+    "offset": 518418,
+    "text": "/system/image/factory/qige.bin"
+  },
+  {
+    "offset": 518474,
+    "text": "[fac] keypress factory_page_type = %d"
+  },
+  {
+    "offset": 518720,
+    "text": "persist.factory.test.rmt_totol_result"
+  },
+  {
+    "offset": 518849,
+    "text": "factory_test_type[%d] in factory_mmi_start.c"
+  },
+  {
+    "offset": 518894,
+    "text": "factory_mmi_start!"
+  },
+  {
+    "offset": 518980,
+    "text": "create factory_mmi_screen"
+  },
+  {
+    "offset": 519006,
+    "text": "factory_mmi_screen != NULL"
+  },
+  {
+    "offset": 519034,
+    "text": "[fac] red rmt total ret = %d"
+  },
+  {
+    "offset": 519175,
+    "text": "create factory_mmi_screen finish!"
+  },
+  {
+    "offset": 519392,
+    "text": "rpersist.factory.test.result_rmtlcd"
+  },
+  {
+    "offset": 519446,
+    "text": "persist.factory.test.result_rmtmotor"
+  },
+  {
+    "offset": 519494,
+    "text": "persist.factory.test.result_rmt_tp"
+  },
+  {
+    "offset": 519537,
+    "text": "persist.factory.test.result_rmt_key"
+  },
+  {
+    "offset": 519573,
+    "text": "RMT total ret = %d"
+  },
+  {
+    "offset": 519592,
+    "text": "persist.factory.test.result_lcd"
+  },
+  {
+    "offset": 519624,
+    "text": "persist.factory.test.result_motor"
+  },
+  {
+    "offset": 519666,
+    "text": "persist.factory.test.result_charge"
+  },
+  {
+    "offset": 519709,
+    "text": "persist.factory.test.result_ppg"
+  },
+  {
+    "offset": 519741,
+    "text": "persist.factory.test.result_tp"
+  },
+  {
+    "offset": 519780,
+    "text": "persist.factory.test.result_light"
+  },
+  {
+    "offset": 519825,
+    "text": "persist.factory.test.result_acc"
+  },
+  {
+    "offset": 519868,
+    "text": "persist.factory.test.result_gyro"
+  },
+  {
+    "offset": 519906,
+    "text": "persist.factory.test.result_gps"
+  },
+  {
+    "offset": 519943,
+    "text": "persist.factory.test.result_nfc"
+  },
+  {
+    "offset": 519980,
+    "text": "persist.factory.test.result_mic"
+  },
+  {
+    "offset": 520020,
+    "text": "persist.factory.test.result_spk"
+  },
+  {
+    "offset": 520066,
+    "text": "persist.factory.test.result_knob"
+  },
+  {
+    "offset": 520107,
+    "text": "persist.factory.test.result_compass"
+  },
+  {
+    "offset": 520143,
+    "text": "persist.factory.test.result_key"
+  },
+  {
+    "offset": 521028,
+    "text": "/system/image/factory/tplcd03.bin"
+  },
+  {
+    "offset": 521062,
+    "text": "/system/image/factory/tplcd09.bin"
+  },
+  {
+    "offset": 521096,
+    "text": "/system/image/factory/tplcd06.bin"
+  },
+  {
+    "offset": 521130,
+    "text": "/system/image/factory/tplcd02.bin"
+  },
+  {
+    "offset": 522207,
+    "text": "factory_knob_data_update_cb()---xxxvvv"
+  },
+  {
+    "offset": 522377,
+    "text": "trans to FACTORY_MMI_PAGE_AUTO_TEST page"
+  },
+  {
+    "offset": 522419,
+    "text": "trans to FACTORY_MMI_PAGE_MANUAL_TEST page"
+  },
+  {
+    "offset": 522463,
+    "text": "trans to FACTORY_MMI_PAGE_TEST_RESULT page"
+  },
+  {
+    "offset": 522757,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_LCD_TEST page"
+  },
+  {
+    "offset": 522810,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_MOTOR_TEST page"
+  },
+  {
+    "offset": 522865,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_CHARGE_TEST page"
+  },
+  {
+    "offset": 522921,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_PPG_TEST page"
+  },
+  {
+    "offset": 522974,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_TP_TEST page"
+  },
+  {
+    "offset": 523026,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_LIGHT_TEST page"
+  },
+  {
+    "offset": 523081,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_ACCEL_TEST page"
+  },
+  {
+    "offset": 523136,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_GYRO_TEST page"
+  },
+  {
+    "offset": 523190,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_GPS_TEST page"
+  },
+  {
+    "offset": 523243,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_NFC_TEST page"
+  },
+  {
+    "offset": 523296,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_MIC_TEST page"
+  },
+  {
+    "offset": 523349,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_SPK_TEST page"
+  },
+  {
+    "offset": 523402,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_KNOB_TEST page"
+  },
+  {
+    "offset": 523456,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_COMPASS_TEST page"
+  },
+  {
+    "offset": 523513,
+    "text": "trans to FACTORY_MMI_MANUAL_TEST_PAGE_KEY_TEST page"
+  },
+  {
+    "offset": 523628,
+    "text": "[fac nfc]factory_nfc_timer_counter[%u]"
+  },
+  {
+    "offset": 524057,
+    "text": "/system/music/factory.wav"
+  },
+  {
+    "offset": 524750,
+    "text": "trans to FACTORY_RUNIN_BTN_RESULT page"
+  },
+  {
+    "offset": 524853,
+    "text": "trans to FACTORY_RUNIN_BTN_START page"
+  },
+  {
+    "offset": 525713,
+    "text": "[fac runin ppg]factory_ppg_topic.datalen[%d]"
+  },
+  {
+    "offset": 526093,
+    "text": "[fac runin gyro]factory_gyro_topic.datalen[%d]"
+  },
+  {
+    "offset": 526706,
+    "text": "[fac runin light]factory_light_topic.datalen[%d]"
+  },
+  {
+    "offset": 527574,
+    "text": "[fac runin mic]factory_mic_second_count[%u]"
+  },
+  {
+    "offset": 527847,
+    "text": "[fac runin runin_flash] pthread_create failed: %d"
+  },
+  {
+    "offset": 528064,
+    "text": "[fac runin accel]factory_accel_topic.datalen[%d]"
+  },
+  {
+    "offset": 528839,
+    "text": "[in runin]factory_runin_time = %llu, runin_second_count = %llu, runin_rtc = %llu, runin_rtc_diff = %llu, bp = %d, bv = %f"
+  },
+  {
+    "offset": 529513,
+    "text": "factory_runin_event_cb--evt msg type:%d"
+  },
+  {
+    "offset": 529555,
+    "text": "trans to FACTORY_RMT_AUTO_TEST page"
+  },
+  {
+    "offset": 529592,
+    "text": "trans to FACTORY_RMT_MANUAL_TEST page"
+  },
+  {
+    "offset": 529631,
+    "text": "trans to FACTORY_RMT_TEST_RESULT page"
+  },
+  {
+    "offset": 529730,
+    "text": "trans to FACTORY_RMT_MANUAL_LCD_TEST page"
+  },
+  {
+    "offset": 529773,
+    "text": "trans to FACTORY_RMT_MANUAL_MOTOR_TEST page"
+  },
+  {
+    "offset": 529818,
+    "text": "trans to FACTORY_RMT_MANUAL_TP_TEST page"
+  },
+  {
+    "offset": 529860,
+    "text": "trans to FACTORY_RMT_MANUAL_KEY_TEST page"
+  },
+  {
+    "offset": 586123,
+    "text": "clicked FACTORY_SOURCE_GPS_TEST_PAGE_BEGIN_TEST"
+  },
+  {
+    "offset": 586172,
+    "text": "clicked FACTORY_SOURCE_GPS_TEST_PAGE_END_TEST"
+  },
+  {
+    "offset": 586245,
+    "text": "trans to FACTORY_SOURCE_PAGE_NFC_TEST page"
+  },
+  {
+    "offset": 586289,
+    "text": "trans to FACTORY_SOURCE_PAGE_GPS_TEST page"
+  },
+  {
+    "offset": 586333,
+    "text": "trans to FACTORY_SOURCE_PAGE_BLE_TEST page"
+  },
+  {
+    "offset": 586377,
+    "text": "trans to FACTORY_SOURCE_PAGE_LOCUS_TEST page"
+  },
+  {
+    "offset": 587202,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_ENTER_HCI_MODEL btn"
+  },
+  {
+    "offset": 587260,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_HCI_RESET btn"
+  },
+  {
+    "offset": 587312,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BLE_PARAM_CHANNEL btn"
+  },
+  {
+    "offset": 587372,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BLE_PARAM_PACKAGE_LEN btn"
+  },
+  {
+    "offset": 587436,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BLE_PARAM_PAYLOAD_TYPE btn"
+  },
+  {
+    "offset": 587501,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BLE_PARAM_PHY_TYPE btn"
+  },
+  {
+    "offset": 587562,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BLE_TX_START btn"
+  },
+  {
+    "offset": 587673,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BLE_TX_STOP btn"
+  },
+  {
+    "offset": 587727,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BLE_RX_START btn"
+  },
+  {
+    "offset": 587809,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BLE_RX_STOP btn"
+  },
+  {
+    "offset": 587896,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BR_EDR_PARAM_CHANNEL btn"
+  },
+  {
+    "offset": 587959,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BR_EDR_PARAM_PACKAGE_TYPE btn"
+  },
+  {
+    "offset": 588027,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BR_EDR_PARAM_PAYLOAD_TYPE btn"
+  },
+  {
+    "offset": 588095,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BR_EDR_PARAM_HOPPING btn"
+  },
+  {
+    "offset": 588158,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BR_TX_START btn"
+  },
+  {
+    "offset": 588249,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BR_TX_STOP btn"
+  },
+  {
+    "offset": 588302,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BR_RX_START btn"
+  },
+  {
+    "offset": 588388,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BR_RX_STOP btn"
+  },
+  {
+    "offset": 588485,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_EDR_TX_START btn"
+  },
+  {
+    "offset": 588577,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_EDR_TX_STOP btn"
+  },
+  {
+    "offset": 588631,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_EDR_RX_START btn"
+  },
+  {
+    "offset": 588718,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_EDR_RX_STOP btn"
+  },
+  {
+    "offset": 588772,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_REBOOT btn"
+  },
+  {
+    "offset": 588821,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BT_BLE_TEST btn"
+  },
+  {
+    "offset": 588875,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_BLE_SIGNAL_TEST btn"
+  },
+  {
+    "offset": 588933,
+    "text": "clicked FACTORY_SOURCE_BLE_TEST_PAGE_CLOSE_SHIPMODE btn"
+  },
+  {
+    "offset": 589342,
+    "text": "source_page/factory_source_locus_test_page.c"
+  },
+  {
+    "offset": 589532,
+    "text": "/system/image/factory/tplcd01.bin"
+  },
+  {
+    "offset": 589566,
+    "text": "/system/image/factory/tplcd05.bin"
+  },
+  {
+    "offset": 589600,
+    "text": "/system/image/factory/tplcd07.bin"
+  },
+  {
+    "offset": 589634,
+    "text": "/system/image/factory/tplcd08.bin"
+  },
+  {
+    "offset": 589668,
+    "text": "/system/image/factory/tplcd010.bin"
+  },
+  {
+    "offset": 589703,
+    "text": "/system/image/factory/tplcd011.bin"
+  },
+  {
+    "offset": 589738,
+    "text": "/system/image/factory/tplcd012.bin"
+  },
+  {
+    "offset": 589801,
+    "text": "persist.factory.test.result_tplcd_lcd"
+  },
+  {
+    "offset": 589932,
+    "text": "trans to FACTORY_TPLCD_LCD_TEST page"
+  },
+  {
+    "offset": 590000,
+    "text": "trans to FACTORY_LCD_STABILITY_TEST page"
+  },
+  {
+    "offset": 590176,
+    "text": "trans to FACTORY_TPLCD_TEST_AUTO_TEST page"
+  },
+  {
+    "offset": 590220,
+    "text": "trans to FACTORY_TPLCD_TEST_MANUAL_TEST page"
+  },
+  {
+    "offset": 590266,
+    "text": "trans to FACTORY_TPLCD_TEST_RESULT_TEST page"
+  },
+  {
+    "offset": 592207,
+    "text": "NxpFwDnld  :Prev Fw Upgrade Session still Open.."
+  },
+  {
+    "offset": 592303,
+    "text": "NxpFwDnld  :NFCC not in Operational State..Fw Upgrade not allowed!!"
+  },
+  {
+    "offset": 593025,
+    "text": "NxpFwDnld  :phNxpNciHal_fw_dnld_recover cb_data creation failed"
+  },
+  {
+    "offset": 593090,
+    "text": "NxpFwDnld  :phNxpNciHal_fw_dnld_recover semaphore error"
+  },
+  {
+    "offset": 593147,
+    "text": "NxpFwDnld  :phNxpNciHal_fw_dnld_recover cb failed"
+  },
+  {
+    "offset": 594386,
+    "text": "NxpFwDnld  :Invoking Download Recovery Sequence.."
+  },
+  {
+    "offset": 596082,
+    "text": "NxpFwDnld  :Platform Recovery Image extraction Failed!!"
+  },
+  {
+    "offset": 600805,
+    "text": "NxpHal :RF Config FW recovery failed"
+  },
+  {
+    "offset": 600843,
+    "text": "NxpHal :Setting NXP_CORE_RF_FIELD status failed - recovery needs FW buffer"
+  },
+  {
+    "offset": 601290,
+    "text": "NxpHal :%s %d size_total = %d"
+  },
+  {
+    "offset": 601360,
+    "text": "NxpHal :%d read failed from file, read_len = %ld!"
+  },
+  {
+    "offset": 601702,
+    "text": "NxpHal :RF Settings BLK %ld failed - recovery needs FW buffer"
+  },
+  {
+    "offset": 602060,
+    "text": "NxpHal :Sending last command for Recovery "
+  },
+  {
+    "offset": 602104,
+    "text": "NxpHal :Sending last command for Recovery Failed"
+  },
+  {
+    "offset": 611692,
+    "text": "NFC_PROTOCOL_UNKNOWN"
+  },
+  {
+    "offset": 611713,
+    "text": "NFC_PROTOCOL_T1T"
+  },
+  {
+    "offset": 611730,
+    "text": "NFC_PROTOCOL_T2T"
+  },
+  {
+    "offset": 611747,
+    "text": "NFC_PROTOCOL_T3T"
+  },
+  {
+    "offset": 611764,
+    "text": "NFC_PROTOCOL_ISO_DEP"
+  },
+  {
+    "offset": 611785,
+    "text": "NFC_PROTOCOL_NFC_DEP"
+  },
+  {
+    "offset": 611806,
+    "text": "NFA_EE_TRGR_RF_PROTOCOL"
+  },
+  {
+    "offset": 612420,
+    "text": "NFA_STATUS_RF_PROTOCOL_ERR"
+  },
+  {
+    "offset": 612528,
+    "text": "NFA_STATUS_EE_PROTOCOL_ERR"
+  },
+  {
+    "offset": 612730,
+    "text": "NFA_STATUS_WRONG_PROTOCOL"
+  },
+  {
+    "offset": 614439,
+    "text": "btspp://"
+  },
+  {
+    "offset": 619195,
+    "text": "[AT_NFC_CMD]  RF protocol: %02X"
+  },
+  {
+    "offset": 626393,
+    "text": "[NFC_STACK] %s: in factory mode,use at cmd to init nfc stack!"
+  },
+  {
+    "offset": 627863,
+    "text": "cannot rotate a full refreshed display!"
+  },
+  {
+    "offset": 628162,
+    "text": "draw_buf_rotate"
+  },
+  {
+    "offset": 649174,
+    "text": "Can't open file (%s): driver not ready"
+  },
+  {
+    "offset": 656836,
+    "text": "failed to open file for reading"
+  },
+  {
+    "offset": 660943,
+    "text": "mem_size == CONFIG_LV_IMG_CACHE_DEF_MEM_TOTAL_SIZE"
+  },
+  {
+    "offset": 699562,
+    "text": "HVMVSDSSPPVWCMCMDMRDJK00"
+  },
+  {
+    "offset": 716344,
+    "text": "Quotation_Mark,QMark"
+  },
+  {
+    "offset": 725445,
+    "text": "%s: ERROR: File descriptor does not have read permission"
+  },
+  {
+    "offset": 727093,
+    "text": "%s: ERROR: romfs_filecacheread failed: %d"
+  },
+  {
+    "offset": 727713,
+    "text": "romfs_filecacheread"
+  },
+  {
+    "offset": 741560,
+    "text": "rotary motor register fail"
+  },
+  {
+    "offset": 742793,
+    "text": "factory &"
+  },
+  {
+    "offset": 762124,
+    "text": "Global OUT NAK: Failed to recover"
+  },
+  {
+    "offset": 762671,
+    "text": "nandflash_write_oob"
+  },
+  {
+    "offset": 762691,
+    "text": "nandflash_write_page"
+  },
+  {
+    "offset": 762734,
+    "text": "nandflash_read_raw"
+  },
+  {
+    "offset": 762801,
+    "text": "nandflash_read_page"
+  },
+  {
+    "offset": 764941,
+    "text": "factory section has registered! So do not register again"
+  },
+  {
+    "offset": 765077,
+    "text": "wifi factory magic error:0x%x"
+  },
+  {
+    "offset": 765107,
+    "text": "wifi factory version error:%d"
+  },
+  {
+    "offset": 765137,
+    "text": "wifi factory crc error."
+  },
+  {
+    "offset": 765244,
+    "text": "0P`factory_section_init"
+  },
+  {
+    "offset": 765268,
+    "text": "factory_section_open"
+  },
+  {
+    "offset": 765289,
+    "text": "factory_callback"
+  },
+  {
+    "offset": 773789,
+    "text": "Pkt Total Received [%d]"
+  },
+  {
+    "offset": 799837,
+    "text": "spi trig tx_onoff_total_num>6"
+  },
+  {
+    "offset": 799867,
+    "text": "(tx_onoff_total_num <= 6)"
+  },
+  {
+    "offset": 813751,
+    "text": "Please change the FLASH_SIZE in common.mk to 0x%x to enable the OTA feature."
+  },
+  {
+    "offset": 814832,
+    "text": "/tmp/factory.prop;/etc/build.prop"
+  },
+  {
+    "offset": 815657,
+    "text": "Total duration ret %d"
+  },
+  {
+    "offset": 815680,
+    "text": "Total duration %d ms"
+  },
+  {
+    "offset": 2755449,
+    "text": "__factory_start=<##BASE##>"
+  },
+  {
+    "offset": 2755564,
+    "text": "OTA_CODE_OFFSET=0x100000"
+  },
+  {
+    "offset": 2755621,
+    "text": "REV_INFO=00b2b58-dirty:nx_bestbsp_factory"
+  }
+]

@@ -1,0 +1,497 @@
+00032acc push       {r4, r5, r6, r7, lr}
+00032ace sub        sp, #0x14
+00032ad0 add        r7, sp, #0x10
+00032ad2 cbz        r0, #0x32af8
+00032ad4 movs       r0, #0x14
+00032ad6 bl         #0x450e4
+00032ada movs       r3, #0
+00032adc mov        r4, r0
+00032ade str        r3, [r0]
+00032ae0 str        r3, [r0, #4]
+00032ae2 str        r3, [r0, #8]
+00032ae4 str        r3, [r0, #0xc]
+00032ae6 str        r3, [r0, #0x10]
+00032ae8 movs       r1, #0x28
+00032aea adds       r0, #8
+00032aec bl         #0x449a4
+00032af0 mov        r0, r4
+00032af2 adds       r7, #4
+00032af4 mov        sp, r7
+00032af6 pop        {r4, r5, r6, r7, pc}
+00032af8 mov        r4, r0
+00032afa ldr.w      lr, [pc, #0x34] ; literal[32b30]=3c0af2c4 b'ctx != NULL'
+00032afe ldr        r5, [pc, #0x20] ; literal[32b20]=3c0ae5e0 b'NULL pointer'
+00032b00 ldr        r6, [pc, #0x20] ; literal[32b24]=3c0ae604 b'Asserted at expression: %s (%s)'
+00032b02 movs       r0, #3
+00032b04 movs       r2, #0x74
+00032b06 ldr        r1, [pc, #0x20] ; literal[32b28]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032b08 strd       lr, r5, [sp, #4]
+00032b0c ldr        r3, [pc, #0x1c] ; literal[32b2c]=3c0af554 b'lv_freetype_outline_context_create'
+00032b0e str        r6, [sp]
+00032b10 bl         #0x44d54
+00032b14 mov        r2, r4
+00032b16 movs       r1, #0x74
+00032b18 ldr        r0, [pc, #0xc] ; literal[32b28]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032b1a bl         #0x64884
+00032b1e nop        
+00032b20 b          #0x326e4
+00032b22 subs       r4, #0xa
+00032b24 b          #0x32730
+00032b26 subs       r4, #0xa
+00032b28 .byte      0x78, 0xf2
+00032b2a subs       r4, #0xa
+00032b2c adcs       ip, r4, #0x22800
+00032b30 movt       ip, #0x430a
+00032b34 push       {r4, r5, r7, lr}
+00032b36 add        r7, sp, #0
+00032b38 mov        r4, r1
+00032b3a mov        r5, r0
+00032b3c bl         #0x33868
+00032b40 bl         #0x338cc
+00032b44 mov        r3, r0
+00032b46 strd       r5, r4, [r3]
+00032b4a movs       r0, #0
+00032b4c pop        {r4, r5, r7, pc}
+00032b4e nop        
+00032b50 push.w     {r4, r5, r6, r7, r8, sb, sl, fp, lr}
+00032b54 sub        sp, #0xb4
+00032b56 mov        r4, r0
+00032b58 add        r7, sp, #0x10
+00032b5a cmp        r0, #0
+00032b5c beq.w      #0x32e02
+00032b60 ldr        r6, [r0, #0x10]
+00032b62 cmp        r6, #0
+00032b64 beq.w      #0x32e44
+00032b68 ldr        r3, [pc, #0x328] ; literal[32e94]=5f5f4654
+00032b6a ldr        r2, [r6]
+00032b6c cmp        r2, r3
+00032b6e bne.w      #0x32e26
+00032b72 mov        r8, r1
+00032b74 ldr        r5, [r6, #0x30]
+00032b76 add.w      r1, r7, #0x14
+00032b7a mov        r0, r5
+00032b7c str.w      r8, [r7, #0x14]
+00032b80 bl         #0x472fc
+00032b84 cmp        r0, #0
+00032b86 bne.w      #0x32d68
+00032b8a ldr        r3, [r5, #0x18]
+00032b8c cmp.w      r3, #0x200
+00032b90 bge.w      #0x32d1c
+00032b94 movs       r1, #0x80
+00032b96 mov        r0, r6
+00032b98 bl         #0x3387c
+00032b9c mov        r4, r0
+00032b9e cmp        r0, #0
+00032ba0 beq.w      #0x32d12
+00032ba4 ldr.w      sl, [r6, #0x2c]
+00032ba8 ldr.w      sb, [r0]
+00032bac cmp.w      sl, #0
+00032bb0 beq.w      #0x32e68
+00032bb4 movs       r4, #0
+00032bb6 mov.w      r2, #0x2000
+00032bba mov        r0, sb
+00032bbc mov        r3, r4
+00032bbe mov        r1, r4
+00032bc0 str        r4, [sp]
+00032bc2 bl         #0x645f4
+00032bc6 mov        r6, r0
+00032bc8 cmp        r0, #0
+00032bca bne.w      #0x32d88
+00032bce mov        r1, r8
+00032bd0 mov        r0, sb
+00032bd2 bl         #0x6472c
+00032bd6 mov        r2, r6
+00032bd8 mov        r1, r0
+00032bda mov        r0, sb
+00032bdc bl         #0x6470c
+00032be0 mov        r4, r0
+00032be2 cmp        r0, #0
+00032be4 bne.w      #0x32d9e
+00032be8 ldr        r6, [pc, #0x2ac] ; literal[32e98]=3c0af454
+00032bea add.w      ip, r7, #0x20
+00032bee strd       r0, r0, [r7, #0xc]
+00032bf2 ldm        r6!, {r0, r1, r2, r3}
+00032bf4 stm.w      ip!, {r0, r1, r2, r3}
+00032bf8 ldm.w      r6, {r0, r1}
+00032bfc ldr.w      r3, [sb, #0x54]
+00032c00 add.w      fp, r7, #0xc
+00032c04 stm.w      ip, {r0, r1}
+00032c08 mov        r2, fp
+00032c0a add.w      r0, r3, #0x6c
+00032c0e add.w      r1, r7, #0x20
+00032c12 bl         #0x64784
+00032c16 str        r0, [r7, #4]
+00032c18 cmp        r0, #0
+00032c1a bne.w      #0x32db6
+00032c1e ldr        r3, [r7, #0xc]
+00032c20 mov        r0, sl
+00032c22 adds       r3, #1
+00032c24 str        r3, [r7, #0xc]
+00032c26 bl         #0x338cc
+00032c2a movs       r2, #0x28
+00032c2c mov        r4, r0
+00032c2e ldr        r1, [r7, #4]
+00032c30 add.w      r0, r7, #0x50
+00032c34 bl         #0x648dc
+00032c38 ldm.w      fp, {r0, r1}
+00032c3c mov.w      ip, #0x80
+00032c40 add.w      r2, r7, #0x58
+00032c44 ldr        r3, [r4, #4]
+00032c46 stm.w      r2, {r0, r1}
+00032c4a strd       ip, r8, [r7, #0x60]
+00032c4e str        r3, [r7, #0x54]
+00032c50 ldr        r3, [r4]
+00032c52 cmp        r3, #0
+00032c54 beq.w      #0x32e8e
+00032c58 add.w      r0, r7, #0x50
+00032c5c blx        r3
+00032c5e mov        r4, r0
+00032c60 cmp        r0, #0
+00032c62 beq.w      #0x32dee
+00032c66 adds       r6, #8
+00032c68 add.w      ip, r7, #0x38
+00032c6c str.w      r8, [r0]
+00032c70 ldm        r6!, {r0, r1, r2, r3}
+00032c72 stm.w      ip!, {r0, r1, r2, r3}
+00032c76 ldm.w      r6, {r0, r1}
+00032c7a ldr.w      lr, [sb, #0x54]
+00032c7e stm.w      ip, {r0, r1}
+00032c82 mov        r2, r4
+00032c84 add.w      r0, lr, #0x6c
+00032c88 add.w      r1, r7, #0x38
+00032c8c bl         #0x64784
+00032c90 mov        r6, r0
+00032c92 cmp        r0, #0
+00032c94 bne.w      #0x32dce
+00032c98 bl         #0x33868
+00032c9c bl         #0x338cc
+00032ca0 movs       r2, #0x28
+00032ca2 mov        sb, r0
+00032ca4 mov        r1, r6
+00032ca6 add.w      r0, r7, #0x78
+00032caa bl         #0x648dc
+00032cae movs       r3, #2
+00032cb0 strb.w     r3, [r7, #0x78]
+00032cb4 ldr.w      r3, [sb, #4]
+00032cb8 strd       r6, r6, [r7, #0x90]
+00032cbc strd       r3, r4, [r7, #0x7c]
+00032cc0 strd       r6, r6, [r7, #0x98]
+00032cc4 strd       r6, r6, [r7, #0x88]
+00032cc8 ldr.w      r3, [sb]
+00032ccc cmp        r3, #0
+00032cce beq.w      #0x32e8e
+00032cd2 add.w      r0, r7, #0x78
+00032cd6 blx        r3
+00032cd8 mov        r0, r5
+00032cda add.w      r1, r7, #0x14
+00032cde str.w      r8, [r7, #0x14]
+00032ce2 bl         #0x470d4
+00032ce6 mov        r6, r0
+00032ce8 cmp        r0, #0
+00032cea beq.w      #0x32ed4
+00032cee add.w      r0, r5, #0xc
+00032cf2 bl         #0x449c0
+00032cf6 str.w      r8, [r0]
+00032cfa strd       r4, r0, [r7, #0x18]
+00032cfe ldr        r6, [r6, #0x10]
+00032d00 add.w      r3, r7, #0x14
+00032d04 ldm        r3!, {r0, r1, r2}
+00032d06 str        r0, [r6]
+00032d08 str        r1, [r6, #4]
+00032d0a str        r2, [r6, #8]
+00032d0c ldr        r3, [r5, #0x18]
+00032d0e adds       r3, #1
+00032d10 str        r3, [r5, #0x18]
+00032d12 mov        r0, r4
+00032d14 adds       r7, #0xa4
+00032d16 mov        sp, r7
+00032d18 pop.w      {r4, r5, r6, r7, r8, sb, sl, fp, pc}
+00032d1c add.w      sl, r5, #0xc
+00032d20 mov        r0, sl
+00032d22 bl         #0x44c00
+00032d26 mov        r4, r0
+00032d28 ldr        r3, [r4]
+00032d2a mov        r0, r5
+00032d2c add.w      r1, r7, #0x14
+00032d30 str        r3, [r7, #0x14]
+00032d32 bl         #0x472fc
+00032d36 mov        sb, r0
+00032d38 cmp        r0, #0
+00032d3a beq.w      #0x32ef6
+00032d3e ldr        r3, [r0, #0x10]
+00032d40 ldr        r0, [r6, #0x2c]
+00032d42 ldr        r1, [r3, #4]
+00032d44 bl         #0x32888
+00032d48 add.w      r1, r7, #0x14
+00032d4c mov        r0, r5
+00032d4e bl         #0x4732c
+00032d52 mov        r1, r4
+00032d54 mov        r0, sl
+00032d56 bl         #0x44a8c
+00032d5a mov        r0, r4
+00032d5c bl         #0x450f8
+00032d60 ldr        r3, [r5, #0x18]
+00032d62 subs       r3, #1
+00032d64 str        r3, [r5, #0x18]
+00032d66 b          #0x32b94
+00032d68 adds       r5, #0xc
+00032d6a ldr        r4, [r0, #0x10]
+00032d6c mov        r0, r5
+00032d6e bl         #0x44bf0
+00032d72 ldr        r1, [r4, #8]
+00032d74 mov        r2, r0
+00032d76 mov        r0, r5
+00032d78 bl         #0x44c60
+00032d7c ldr        r4, [r4, #4]
+00032d7e adds       r7, #0xa4
+00032d80 mov        r0, r4
+00032d82 mov        sp, r7
+00032d84 pop.w      {r4, r5, r6, r7, r8, sb, sl, fp, pc}
+00032d88 ldr        r5, [pc, #0x110] ; literal[32e9c]=3c0af3a8 b'FT_Set_Char_Size error(%d)'
+00032d8a mov.w      r2, #0x1c8
+00032d8e movs       r0, #3
+00032d90 ldr        r3, [pc, #0x10c] ; literal[32ea0]=3c0af504 b'outline_create'
+00032d92 ldr        r1, [pc, #0x110] ; literal[32ea4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032d94 str        r6, [sp, #4]
+00032d96 str        r5, [sp]
+00032d98 bl         #0x44d54
+00032d9c b          #0x32d12
+00032d9e ldr        r5, [pc, #0x108] ; literal[32ea8]=3c0af3c4 b'FT_Load_Glyph error(%d)'
+00032da0 str        r4, [sp, #4]
+00032da2 mov.w      r2, #0x1d2
+00032da6 movs       r0, #3
+00032da8 ldr        r3, [pc, #0xf4] ; literal[32ea0]=3c0af504 b'outline_create'
+00032daa ldr        r1, [pc, #0xf8] ; literal[32ea4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032dac str        r5, [sp]
+00032dae bl         #0x44d54
+00032db2 mov        r4, r6
+00032db4 b          #0x32d12
+00032db6 mov        r1, r0
+00032db8 ldr        r5, [pc, #0xf0] ; literal[32eac]=3c0af3dc b'FT_Outline_Decompose error(%d)'
+00032dba str        r1, [sp, #4]
+00032dbc mov.w      r2, #0x1e4
+00032dc0 movs       r0, #3
+00032dc2 ldr        r3, [pc, #0xdc] ; literal[32ea0]=3c0af504 b'outline_create'
+00032dc4 ldr        r1, [pc, #0xdc] ; literal[32ea4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032dc6 str        r5, [sp]
+00032dc8 bl         #0x44d54
+00032dcc b          #0x32d12
+00032dce ldr        r1, [pc, #0xdc] ; literal[32eac]=3c0af3dc b'FT_Outline_Decompose error(%d)'
+00032dd0 movw       r2, #0x20b
+00032dd4 strd       r1, r0, [sp]
+00032dd8 ldr        r3, [pc, #0xc4] ; literal[32ea0]=3c0af504 b'outline_create'
+00032dda movs       r0, #3
+00032ddc ldr        r1, [pc, #0xc4] ; literal[32ea4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032dde bl         #0x44d54
+00032de2 mov        r1, r4
+00032de4 mov        r0, sl
+00032de6 bl         #0x32888
+00032dea ldr        r4, [r7, #4]
+00032dec b          #0x32d12
+00032dee ldr        r5, [pc, #0xc0] ; literal[32eb0]=3c0af3fc b'Outline object create failed'
+00032df0 movw       r2, #0x1f9
+00032df4 movs       r0, #3
+00032df6 ldr        r3, [pc, #0xa8] ; literal[32ea0]=3c0af504 b'outline_create'
+00032df8 ldr        r1, [pc, #0xa8] ; literal[32ea4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032dfa str        r5, [sp]
+00032dfc bl         #0x44d54
+00032e00 b          #0x32d12
+00032e02 ldr.w      ip, [pc, #0xc8] ; literal[32ecc]=3c0ae5e0 b'NULL pointer'
+00032e06 ldr        r6, [pc, #0xac] ; literal[32eb4]=3c0af350 b'font != NULL'
+00032e08 ldr        r5, [pc, #0xac] ; literal[32eb8]=3c0ae604 b'Asserted at expression: %s (%s)'
+00032e0a movs       r0, #3
+00032e0c movs       r2, #0x9f
+00032e0e ldr        r1, [pc, #0x94] ; literal[32ea4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032e10 strd       r6, ip, [sp, #4]
+00032e14 ldr        r3, [pc, #0xa4] ; literal[32ebc]=3c0af538 b'lv_freetype_outline_lookup'
+00032e16 str        r5, [sp]
+00032e18 bl         #0x44d54
+00032e1c mov        r2, r4
+00032e1e movs       r1, #0x9f
+00032e20 ldr        r0, [pc, #0x80] ; literal[32ea4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032e22 bl         #0x64884
+00032e26 ldr        r5, [pc, #0x98] ; literal[32ec0]=3c0af36c b'LV_FREETYPE_FONT_DSC_HAS_MAGIC_NUM(dsc)'
+00032e28 ldr        r4, [pc, #0x98] ; literal[32ec4]=3c0aecc8 b'Asserted at expression: %s'
+00032e2a movs       r2, #0xa3
+00032e2c movs       r0, #3
+00032e2e ldr        r1, [pc, #0x74] ; literal[32ea4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032e30 strd       r4, r5, [sp]
+00032e34 ldr        r3, [pc, #0x84] ; literal[32ebc]=3c0af538 b'lv_freetype_outline_lookup'
+00032e36 bl         #0x44d54
+00032e3a movs       r2, #0
+00032e3c movs       r1, #0xa3
+00032e3e ldr        r0, [pc, #0x64] ; literal[32ea4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032e40 bl         #0x64884
+00032e44 ldr.w      ip, [pc, #0x84] ; literal[32ecc]=3c0ae5e0 b'NULL pointer'
+00032e48 ldr        r5, [pc, #0x7c] ; literal[32ec8]=3c0af360 b'dsc != NULL'
+00032e4a ldr        r4, [pc, #0x6c] ; literal[32eb8]=3c0ae604 b'Asserted at expression: %s (%s)'
+00032e4c movs       r0, #3
+00032e4e movs       r2, #0xa2
+00032e50 ldr        r1, [pc, #0x50] ; literal[32ea4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032e52 strd       r5, ip, [sp, #4]
+00032e56 ldr        r3, [pc, #0x64] ; literal[32ebc]=3c0af538 b'lv_freetype_outline_lookup'
+00032e58 str        r4, [sp]
+00032e5a bl         #0x44d54
+00032e5e mov        r2, r6
+00032e60 movs       r1, #0xa2
+00032e62 ldr        r0, [pc, #0x40] ; literal[32ea4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032e64 bl         #0x64884
+00032e68 ldr        r6, [pc, #0x60] ; literal[32ecc]=3c0ae5e0 b'NULL pointer'
+00032e6a ldr        r5, [pc, #0x64] ; literal[32ed0]=3c0af2c4 b'ctx != NULL'
+00032e6c ldr        r4, [pc, #0x48] ; literal[32eb8]=3c0ae604 b'Asserted at expression: %s (%s)'
+00032e6e movs       r0, #3
+00032e70 mov.w      r2, #0x1c2
+00032e74 ldr        r1, [pc, #0x2c] ; literal[32ea4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032e76 strd       r5, r6, [sp, #4]
+00032e7a ldr        r3, [pc, #0x24] ; literal[32ea0]=3c0af504 b'outline_create'
+00032e7c str        r4, [sp]
+00032e7e bl         #0x44d54
+00032e82 mov        r2, sl
+00032e84 mov.w      r1, #0x1c2
+00032e88 ldr        r0, [pc, #0x18] ; literal[32ea4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032e8a bl         #0x64884
+00032e8e bl         #0x32828
+00032e92 nop        
+00032e94 mov        r4, sl
+00032e96 ldrsh      r7, [r3, r5]
+00032e98 orrs       ip, r4, #0x22800
+00032e9c usat       ip, #0xa, r8, asr #0xc
+00032ea0 add.w      ip, r4, #0x22800
+00032ea4 .byte      0x78, 0xf2
+00032ea6 subs       r4, #0xa
+00032ea8 ubfx       ip, r4, #0xc, #0xb
+00032eac .byte      0xdc, 0xf3
+00032eae subs       r4, #0xa
+00032eb0 .byte      0xfc, 0xf3
+00032eb2 subs       r4, #0xa
+00032eb4 .byte      0x50, 0xf3
+00032eb6 subs       r4, #0xa
+00032eb8 b          #0x32ac4
+00032eba subs       r4, #0xa
+00032ebc .byte      0x38, 0xf5
+00032ebe subs       r4, #0xa
+00032ec0 bfi        ip, ip, #0xa, #1
+00032ec4 stcl       p12, c3, [r8], {0xa}
+00032ec8 bfi        ip, r0, #0xa, #1
+00032ecc b          #0x32a90
+00032ece subs       r4, #0xa
+00032ed0 movt       ip, #0x430a
+00032ed4 ldr        r6, [pc, #0x40] ; literal[32f18]=3c0ae5e0 b'NULL pointer'
+00032ed6 ldr        r5, [pc, #0x44] ; literal[32f1c]=3c0af41c b'ins_node != NULL'
+00032ed8 ldr        r4, [pc, #0x44] ; literal[32f20]=3c0ae604 b'Asserted at expression: %s (%s)'
+00032eda movs       r2, #0xda
+00032edc movs       r0, #3
+00032ede ldr        r1, [pc, #0x44] ; literal[32f24]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032ee0 strd       r5, r6, [sp, #4]
+00032ee4 ldr        r3, [pc, #0x40] ; literal[32f28]=3c0af538 b'lv_freetype_outline_lookup'
+00032ee6 str        r4, [sp]
+00032ee8 bl         #0x44d54
+00032eec movs       r2, #0
+00032eee movs       r1, #0xda
+00032ef0 ldr        r0, [pc, #0x30] ; literal[32f24]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032ef2 bl         #0x64884
+00032ef6 ldr        r6, [pc, #0x20] ; literal[32f18]=3c0ae5e0 b'NULL pointer'
+00032ef8 ldr        r5, [pc, #0x30] ; literal[32f2c]=3c0af394 b'ret_node != NULL'
+00032efa ldr        r4, [pc, #0x24] ; literal[32f20]=3c0ae604 b'Asserted at expression: %s (%s)'
+00032efc movs       r0, #3
+00032efe movs       r2, #0xb8
+00032f00 ldr        r1, [pc, #0x20] ; literal[32f24]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032f02 strd       r5, r6, [sp, #4]
+00032f06 ldr        r3, [pc, #0x20] ; literal[32f28]=3c0af538 b'lv_freetype_outline_lookup'
+00032f08 str        r4, [sp]
+00032f0a bl         #0x44d54
+00032f0e mov        r2, sb
+00032f10 movs       r1, #0xb8
+00032f12 ldr        r0, [pc, #0x10] ; literal[32f24]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032f14 bl         #0x64884
+00032f18 b          #0x32adc
+00032f1a subs       r4, #0xa
+00032f1c ands       ip, ip, #0x22800
+00032f20 b          #0x32b2c
+00032f22 subs       r4, #0xa
+00032f24 .byte      0x78, 0xf2
+00032f26 subs       r4, #0xa
+00032f28 .byte      0x38, 0xf5
+00032f2a subs       r4, #0xa
+00032f2c .byte      0x94, 0xf3
+00032f2e subs       r4, #0xa
+00032f30 push       {r4, r5, r6, r7, lr}
+00032f32 sub        sp, #0x14
+00032f34 mov        r4, r0
+00032f36 add        r7, sp, #0x10
+00032f38 cbz        r0, #0x32f52
+00032f3a ldr        r4, [r0, #0x10]
+00032f3c cbz        r4, #0x32f94
+00032f3e ldr        r3, [pc, #0x78] ; literal[32fb8]=5f5f4654
+00032f40 ldr        r2, [r4]
+00032f42 cmp        r2, r3
+00032f44 bne        #0x32f76
+00032f46 ldr        r0, [r4, #0x24]
+00032f48 adds       r7, #4
+00032f4a ubfx       r0, r0, #1, #0x19
+00032f4e mov        sp, r7
+00032f50 pop        {r4, r5, r6, r7, pc}
+00032f52 ldr.w      lr, [pc, #0x80] ; literal[32fd4]=3c0ae5e0 b'NULL pointer'
+00032f56 ldr        r6, [pc, #0x64] ; literal[32fbc]=3c0af350 b'font != NULL'
+00032f58 ldr        r5, [pc, #0x64] ; literal[32fc0]=3c0ae604 b'Asserted at expression: %s (%s)'
+00032f5a movs       r0, #3
+00032f5c movs       r2, #0xed
+00032f5e ldr        r1, [pc, #0x64] ; literal[32fc4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032f60 strd       r6, lr, [sp, #4]
+00032f64 ldr        r3, [pc, #0x60] ; literal[32fc8]=3c0af4e4 b'lv_freetype_outline_get_scale'
+00032f66 str        r5, [sp]
+00032f68 bl         #0x44d54
+00032f6c mov        r2, r4
+00032f6e movs       r1, #0xed
+00032f70 ldr        r0, [pc, #0x50] ; literal[32fc4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032f72 bl         #0x64884
+00032f76 ldr        r5, [pc, #0x54] ; literal[32fcc]=3c0af36c b'LV_FREETYPE_FONT_DSC_HAS_MAGIC_NUM(dsc)'
+00032f78 ldr        r4, [pc, #0x54] ; literal[32fd0]=3c0aecc8 b'Asserted at expression: %s'
+00032f7a movs       r2, #0xf0
+00032f7c movs       r0, #3
+00032f7e ldr        r1, [pc, #0x44] ; literal[32fc4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032f80 strd       r4, r5, [sp]
+00032f84 ldr        r3, [pc, #0x40] ; literal[32fc8]=3c0af4e4 b'lv_freetype_outline_get_scale'
+00032f86 bl         #0x44d54
+00032f8a movs       r2, #0
+00032f8c movs       r1, #0xf0
+00032f8e ldr        r0, [pc, #0x34] ; literal[32fc4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032f90 bl         #0x64884
+00032f94 ldr.w      lr, [pc, #0x40] ; literal[32fd8]=3c0af360 b'dsc != NULL'
+00032f98 ldr        r5, [pc, #0x38] ; literal[32fd4]=3c0ae5e0 b'NULL pointer'
+00032f9a ldr        r6, [pc, #0x24] ; literal[32fc0]=3c0ae604 b'Asserted at expression: %s (%s)'
+00032f9c movs       r0, #3
+00032f9e movs       r2, #0xef
+00032fa0 ldr        r1, [pc, #0x20] ; literal[32fc4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032fa2 strd       lr, r5, [sp, #4]
+00032fa6 ldr        r3, [pc, #0x20] ; literal[32fc8]=3c0af4e4 b'lv_freetype_outline_get_scale'
+00032fa8 str        r6, [sp]
+00032faa bl         #0x44d54
+00032fae mov        r2, r4
+00032fb0 movs       r1, #0xef
+00032fb2 ldr        r0, [pc, #0x10] ; literal[32fc4]=3c0af278 b'lvgl/src/extra/libs/freetype/lv_freetype_outline.c'
+00032fb4 bl         #0x64884
+00032fb8 mov        r4, sl
+00032fba ldrsh      r7, [r3, r5]
+00032fbc .byte      0x50, 0xf3
+00032fbe subs       r4, #0xa
+00032fc0 b          #0x32bcc
+00032fc2 subs       r4, #0xa
+00032fc4 .byte      0x78, 0xf2
+00032fc6 subs       r4, #0xa
+00032fc8 .byte      0xe4, 0xf4
+00032fca subs       r4, #0xa
+00032fcc bfi        ip, ip, #0xa, #1
+00032fd0 stcl       p12, c3, [r8], {0xa}
+00032fd4 b          #0x32b98
+00032fd6 subs       r4, #0xa
+00032fd8 bfi        ip, r0, #0xa, #1
+00032fdc push.w     {r4, r5, r6, r7, r8, lr}
+00032fe0 sub        sp, #0x10
+00032fe2 mov        r8, r0
+00032fe4 add        r7, sp, #0x10
+00032fe6 cmp        r0, #0
+00032fe8 beq        #0x330a2
+00032fea mov        r6, r1
+00032fec cmp        r1, #0
+00032fee beq        #0x3307e

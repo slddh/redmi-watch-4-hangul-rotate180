@@ -1,0 +1,302 @@
+{
+  "scope": "全界面路径静态+仿真审计、开机画面双路径回归、16 组触控坐标离线验证与实机验收方法清单",
+  "board_logo_regression": [
+    {
+      "choice": 0,
+      "pixels_checked": 175500,
+      "rotated_180_exact": true
+    },
+    {
+      "choice": 1,
+      "pixels_checked": 175500,
+      "rotated_180_exact": true
+    }
+  ],
+  "startup_logo_regression": [
+    {
+      "bpp": 16,
+      "stride": 390,
+      "pixels_checked": 175500,
+      "ioctls": [
+        10262
+      ],
+      "rotated_180_exact": true
+    },
+    {
+      "bpp": 16,
+      "stride": 398,
+      "pixels_checked": 175500,
+      "ioctls": [
+        10262
+      ],
+      "rotated_180_exact": true
+    },
+    {
+      "bpp": 32,
+      "stride": 390,
+      "pixels_checked": 175500,
+      "ioctls": [
+        10262
+      ],
+      "rotated_180_exact": true
+    },
+    {
+      "bpp": 32,
+      "stride": 398,
+      "pixels_checked": 175500,
+      "ioctls": [
+        10262
+      ],
+      "rotated_180_exact": true
+    }
+  ],
+  "touch_offline_verification": {
+    "flags_stock_0x09": "全部 16 组输入等于输出 (x, y)",
+    "flags_fix_0x2B": "全部 16 组输入精确映射为 (389 - x, 449 - y)",
+    "samples_count": 16,
+    "samples": [
+      {
+        "input": [
+          0,
+          0
+        ],
+        "mapped": [
+          389,
+          449
+        ]
+      },
+      {
+        "input": [
+          389,
+          0
+        ],
+        "mapped": [
+          0,
+          449
+        ]
+      },
+      {
+        "input": [
+          0,
+          449
+        ],
+        "mapped": [
+          389,
+          0
+        ]
+      },
+      {
+        "input": [
+          389,
+          449
+        ],
+        "mapped": [
+          0,
+          0
+        ]
+      },
+      {
+        "input": [
+          195,
+          0
+        ],
+        "mapped": [
+          194,
+          449
+        ]
+      },
+      {
+        "input": [
+          195,
+          449
+        ],
+        "mapped": [
+          194,
+          0
+        ]
+      },
+      {
+        "input": [
+          0,
+          225
+        ],
+        "mapped": [
+          389,
+          224
+        ]
+      },
+      {
+        "input": [
+          389,
+          225
+        ],
+        "mapped": [
+          0,
+          224
+        ]
+      },
+      {
+        "input": [
+          5,
+          225
+        ],
+        "mapped": [
+          384,
+          224
+        ]
+      },
+      {
+        "input": [
+          384,
+          225
+        ],
+        "mapped": [
+          5,
+          224
+        ]
+      },
+      {
+        "input": [
+          195,
+          5
+        ],
+        "mapped": [
+          194,
+          444
+        ]
+      },
+      {
+        "input": [
+          195,
+          444
+        ],
+        "mapped": [
+          194,
+          5
+        ]
+      },
+      {
+        "input": [
+          195,
+          225
+        ],
+        "mapped": [
+          194,
+          224
+        ]
+      },
+      {
+        "input": [
+          194,
+          224
+        ],
+        "mapped": [
+          195,
+          225
+        ]
+      },
+      {
+        "input": [
+          135,
+          165
+        ],
+        "mapped": [
+          254,
+          284
+        ]
+      },
+      {
+        "input": [
+          300,
+          100
+        ],
+        "mapped": [
+          89,
+          349
+        ]
+      }
+    ],
+    "note": "仅验证 AP 主系统 LVGL 触控映射指令 (0x15348)；硬件触摸 IC 原始采样与物理手势轨迹需真机实测。"
+  },
+  "display_paths_audit": {
+    "ap_lv_disp_drv_init_callers": [
+      "0x4a684",
+      "0x55208"
+    ],
+    "caller_analysis": {
+      "0x55208": "唯一物理 /dev/fb0 显示驱动注册入口（安装 fbdev_flush 0x54ef4 -> n65_rotate_flush 0x25ac20，flags=0x2B）。",
+      "0x4a684": "离屏 canvas (lv_img_buf) 虚拟驱动初始化，不绑定 fbdev_flush 或 /dev/fb0，不会触发重复翻转。"
+    },
+    "screen_matrix": [
+      {
+        "screen": "正常主系统（表盘、应用列表、设置、通知、弹窗）",
+        "component": "/data/ota/app/vela_ap.bin",
+        "output_path": "LVGL fbdev_init (0x55208) -> n65_rotate_flush (0x25ac20) -> /dev/fb0",
+        "double_rotation_risk": "无（已关闭 LVGL 内置 sw_rotate，仅在 n65_rotate_flush 翻转一次；canvas 离屏驱动独立）",
+        "offline_status": "离线通过（已验证 8 帧单/双缓冲刷新与 16 组触控坐标）",
+        "device_status": "未验证（未烧录至真机）"
+      },
+      {
+        "screen": "早期板级开机 Logo（256x90 / 384x90）",
+        "component": "/data/ota/app/vela_ap.bin",
+        "output_path": "0x4da9c2 -> 直写 LCDC 控制器 (0x4f0bae)，不经过 LVGL fbdev_flush",
+        "double_rotation_risk": "无（已把索引像素表倒序，不经 LVGL）",
+        "offline_status": "离线通过（2 组板级 Logo 渲染 390x450x3 逐字节等于原画面 180° 旋转）",
+        "device_status": "未验证"
+      },
+      {
+        "screen": "系统启动动画（miui_logo.bin，120x120）",
+        "component": "/data/ota/app/vela_ap.bin + /system/image/miui_logo.bin",
+        "output_path": "0x25ab7c (已重写支持 16/32 位倒序绘制) -> ioctl FBIOPAN_DISPLAY (0x2816)，不经过 fbdev_flush",
+        "double_rotation_risk": "无（只使用原 miui_logo.bin 并在 0x25ab7c 倒序写入，不经 LVGL）",
+        "offline_status": "离线通过（16/32 位 × 390/398 stride 共 4 组全通过，边界异常跳过绘制、非法色深进入原错处理）",
+        "device_status": "未验证"
+      },
+      {
+        "screen": "常亮显示（AOD）",
+        "component": "/data/ota/app/vela_ap.bin + /system/watchface/aod/*",
+        "output_path": "AP 定时回调 0x5e2150 分支走 LVGL 活动页面与重绘；但是否存在低功耗协处理器/独立刷屏路径尚未完全覆盖",
+        "double_rotation_risk": "走主 LVGL 分支时与主系统同路径；AOD 特殊进入/局部刷屏路径未完整仿真",
+        "offline_status": "未验证（仅静态定位 0x5e2150 LVGL 分支，未完整执行 AOD 切换与协处理器/低功耗显示路径）",
+        "device_status": "未验证"
+      },
+      {
+        "screen": "充电画面与低电量提示",
+        "component": "/data/ota/app/vela_ap.bin 及可能位于 /data/ota/boot/vela_bl.bin 的关机充电分支",
+        "output_path": "AP 内 0x443a84 充电温度警告图标走 LVGL 图片接口；但关机充电/极低电量开屏前分支可能由 vela_bl.bin 输出（bl 含 107 处 charge 字符串且 bl 完全未修改）",
+        "double_rotation_risk": "AP 亮屏充电弹窗随主系统旋转；关机充电与极低电路径未修改",
+        "offline_status": "未验证（AP 充电温控分支仅静态定位；vela_bl.bin 关机充电/低电未改且未仿真）",
+        "device_status": "未验证"
+      },
+      {
+        "screen": "OTA 升级界面",
+        "component": "外层引导/升级程序 updater（固件包偏移 92..447636）",
+        "output_path": "独立操作 /dev/fb0（含 /dev/fb0 与 46 处 lcd 字符串），与 AP 独立且在修复镜像中逐字节未改",
+        "double_rotation_risk": "未修改（保持原厂正向 0°）",
+        "offline_status": "未验证/未旋转（已核实 updater 与原厂逐字节一致，升级过程画面不会旋转 180°）",
+        "device_status": "未验证"
+      },
+      {
+        "screen": "工厂/恢复界面",
+        "component": "/data/ota/app/vela_factory.bin",
+        "output_path": "独立 fbdev_init (0x3e5dc) 与独立 fbdev_flush (0x3e124) 及独立触摸映射，在修复镜像中逐字节未改",
+        "double_rotation_risk": "未修改（保持原厂正向 0°）",
+        "offline_status": "未验证/未旋转（已核实 vela_factory.bin 与原厂逐字节一致，未做任何旋转补丁）",
+        "device_status": "未验证"
+      }
+    ],
+    "non_ap_components_byte_identical_to_stock": {
+      "updater": true,
+      "vela_bl": true,
+      "vela_factory": true
+    }
+  },
+  "physical_device_acceptance_checklist": [
+    "1. 物理点击（四角与小按钮）：分别点击屏幕四角（旋转后物理左上/右上/左下/右下对应系统菜单栏、关闭/确认按钮）及表盘/设置列表小控件，确认命中无偏移、无反镜像。",
+    "2. 四方向滑动：分别在表盘页执行物理上滑（控制中心/应用抽屉，视表盘交互方向）、下滑（通知栏）、左滑/右滑（卡片组件），核对滑动跟手方向与画面完全一致。",
+    "3. 长按交互：在主表盘中央长按 1.5 秒以上进入表盘切换编辑页，在通知列表或卡片长按确认长按坐标稳定不漂移。",
+    "4. 边缘手势：从旋转后屏幕物理左边缘向右内滑（返回手势）、物理上边缘向下内滑、物理下边缘向上内滑，确认边缘阈值区间（x<=10 / x>=380 / y<=10 / y>=440）触发正常。",
+    "5. 实体按键与表冠提示：画面与触控旋转 180° 后，侧边物理按键/旋转表冠处于机身相反一侧，需验证按键功能与方向感是否符合预期。",
+    "6. 独立界面目检：重启观察早期板级 Logo 与系统启动动画是否倒正一致；切换 AOD 常亮等待 1 分钟观察是否保持 180°；插拔充电器（亮屏与关机两种状态）并查看低电量提醒是否旋转。"
+  ]
+}

@@ -1,0 +1,291 @@
+00064570 cbnz       r5, #0x645ea
+00064572 lsrs       r3, r3, #0x11
+00064574 ldr.w      pc, [pc, #-0x0] ; literal[64578]=c350239
+00064578 lsls       r1, r7, #8
+0006457a lsrs       r5, r6, #0x10
+0006457c ldr.w      pc, [pc, #-0x0] ; literal[64580]=c4053b9
+00064580 strh       r1, [r7, r6]
+00064582 lsrs       r0, r0, #0x11
+00064584 ldr.w      pc, [pc, #-0x0] ; literal[64588]=c3024a5
+00064588 movs       r4, #0xa5
+0006458a lsrs       r0, r6, #0x10
+0006458c ldr.w      pc, [pc, #-0x0] ; literal[64590]=c3031f9
+00064590 adds       r1, #0xf9
+00064592 lsrs       r0, r6, #0x10
+00064594 ldr.w      pc, [pc, #-0x0] ; literal[64598]=c2f3e35
+00064598 subs       r6, #0x35
+0006459a lsrs       r7, r5, #0x10
+0006459c ldr.w      pc, [pc, #-0x0] ; literal[645a0]=c5efab9
+000645a0 .byte      0xb9, 0xfa
+000645a2 lsrs       r6, r3, #0x11
+000645a4 ldr.w      pc, [pc, #-0x0] ; literal[645a8]=c337169
+000645a8 strb       r1, [r5, #5]
+000645aa lsrs       r3, r6, #0x10
+000645ac ldr.w      pc, [pc, #-0x0] ; literal[645b0]=c303881
+000645b0 subs       r0, #0x81
+000645b2 lsrs       r0, r6, #0x10
+000645b4 ldr.w      pc, [pc, #-0x0] ; literal[645b8]=c5b9e51
+000645b8 ldr        r6, [sp, #0x144]
+000645ba lsrs       r3, r3, #0x11
+000645bc ldr.w      pc, [pc, #-0x0] ; literal[645c0]=c302059
+000645c0 movs       r0, #0x59
+000645c2 lsrs       r0, r6, #0x10
+000645c4 ldr.w      pc, [pc, #-0x0] ; literal[645c8]=c3379f9
+000645c8 ldrb       r1, [r7, #7]
+000645ca lsrs       r3, r6, #0x10
+000645cc ldr.w      pc, [pc, #-0x0] ; literal[645d0]=c2f7f65
+000645d0 ldrb       r5, [r4, #0x1d]
+000645d2 lsrs       r7, r5, #0x10
+000645d4 ldr.w      pc, [pc, #-0x0] ; literal[645d8]=c302d2d
+000645d8 cmp        r5, #0x2d
+000645da lsrs       r0, r6, #0x10
+000645dc ldr.w      pc, [pc, #-0x0] ; literal[645e0]=c5bb991
+000645e0 cbnz       r1, #0x64608
+000645e2 lsrs       r3, r3, #0x11
+000645e4 ldr.w      pc, [pc, #-0x0] ; literal[645e8]=c3036dd
+000645e8 adds       r6, #0xdd
+000645ea lsrs       r0, r6, #0x10
+000645ec ldr.w      pc, [pc, #-0x0] ; literal[645f0]=c5e0619
+000645f0 lsls       r1, r3, #0x18
+000645f2 lsrs       r6, r3, #0x11
+000645f4 ldr.w      pc, [pc, #-0x0] ; literal[645f8]=c3c48c9
+000645f8 ldr        r0, [pc, #0x324] ; literal[64920]=74746573
+000645fa lsrs       r4, r7, #0x10
+000645fc ldr.w      pc, [pc, #-0x0] ; literal[64600]=c2f7e7d
+00064600 ldrb       r5, [r7, #0x19]
+00064602 lsrs       r7, r5, #0x10
+00064604 ldr.w      pc, [pc, #-0x0] ; literal[64608]=c4054dd
+00064608 strb       r5, [r3, r3]
+0006460a lsrs       r0, r0, #0x11
+0006460c ldr.w      pc, [pc, #-0x0] ; literal[64610]=c5b9365
+00064610 str        r3, [sp, #0x194]
+00064612 lsrs       r3, r3, #0x11
+00064614 ldr.w      pc, [pc, #-0x0] ; literal[64618]=c4052e1
+00064618 strh       r1, [r4, r3]
+0006461a lsrs       r0, r0, #0x11
+0006461c ldr.w      pc, [pc, #-0x0] ; literal[64620]=c2fdcb1
+00064620 bgt        #0x64586
+00064622 lsrs       r7, r5, #0x10
+00064624 ldr.w      pc, [pc, #-0x0] ; literal[64628]=c5b9171
+00064628 str        r1, [sp, #0x1c4]
+0006462a lsrs       r3, r3, #0x11
+0006462c ldr.w      pc, [pc, #-0x0] ; literal[64630]=c5b983d
+00064630 ldr        r0, [sp, #0xf4]
+00064632 lsrs       r3, r3, #0x11
+00064634 ldr.w      pc, [pc, #-0x0] ; literal[64638]=c3c7b25
+00064638 ldrb       r5, [r4, #0xc]
+0006463a lsrs       r4, r7, #0x10
+0006463c ldr.w      pc, [pc, #-0x0] ; literal[64640]=c5ddded
+00064640 ble        #0x6461e
+00064642 lsrs       r5, r3, #0x11
+00064644 ldr.w      pc, [pc, #-0x0] ; literal[64648]=c2fdd09
+00064648 ble        #0x6465e
+0006464a lsrs       r7, r5, #0x10
+0006464c ldr.w      pc, [pc, #-0x0] ; literal[64650]=c5b6b71
+00064650 ldr        r1, [r6, #0x34]
+00064652 lsrs       r3, r3, #0x11
+00064654 ldr.w      pc, [pc, #-0x0] ; literal[64658]=c5dcc45
+00064658 ldm        r4!, {r0, r2, r6}
+0006465a lsrs       r5, r3, #0x11
+0006465c ldr.w      pc, [pc, #-0x0] ; literal[64660]=c30383d
+00064660 subs       r0, #0x3d
+00064662 lsrs       r0, r6, #0x10
+00064664 ldr.w      pc, [pc, #-0x0] ; literal[64668]=c2f3df9
+00064668 subs       r5, #0xf9
+0006466a lsrs       r7, r5, #0x10
+0006466c ldr.w      pc, [pc, #-0x0] ; literal[64670]=c383ce5
+00064670 subs       r4, #0xe5
+00064672 lsrs       r0, r7, #0x10
+00064674 ldr.w      pc, [pc, #-0x0] ; literal[64678]=c38c249
+00064678 stm        r2!, {r0, r3, r6}
+0006467a lsrs       r0, r7, #0x10
+0006467c ldr.w      pc, [pc, #-0x0] ; literal[64680]=c2c7e51
+00064680 ldrb       r1, [r2, #0x19]
+00064682 lsrs       r4, r5, #0x10
+00064684 ldr.w      pc, [pc, #-0x0] ; literal[64688]=c3379ad
+00064688 ldrb       r5, [r5, #6]
+0006468a lsrs       r3, r6, #0x10
+0006468c ldr.w      pc, [pc, #-0x0] ; literal[64690]=c5e3139
+00064690 adds       r1, #0x39
+00064692 lsrs       r6, r3, #0x11
+00064694 ldr.w      pc, [pc, #-0x0] ; literal[64698]=c5db095
+00064698 sub        sp, #0x54
+0006469a lsrs       r5, r3, #0x11
+0006469c ldr.w      pc, [pc, #-0x0] ; literal[646a0]=c383ec5
+000646a0 subs       r6, #0xc5
+000646a2 lsrs       r0, r7, #0x10
+000646a4 ldr.w      pc, [pc, #-0x0] ; literal[646a8]=c37d70d
+000646a8 bvc        #0x646c6
+000646aa lsrs       r7, r6, #0x10
+000646ac ldr.w      pc, [pc, #-0x0] ; literal[646b0]=c3c4b79
+000646b0 ldr        r3, [pc, #0x1e4] ; literal[64898]=c2f40dd
+000646b2 lsrs       r4, r7, #0x10
+000646b4 ldr.w      pc, [pc, #-0x0] ; literal[646b8]=c5ef991
+000646b8 ldrsb.w    r0, [r1, #0xc5e]
+000646bc ldr.w      pc, [pc, #-0x0] ; literal[646c0]=c5e34f1
+000646c0 adds       r4, #0xf1
+000646c2 lsrs       r6, r3, #0x11
+000646c4 ldr.w      pc, [pc, #-0x0] ; literal[646c8]=c404f85
+000646c8 ldr        r7, [pc, #0x214] ; literal[648e0]=c2f3d4d
+000646ca lsrs       r0, r0, #0x11
+000646cc ldr.w      pc, [pc, #-0x0] ; literal[646d0]=c383c1d
+000646d0 subs       r4, #0x1d
+000646d2 lsrs       r0, r7, #0x10
+000646d4 ldr.w      pc, [pc, #-0x0] ; literal[646d8]=c2c9175
+000646d8 str        r1, [sp, #0x1d4]
+000646da lsrs       r4, r5, #0x10
+000646dc ldr.w      pc, [pc, #-0x0] ; literal[646e0]=c3c2869
+000646e0 cmp        r0, #0x69
+000646e2 lsrs       r4, r7, #0x10
+000646e4 ldr.w      pc, [pc, #-0x0] ; literal[646e8]=c302f51
+000646e8 cmp        r7, #0x51
+000646ea lsrs       r0, r6, #0x10
+000646ec ldr.w      pc, [pc, #-0x0] ; literal[646f0]=c405735
+000646f0 ldrsb      r5, [r6, r4]
+000646f2 lsrs       r0, r0, #0x11
+000646f4 ldr.w      pc, [pc, #-0x0] ; literal[646f8]=c2f79b9
+000646f8 ldrb       r1, [r7, #6]
+000646fa lsrs       r7, r5, #0x10
+000646fc ldr.w      pc, [pc, #-0x0] ; literal[64700]=c5e0f81
+00064700 lsrs       r1, r0, #0x1e
+00064702 lsrs       r6, r3, #0x11
+00064704 ldr.w      pc, [pc, #-0x0] ; literal[64708]=c303359
+00064708 adds       r3, #0x59
+0006470a lsrs       r0, r6, #0x10
+0006470c ldr.w      pc, [pc, #-0x0] ; literal[64710]=c3c599d
+00064710 ldr        r5, [r3, r6]
+00064712 lsrs       r4, r7, #0x10
+00064714 ldr.w      pc, [pc, #-0x0] ; literal[64718]=c3c1cd1
+00064718 adds       r1, r2, #3
+0006471a lsrs       r4, r7, #0x10
+0006471c ldr.w      pc, [pc, #-0x0] ; literal[64720]=c3489d5
+00064720 ldrh       r5, [r2, #0xe]
+00064722 lsrs       r4, r6, #0x10
+00064724 ldr.w      pc, [pc, #-0x0] ; literal[64728]=c5e10d9
+00064728 asrs       r1, r3, #3
+0006472a lsrs       r6, r3, #0x11
+0006472c ldr.w      pc, [pc, #-0x0] ; literal[64730]=c3c4bb1
+00064730 ldr        r3, [pc, #0x2c4] ; literal[649f8]=69766e65
+00064732 lsrs       r4, r7, #0x10
+00064734 ldr.w      pc, [pc, #-0x0] ; literal[64738]=c2cc76d
+00064738 stm        r7!, {r0, r2, r3, r5, r6}
+0006473a lsrs       r4, r5, #0x10
+0006473c ldr.w      pc, [pc, #-0x0] ; literal[64740]=c5ddd81
+00064740 ble        #0x64646
+00064742 lsrs       r5, r3, #0x11
+00064744 ldr.w      pc, [pc, #-0x0] ; literal[64748]=c2f7e21
+00064748 ldrb       r1, [r4, #0x18]
+0006474a lsrs       r7, r5, #0x10
+0006474c ldr.w      pc, [pc, #-0x0] ; literal[64750]=c5ef9dd
+00064750 .byte      0xdd, 0xf9
+00064752 lsrs       r6, r3, #0x11
+00064754 ldr.w      pc, [pc, #-0x0] ; literal[64758]=c5ebd61
+00064758 pop        {r0, r5, r6, pc}
+0006475a lsrs       r6, r3, #0x11
+0006475c ldr.w      pc, [pc, #-0x0] ; literal[64760]=c2f45ad
+00064760 cmp        sp, r5
+00064762 lsrs       r7, r5, #0x10
+00064764 ldr.w      pc, [pc, #-0x0] ; literal[64768]=c383cf1
+00064768 subs       r4, #0xf1
+0006476a lsrs       r0, r7, #0x10
+0006476c ldr.w      pc, [pc, #-0x0] ; literal[64770]=c5e0841
+00064770 lsrs       r1, r0, #1
+00064772 lsrs       r6, r3, #0x11
+00064774 ldr.w      pc, [pc, #-0x0] ; literal[64778]=c5de391
+00064778 b          #0x64e9e
+0006477a lsrs       r5, r3, #0x11
+0006477c ldr.w      pc, [pc, #-0x0] ; literal[64780]=c349ac1
+00064780 ldr        r2, [sp, #0x304]
+00064782 lsrs       r4, r6, #0x10
+00064784 ldr.w      pc, [pc, #-0x0] ; literal[64788]=c3c52c1
+00064788 strh       r1, [r0, r3]
+0006478a lsrs       r4, r7, #0x10
+0006478c ldr.w      pc, [pc, #-0x0] ; literal[64790]=c5efaed
+00064790 .byte      0xed, 0xfa
+00064792 lsrs       r6, r3, #0x11
+00064794 ldr.w      pc, [pc, #-0x0] ; literal[64798]=c2f4531
+00064798 cmp        r1, r6
+0006479a lsrs       r7, r5, #0x10
+0006479c ldr.w      pc, [pc, #-0x0] ; literal[647a0]=c4050b9
+000647a0 str        r1, [r7, r2]
+000647a2 lsrs       r0, r0, #0x11
+000647a4 ldr.w      pc, [pc, #-0x0] ; literal[647a8]=c38edc1
+000647a8 stcl       p12, c0, [r1, #0xe0]
+000647ac ldr.w      pc, [pc, #-0x0] ; literal[647b0]=c2f44f5
+000647b0 add        sp, lr
+000647b2 lsrs       r7, r5, #0x10
+000647b4 ldr.w      pc, [pc, #-0x0] ; literal[647b8]=c5ba9fd
+000647b8 add        r1, sp, #0x3f4
+000647ba lsrs       r3, r3, #0x11
+000647bc ldr.w      pc, [pc, #-0x0] ; literal[647c0]=30c841
+000647c0 ldm        r0, {r0, r6}
+000647c2 movs       r0, r6
+000647c4 ldr.w      pc, [pc, #-0x0] ; literal[647c8]=c2fd8c5
+000647c8 bhi        #0x64756
+000647ca lsrs       r7, r5, #0x10
+000647cc ldr.w      pc, [pc, #-0x0] ; literal[647d0]=c2fb471
+000647d0 push       {r0, r4, r5, r6}
+000647d2 lsrs       r7, r5, #0x10
+000647d4 ldr.w      pc, [pc, #-0x0] ; literal[647d8]=c5ef981
+000647d8 .byte      0x81, 0xf9
+000647da lsrs       r6, r3, #0x11
+000647dc ldr.w      pc, [pc, #-0x0] ; literal[647e0]=c5efb21
+000647e0 .byte      0x21, 0xfb
+000647e2 lsrs       r6, r3, #0x11
+000647e4 ldr.w      pc, [pc, #-0x0] ; literal[647e8]=c2cc3e5
+000647e8 stm        r3!, {r0, r2, r5, r6, r7}
+000647ea lsrs       r4, r5, #0x10
+000647ec ldr.w      pc, [pc, #-0x0] ; literal[647f0]=c349b0d
+000647f0 ldr        r3, [sp, #0x34]
+000647f2 lsrs       r4, r6, #0x10
+000647f4 ldr.w      pc, [pc, #-0x0] ; literal[647f8]=c2cb6d9
+000647f8 .byte      0xd9, 0xb6
+000647fa lsrs       r4, r5, #0x10
+000647fc ldr.w      pc, [pc, #-0x0] ; literal[64800]=c40581d
+00064800 ldr        r5, [r3, r0]
+00064802 lsrs       r0, r0, #0x11
+00064804 ldr.w      pc, [pc, #-0x0] ; literal[64808]=c5ef971
+00064808 .byte      0x71, 0xf9
+0006480a lsrs       r6, r3, #0x11
+0006480c ldr.w      pc, [pc, #-0x0] ; literal[64810]=307d1d
+00064810 ldrb       r5, [r3, #0x14]
+00064812 movs       r0, r6
+00064814 ldr.w      pc, [pc, #-0x0] ; literal[64818]=c405645
+00064818 ldrsb      r5, [r0, r1]
+0006481a lsrs       r0, r0, #0x11
+0006481c ldr.w      pc, [pc, #-0x0] ; literal[64820]=c5ef9a3
+00064820 vld1.16    {d0[]}, [r3:0x10], lr
+00064824 ldr.w      pc, [pc, #-0x0] ; literal[64828]=c38c1a9
+00064828 stm        r1!, {r0, r3, r5, r7}
+0006482a lsrs       r0, r7, #0x10
+0006482c ldr.w      pc, [pc, #-0x0] ; literal[64830]=c5efab5
+00064830 .byte      0xb5, 0xfa
+00064832 lsrs       r6, r3, #0x11
+00064834 ldr.w      pc, [pc, #-0x0] ; literal[64838]=c5db735
+00064838 .byte      0x35, 0xb7
+0006483a lsrs       r5, r3, #0x11
+0006483c ldr.w      pc, [pc, #-0x0] ; literal[64840]=c3038ad
+00064840 subs       r0, #0xad
+00064842 lsrs       r0, r6, #0x10
+00064844 ldr.w      pc, [pc, #-0x0] ; literal[64848]=c5db145
+00064848 cbz        r5, #0x6485c
+0006484a lsrs       r5, r3, #0x11
+0006484c ldr.w      pc, [pc, #-0x0] ; literal[64850]=c3c4159
+00064850 adcs       r1, r3
+00064852 lsrs       r4, r7, #0x10
+00064854 ldr.w      pc, [pc, #-0x0] ; literal[64858]=c302fed
+00064858 cmp        r7, #0xed
+0006485a lsrs       r0, r6, #0x10
+0006485c ldr.w      pc, [pc, #-0x0] ; literal[64860]=c3c1c7d
+00064860 adds       r5, r7, #1
+00064862 lsrs       r4, r7, #0x10
+00064864 ldr.w      pc, [pc, #-0x0] ; literal[64868]=c302a29
+00064868 cmp        r2, #0x29
+0006486a lsrs       r0, r6, #0x10
+0006486c ldr.w      pc, [pc, #-0x0] ; literal[64870]=c2f455d
+00064870 cmp        r5, fp
+00064872 lsrs       r7, r5, #0x10
+00064874 ldr.w      pc, [pc, #-0x0] ; literal[64878]=c2fddcd
+00064878 ble        #0x64816
+0006487a lsrs       r7, r5, #0x10
+0006487c ldr.w      pc, [pc, #-0x0] ; literal[64880]=c5dcc89

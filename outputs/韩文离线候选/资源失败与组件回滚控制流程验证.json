@@ -1,0 +1,167 @@
+{
+  "scope": "Actual OTA outer controller at 0x67cb8, starting from an injected virtual persisted resource-stage state (step 5, prior component completion mask 0xf6). Actual progress/step state transitions and resource unpack/CRC instructions execute.",
+  "hardware_component_callbacks": "All component upgrade/rollback requests are mocked as successful; no physical flash accessed.",
+  "limitations": [
+    "Earlier signature/space/firmware phases and real persisted-state initialization are not executed in this test",
+    "No power-loss, NAND, actual components, hardware recovery or notification behavior simulated",
+    "Remove/copy-tree primitives and desktop unzip are virtual replacements",
+    "A return value of 1 from this outer function does not distinguish success from failure; actual branch logs and state transitions are inspected"
+  ],
+  "results": [
+    {
+      "file": "n65_1.6.161_hangul_v4_compact.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED",
+      "font_unzip_failure_requested": false,
+      "font_unzip_failure_injected": false,
+      "main_function_return": 1,
+      "success_log": true,
+      "failure_log": false,
+      "rollback_log": false,
+      "mocked_component_rollback_requests": [],
+      "final_font_present": true,
+      "final_font_sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882",
+      "package_still_in_virtual_data": false,
+      "unzip_count": 386,
+      "crc_comparisons": 386,
+      "step_transitions": [
+        {
+          "step": 5,
+          "progress": 0
+        },
+        {
+          "step": 5,
+          "progress": 0
+        },
+        {
+          "step": 7,
+          "progress": 0
+        }
+      ],
+      "instructions": 309866,
+      "hook_calls": {
+        "errno": 5055,
+        "log": 5055,
+        "state_init": 1,
+        "persist_state": 8,
+        "open": 1545,
+        "seek": 2330,
+        "read": 3785,
+        "strlen": 386,
+        "memcpy": 386,
+        "mkdir": 388,
+        "unlink": 1161,
+        "malloc": 1158,
+        "write": 1458,
+        "close": 1545,
+        "free": 1158,
+        "strncpy": 386,
+        "dirname": 386,
+        "snprintf": 386,
+        "unzip_shell": 386,
+        "stat": 386,
+        "udiv64": 386,
+        "crc_update": 1157,
+        "copy_tree": 1,
+        "flash_control": 1,
+        "remove_tree": 1,
+        "reboot": 1
+      }
+    },
+    {
+      "file": "n65_1.6.161_hangul_v4_compact.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED",
+      "font_unzip_failure_requested": true,
+      "font_unzip_failure_injected": true,
+      "main_function_return": 1,
+      "success_log": false,
+      "failure_log": true,
+      "rollback_log": true,
+      "mocked_component_rollback_requests": [
+        {
+          "path": "/system/tp",
+          "type": 7,
+          "mocked_result": 1
+        },
+        {
+          "path": "/system/nfc",
+          "type": 6,
+          "mocked_result": 1
+        },
+        {
+          "path": "/system/gps",
+          "type": 5,
+          "mocked_result": 1
+        },
+        {
+          "path": "/system/sensorhub",
+          "type": 4,
+          "mocked_result": 1
+        },
+        {
+          "path": "/system/boot",
+          "type": 2,
+          "mocked_result": 1
+        },
+        {
+          "path": "/system/app",
+          "type": 1,
+          "mocked_result": 1
+        }
+      ],
+      "final_font_present": false,
+      "final_font_sha256": null,
+      "package_still_in_virtual_data": false,
+      "unzip_count": 383,
+      "crc_comparisons": 383,
+      "step_transitions": [
+        {
+          "step": 5,
+          "progress": 0
+        },
+        {
+          "step": 5,
+          "progress": 0
+        },
+        {
+          "step": 4,
+          "progress": 0
+        },
+        {
+          "step": 4,
+          "progress": 0
+        },
+        {
+          "step": 8,
+          "progress": 0
+        }
+      ],
+      "instructions": 301754,
+      "hook_calls": {
+        "errno": 5034,
+        "log": 5034,
+        "state_init": 1,
+        "persist_state": 15,
+        "open": 1536,
+        "seek": 2317,
+        "read": 3493,
+        "strlen": 384,
+        "memcpy": 384,
+        "mkdir": 385,
+        "unlink": 1152,
+        "malloc": 1151,
+        "write": 1348,
+        "close": 1536,
+        "free": 1151,
+        "strncpy": 384,
+        "dirname": 384,
+        "snprintf": 384,
+        "unzip_shell": 384,
+        "stat": 383,
+        "udiv64": 383,
+        "crc_update": 983,
+        "upgrade_target": 6,
+        "flash_control": 1,
+        "remove_tree": 1,
+        "reboot": 1
+      }
+    }
+  ]
+}

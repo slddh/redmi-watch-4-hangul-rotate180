@@ -1,0 +1,57 @@
+{
+  "renderer": "Desktop FreeType 2.13.2",
+  "hangul_results": [
+    {
+      "pixel_size": 18,
+      "syllables_tested": 11172,
+      "failed": 0,
+      "errors": [],
+      "maximum_bitmap_width_rows_top": [
+        17,
+        19,
+        16
+      ]
+    },
+    {
+      "pixel_size": 24,
+      "syllables_tested": 11172,
+      "failed": 0,
+      "errors": [],
+      "maximum_bitmap_width_rows_top": [
+        23,
+        25,
+        21
+      ]
+    },
+    {
+      "pixel_size": 32,
+      "syllables_tested": 11172,
+      "failed": 0,
+      "errors": [],
+      "maximum_bitmap_width_rows_top": [
+        30,
+        32,
+        27
+      ]
+    },
+    {
+      "pixel_size": 40,
+      "syllables_tested": 11172,
+      "failed": 0,
+      "errors": [],
+      "maximum_bitmap_width_rows_top": [
+        37,
+        40,
+        34
+      ]
+    }
+  ],
+  "original_characters_raster_compared_at_24px": 29414,
+  "original_characters_raster_differences": [],
+  "elapsed_seconds": 4.36,
+  "limitations": [
+    "This is desktop FreeType, not the device renderer",
+    "No result for device partition space, cache memory or actual notification fallback",
+    "No conjoining Jamo/decomposed Korean shaping validation"
+  ]
+}

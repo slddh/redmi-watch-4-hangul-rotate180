@@ -1,0 +1,86 @@
+{
+  "scope": "最终交付复核：只读镜像哈希 + 主机侧 Ed25519 验签 + 现有独立核验报告存在性",
+  "firmware_sha256": "3628a9592664a5d9115c8e2ad0c2ad7427312c80c91d9d35fb0bbf7b384f0c1d",
+  "firmware_size_bytes": 53047840,
+  "manifest": {
+    "stock_full": {
+      "path": "outputs/原始固件备份/lchz.watch.n65_v1.6.161_full_9fd4c846.bin",
+      "size_bytes": 52606287,
+      "sha256": "9fd4c84674c968640bb5f95c563f5232a4649ebacbab90597adfd74c9351a9c2",
+      "matches_reference": true
+    },
+    "hangul_v4": {
+      "path": "outputs/韩文离线候选/n65_1.6.161_hangul_v4_compact.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED",
+      "size_bytes": 53052271,
+      "sha256": "e3ba9a487c44d8fe49b9919c73693a6c3750f51f8e5647dce01a380edbd6d11c",
+      "matches_reference": true
+    },
+    "v5_rotate180": {
+      "path": "outputs/韩文离线候选/n65_1.6.161_hangul_v5_rotate180.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED",
+      "size_bytes": 53051625,
+      "sha256": "74de191cc5da1eedf4e50a6a61f11c205beb94b5e0e8f43641ab84caf71d351d",
+      "matches_reference": true
+    },
+    "unsigned_fix": {
+      "path": "outputs/韩文离线候选/n65_1.6.161_hangul_rotate180_refresh_fix.bin.UNSIGNED_DO_NOT_FLASH",
+      "size_bytes": 53047840,
+      "sha256": "3628a9592664a5d9115c8e2ad0c2ad7427312c80c91d9d35fb0bbf7b384f0c1d",
+      "matches_reference": true
+    },
+    "rebuilt_fix": {
+      "path": "outputs/独立核验_20261127/artifacts/n65_1.6.161_hangul_rotate180_refresh_fix_rebuilt.bin.UNSIGNED_DO_NOT_FLASH",
+      "size_bytes": 53047840,
+      "sha256": "3628a9592664a5d9115c8e2ad0c2ad7427312c80c91d9d35fb0bbf7b384f0c1d",
+      "matches_reference": true
+    },
+    "ed25519_public_key": {
+      "path": "outputs/韩文离线候选/host_signature_rotate180/firmware.ed25519.pub.pem",
+      "size_bytes": 113,
+      "sha256": "c6ead84dc5cb76d22d6205ea0661f0c5019c38ddd066abc2944ecf353c4a0615",
+      "matches_reference": true
+    },
+    "ed25519_signature": {
+      "path": "outputs/韩文离线候选/host_signature_rotate180/firmware.ed25519.sig",
+      "size_bytes": 64,
+      "sha256": "6e59d34d8ee336a73c15a9595db9c186d7adf495743594cb4683fe2d24257fdb",
+      "matches_reference": true
+    }
+  },
+  "host_signature": {
+    "algorithm": "Ed25519 (一次性密钥，私钥未保存)",
+    "covers": "整份镜像的原始字节",
+    "purpose": "仅电脑端核验镜像完整性；不等同设备 OTA 签名，不赋予刷写资格",
+    "openssl_real_image_verified": true,
+    "openssl_message": "Signature Verified Successfully",
+    "openssl_negative_control_rejected": true,
+    "ota_signature_slot_empty_256_bytes": true,
+    "device_flashable": false
+  },
+  "rebuild": {
+    "byte_identical_to_historical_unsigned_fix": true
+  },
+  "independent_audit_reports": {
+    "baseline": {
+      "path": "outputs/独立核验_20261127/reports/01_baseline_audit.json",
+      "exists": true
+    },
+    "font_emoji": {
+      "path": "outputs/独立核验_20261127/reports/02_font_and_emoji_audit.json",
+      "exists": true
+    },
+    "refresh": {
+      "path": "outputs/独立核验_20261127/reports/03_refresh_and_timing_verify.json",
+      "exists": true
+    },
+    "screens_touch": {
+      "path": "outputs/独立核验_20261127/reports/04_screens_and_touch_audit.json",
+      "exists": true
+    },
+    "rebuild_recovery": {
+      "path": "outputs/独立核验_20261127/reports/05_rebuild_and_recovery_audit.json",
+      "exists": true
+    }
+  },
+  "conclusion": "全部只读校验通过：镜像哈希一致、重建产物逐字节相同、主机侧 Ed25519 验签通过且篡改被拒绝。OTA 签名槽仍为空，产物仍不可刷写。",
+  "all_checks_passed": true
+}

@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('work/probe_oronbox_daemon.py');s=p.read_text(encoding='utf-8-sig');s=s.replace("if p.returncode:r['result']=", "r['error_categories']=[x for x in ['No such file','FileSystemException','SocketException','Connection refused','protocol','discovery','endpoint','Unable to connect'] if x.lower() in p.stderr.decode('utf8',errors='replace').lower()]\nif p.returncode:r['result']=");Path('work/probe_oronbox_daemon_detail.py').write_text(s,encoding='utf8')

@@ -1,0 +1,293 @@
+00038c8a ldrd      r2, r3, [r7, #0xc]
+00038c8e cmp       r2, r3
+00038c90 blo       #0x38cba
+00038c92 mov       r0, r8
+00038c94 bl        #0x3e280
+00038c98 mov       r0, r6
+00038c9a bl        #0x3e280
+00038c9e movs      r0, #6
+00038ca0 ldr       r1, [pc, #0x204] ; literal[38ea8]=3c004e98 b'verify start...\n'
+00038ca2 bl        #0x30858
+00038ca6 movs      r1, #1
+00038ca8 ldr       r0, [r4, #0x4c]
+00038caa bl        #0x3f2f0
+00038cae subs.w    sl, r0, #0
+00038cb2 bge       #0x38d2e
+00038cb4 ldr       r2, [r4, #0x4c]
+00038cb6 ldr       r1, [pc, #0x1f4] ; literal[38eac]=3c004ea9 b'open2 dev %s error\n\n'
+00038cb8 b         #0x38c18
+00038cba add.w     r1, r2, #0x19000
+00038cbe cmp       r1, r3
+00038cc0 ite       lo
+00038cc2 movlo.w   r2, #0x19000
+00038cc6 subhs     r2, r3, r2
+00038cc8 mov       r1, r5
+00038cca mov       r0, r8
+00038ccc str       r2, [r7, #4]
+00038cce bl        #0x3f468
+00038cd2 ldr       r2, [r7, #4]
+00038cd4 mov       r3, r0
+00038cd6 cmp       r2, r0
+00038cd8 beq       #0x38ce8
+00038cda str       r2, [sp]
+00038cdc ldr       r1, [pc, #0x1d0] ; literal[38eb0]=3c004e20 b'copy rerror: offset=%lu, %d != %d\n'
+00038cde ldr       r2, [r7, #0xc]
+00038ce0 movs      r0, #4
+00038ce2 bl        #0x30858
+00038ce6 b         #0x38c4e
+00038ce8 ldr       r2, [r7, #0xc]
+00038cea cbnz      r2, #0x38d00
+00038cec ldr       r3, [pc, #0x1c4] ; literal[38eb4]=be57ec1c
+00038cee ldr.w     sb, [r5]
+00038cf2 str       r0, [r7, #4]
+00038cf4 str       r3, [r5]
+00038cf6 mov       r1, sl
+00038cf8 movs      r0, #6
+00038cfa bl        #0x30858
+00038cfe ldr       r3, [r7, #4]
+00038d00 mov       r2, r3
+00038d02 mov       r1, r5
+00038d04 mov       r0, r6
+00038d06 str       r3, [r7, #4]
+00038d08 bl        #0x3fca4
+00038d0c ldr       r3, [r7, #4]
+00038d0e cmp       r3, r0
+00038d10 beq       #0x38d1c
+00038d12 str       r3, [sp]
+00038d14 ldr       r2, [r7, #0xc]
+00038d16 mov       r3, r0
+00038d18 ldr       r1, [pc, #0x19c] ; literal[38eb8]=3c004e50 b'copy werror: offset=%lu, %d != %d\n'
+00038d1a b         #0x38ce0
+00038d1c ldr       r2, [r7, #0xc]
+00038d1e mov       r1, fp
+00038d20 add       r2, r3
+00038d22 movs      r0, #6
+00038d24 str       r3, [sp]
+00038d26 str       r2, [r7, #0xc]
+00038d28 bl        #0x30858
+00038d2c b         #0x38c8a
+00038d2e movs      r6, #0
+00038d30 mov.w     r8, #-1
+00038d34 movs      r2, #0
+00038d36 movs      r3, #0
+00038d38 str       r6, [sp]
+00038d3a bl        #0x3ef10
+00038d3e str       r6, [r7, #0xc]
+00038d40 ldrd      r3, r6, [r7, #0xc]
+00038d44 cmp       r3, r6
+00038d46 bhs       #0x38d70
+00038d48 add.w     r2, r3, #0x19000
+00038d4c cmp       r2, r6
+00038d4e ite       lo
+00038d50 movlo.w   r6, #0x19000
+00038d54 subhs     r6, r6, r3
+00038d56 mov       r2, r6
+00038d58 mov       r1, r5
+00038d5a mov       r0, sl
+00038d5c bl        #0x3f468
+00038d60 subs      r3, r0, #0
+00038d62 bgt       #0x38d90
+00038d64 movs      r0, #4
+00038d66 ldr       r2, [r7, #0xc]
+00038d68 ldr       r1, [pc, #0x150] ; literal[38ebc]=3c004e25 b'rerror: offset=%lu, %d != %d\n'
+00038d6a str       r6, [sp]
+00038d6c bl        #0x30858
+00038d70 mov       r0, sl
+00038d72 bl        #0x3e280
+00038d76 mov       r0, r5
+00038d78 bl        #0x32648
+00038d7c mvn.w     r3, r8
+00038d80 ldr       r2, [r7, #8]
+00038d82 cmp       r3, r2
+00038d84 beq       #0x38daa
+00038d86 movs      r0, #4
+00038d88 ldr       r1, [pc, #0x134] ; literal[38ec0]=3c004ebe b'crc error: 0x%lx != 0x%lx\n'
+00038d8a bl        #0x30858
+00038d8e b         #0x38bca
+00038d90 ldr       r2, [r7, #0xc]
+00038d92 cbnz      r2, #0x38d98
+00038d94 str.w     sb, [r5]
+00038d98 add       r2, r3
+00038d9a str       r2, [r7, #0xc]
+00038d9c mov       r1, r3
+00038d9e mov       r2, r8
+00038da0 mov       r0, r5
+00038da2 bl        #0x2cb10
+00038da6 mov       r8, r0
+00038da8 b         #0x38d40
+00038daa movs      r0, #6
+00038dac ldr       r1, [pc, #0x114] ; literal[38ec4]=3c004ed9 b'verify ok!\n'
+00038dae bl        #0x30858
+00038db2 bl        #0x38668
+00038db6 movs      r0, #0
+00038db8 bl        #0x2ad60
+00038dbc movs      r0, #2
+00038dbe movs      r3, #0x1c
+00038dc0 mul       r5, r3, r0
+00038dc4 adds      r3, r4, r5
+00038dc6 ldr       r2, [r3, #0x18]
+00038dc8 movs      r0, #6
+00038dca ldr       r1, [pc, #0xfc] ; literal[38ec8]=3c004fb8 b'jump to %s\n\n'
+00038dcc bl        #0x30858
+00038dd0 bl        #0xaa8
+00038dd4 bl        #0x5f8a4
+00038dd8 ldr       r3, [r4, r5]
+00038dda adds      r3, #0x10
+00038ddc orr       r3, r3, #1
+00038de0 blx       r3
+00038de2 ldr       r3, [pc, #0xe8] ; literal[38ecc]=200078b8
+00038de4 ldr       r2, [r3]
+00038de6 ldr.w     r3, [r7, #0xa4]
+00038dea eors      r2, r3
+00038dec mov.w     r3, #0
+00038df0 beq.w     #0x38fd0
+00038df4 bl        #0x5fcb0
+00038df8 movs      r2, #2
+00038dfa strb.w    r2, [r7, #0x75]
+00038dfe movs      r2, #4
+00038e00 cmp       r3, #0xff
+00038e02 strb.w    r2, [r7, #0x76]
+00038e06 bne.w     #0x38be8
+00038e0a add.w     r0, r7, #0x74
+00038e0e bl        #0x3d3e8
+00038e12 ldrb.w    r5, [r7, #0x75]
+00038e16 ands      r5, r5, #0xfd
+00038e1a bne       #0x38e52
+00038e1c movs      r0, #6
+00038e1e ldr       r1, [pc, #0xb0] ; literal[38ed0]=3c004f08 b'load factory bin\r\n\n'
+00038e20 bl        #0x30858
+00038e24 ldr       r3, [r4, #0x2c]
+00038e26 cbz       r3, #0x38e52
+00038e28 mov       r1, r5
+00038e2a movs      r0, #1
+00038e2c bl        #0x3856c
+00038e30 movs      r0, #6
+00038e32 ldr       r2, [r4, #0x2c]
+00038e34 ldr       r1, [pc, #0x9c] ; literal[38ed4]=3c004f1c b'open %s \n\n'
+00038e36 bl        #0x30858
+00038e3a movs      r1, #1
+00038e3c ldr       r0, [r4, #0x2c]
+00038e3e bl        #0x3f2f0
+00038e42 subs.w    r8, r0, #0
+00038e46 bge       #0x38ef0
+00038e48 movs      r0, #4
+00038e4a ldr       r2, [r4, #0x2c]
+00038e4c ldr       r1, [pc, #0x88] ; literal[38ed8]=3c004f27 b'open %s failed \n\n'
+00038e4e bl        #0x30858
+00038e52 add.w     r0, r7, #0x84
+00038e56 bl        #0x3d394
+00038e5a cmp       r0, #0
+00038e5c beq.w     #0x389c6
+00038e60 ldrb.w    r3, [r7, #0x97]
+00038e64 cmp       r3, #0x50
+00038e66 bne.w     #0x389c6
+00038e6a movs      r0, #6
+00038e6c ldr       r1, [pc, #0x6c] ; literal[38edc]=3c004fa2 b'exit assamble mode\r\n\n'
+00038e6e bl        #0x30858
+00038e72 movs      r3, #0x46
+00038e74 add.w     r0, r7, #0x84
+00038e78 strb.w    r3, [r7, #0x97]
+00038e7c bl        #0x3d31c
+00038e80 b         #0x389c6
+00038e82 nop       
+00038e84 ldr       r5, [pc, #0x324] ; literal[391ac]=eb040903
+00038e86 subs      r4, #0
+00038e88 ldr       r5, [pc, #0x364] ; literal[391f0]=93004652
+00038e8a subs      r4, #0
+00038e8c ldr       r6, [pc, #0x394] ; literal[39224]=f7f74643
+00038e8e subs      r4, #0
+00038e90 cdp2      p12, #2, c3, c8, c0, #0
+00038e94 .byte     0x8b, 0xf7
+00038e96 subs      r4, #0
+00038e98 ldr       r5, [pc, #0x3a8] ; literal[39244]=458b68e1
+00038e9a subs      r4, #0
+00038e9c strb      r7, [r0, r5]
+00038e9e subs      r4, #0
+00038ea0 ldr       r5, [pc, #0x3e8] ; literal[3928c]=3c0051ed b'mm_dump[%ld] node:%lx[%d] size:0x%x flink:%lx blink:%lx\n'
+00038ea2 subs      r4, #0
+00038ea4 ldr       r6, [pc, #0x38] ; literal[38ee0]=3c004e43 b'write magic\n'
+00038ea6 subs      r4, #0
+00038ea8 ldr       r6, [pc, #0x260] ; literal[3910c]=f1070118
+00038eaa subs      r4, #0
+00038eac ldr       r6, [pc, #0x2a4] ; literal[39154]=45644623
+00038eae subs      r4, #0
+00038eb0 ldr       r6, [pc, #0x80] ; literal[38f34]=fc90f7f7
+00038eb2 subs      r4, #0
+00038eb4 .byte     0x1c, 0xec
+00038eb6 bkpt      #0x57
+00038eb8 ldr       r6, [pc, #0x140] ; literal[38ffc]=af004b1a
+00038eba subs      r4, #0
+00038ebc ldr       r6, [pc, #0x94] ; literal[38f54]=70d169e2
+00038ebe subs      r4, #0
+00038ec0 ldr       r6, [pc, #0x2f8] ; literal[391bc]=45891009
+00038ec2 subs      r4, #0
+00038ec4 ldr       r6, [pc, #0x364] ; literal[3922c]=7f00f1b0
+00038ec6 subs      r4, #0
+00038ec8 ldr       r7, [pc, #0x2e0] ; literal[391ac]=eb040903
+00038eca subs      r4, #0
+00038ecc ldrb      r0, [r7, #2]
+00038ece movs      r0, #0
+00038ed0 ldr       r7, [pc, #0x20] ; literal[38ef4]=23009300
+00038ed2 subs      r4, #0
+00038ed4 ldr       r7, [pc, #0x70] ; literal[38f48]=705169e2
+00038ed6 subs      r4, #0
+00038ed8 ldr       r7, [pc, #0x9c] ; literal[38f78]=5100f041
+00038eda subs      r4, #0
+00038edc ldr       r7, [pc, #0x288] ; literal[39168]=2102e9cd
+00038ede subs      r4, #0
+00038ee0 ldr       r6, [pc, #0x10c] ; literal[38ff0]=3c004e43 b'write magic\n'
+00038ee2 subs      r4, #0
+00038ee4 ldr       r6, [pc, #0x1cc] ; literal[390b4]=bd8046bd
+00038ee6 subs      r4, #0
+00038ee8 cmp       r3, #0
+00038eea beq       #0x38e12
+00038eec movs      r3, #0
+00038eee b         #0x38bea
+00038ef0 movs      r3, #2
+00038ef2 movs      r2, #0
+00038ef4 str       r3, [sp]
+00038ef6 movs      r3, #0
+00038ef8 bl        #0x3ef10
+00038efc mov       r6, r0
+00038efe mov       sb, r1
+00038f00 mov       r2, r0
+00038f02 mov       r3, r1
+00038f04 movs      r0, #6
+00038f06 ldr       r1, [pc, #0xd4] ; literal[38fdc]=3c004f39 b'file size %lld \n\n'
+00038f08 bl        #0x30858
+00038f0c cmp       r6, #1
+00038f0e sbcs      sb, sb, #0
+00038f12 bge       #0x38f1c
+00038f14 mov       r0, r8
+00038f16 bl        #0x3e280
+00038f1a b         #0x38e52
+00038f1c movs      r3, #0
+00038f1e movs      r2, #0
+00038f20 mov       r0, r8
+00038f22 str       r5, [sp]
+00038f24 bl        #0x3ef10
+00038f28 ldr       r3, [r4, #0x20]
+00038f2a cmp       r6, r3
+00038f2c bls       #0x38fb8
+00038f2e mov       r2, r6
+00038f30 movs      r0, #4
+00038f32 ldr       r1, [pc, #0xac] ; literal[38fe0]=3c004f4b b'code size error %lu > %lu\n\n'
+00038f34 bl        #0x30858
+00038f38 b         #0x38f14
+00038f3a cbnz      r5, #0x38f5e
+00038f3c mov.w     r3, #0x1c
+00038f40 movs      r1, #0xec
+00038f42 ldr       r2, [r4, #0x1c]
+00038f44 movs      r0, #6
+00038f46 strb      r3, [r2]
+00038f48 ldr       r2, [r4, #0x1c]
+00038f4a strb      r1, [r2, #1]
+00038f4c movs      r1, #0x57
+00038f4e ldr       r2, [r4, #0x1c]
+00038f50 strb      r1, [r2, #2]
+00038f52 movs      r1, #0xbe
+00038f54 ldr       r2, [r4, #0x1c]
+00038f56 strb      r1, [r2, #3]
+00038f58 mov       r1, sl
+00038f5a bl        #0x30858
+00038f5e mov       r2, r5

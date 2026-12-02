@@ -1,0 +1,29 @@
+{
+  "original_sha256": "f9cdfc0152ccb644e0a6a38bbfcd869a079065eb56152ff03b3661a8af8f8551",
+  "donor_sha256": "76f45ef4a6bcff344c837c95a7dcc26e017e38b5846d5ae0cdcb5b86be2e2d31",
+  "output_sha256": "7869484f06b680004bc6716095567ebb2caad88b5b80cdfd4e9041402e152d5b",
+  "output_size": 12765180,
+  "original_codepoints": 29414,
+  "added_codepoints": 11265,
+  "added_modern_syllables": 11172,
+  "added_compatibility_jamo": 93,
+  "old_glyph_count": 29602,
+  "new_glyph_count": 40867,
+  "new_outline_y_min": -177,
+  "new_outline_y_max": 837,
+  "checks": {
+    "original_glyph_order_prefix_unchanged": true,
+    "original_vmetrics_preserved": true,
+    "original_cmap_preserved": true,
+    "original_hmetrics_preserved": true,
+    "original_glyph_bytes_preserved": true,
+    "all_modern_hangul_present": true,
+    "original_line_metrics_preserved": true
+  },
+  "limitations": [
+    "No added U+1100-11FF conjoining Jamo; donor does not cover it",
+    "Donor layout/GPOS/GSUB and hinting not imported; decomposed Korean shaping not validated",
+    "System notification renderer and device memory not tested",
+    "MiSans base and Nanum donor have separate licenses; local experiment only"
+  ]
+}

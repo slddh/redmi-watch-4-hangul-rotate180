@@ -1,0 +1,1354 @@
+{
+  "path": "C:\\Users\\HU\\Downloads\\lchz.watch.n65_v1.6.161_full_9fd4c846.bin",
+  "size": 52606287,
+  "sha256": "9fd4c84674c968640bb5f95c563f5232a4649ebacbab90597adfd74c9351a9c2",
+  "header_hex": "605a5a7e312e362e313631000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000824c9b01000000005c00000038d4060098d40600afdf1b03ffffffff0000040000000000d0d20e2c13480047134880f30888134880f30a88002080f31488bff36f8f00f03dfd00f067fc00f011fd0d490d4a0e4b9a42bebf51f8040b42f8040bf8e70b490b4a00209142bcbf41f8040bfae766f0a7fc00001500080c0000162000f41520d0d20e2c44bc002044bc002044bc002044bc0020000000000000000000000000000000000000000000000000000000000000000000000000",
+  "tail_hex": "b622750c0b1742b835c462a11f636618f9bc60f7a07848727d7b4306b62c6403cf017c91c04906ec7c7fd1a1cd36ccfde9b4c34f7ed81fcbb5870a91a4f573e6ce319c5b4dd26e7f007c18ca9bcf044ae7a8a62b37418f443dc98fd27861313ebab3f4b7c1647f3511590279481ec7a1fb876a3ec5a5e693f8685eee805a5a7e",
+  "signatures": {
+    "zip": {
+      "count": 398,
+      "offsets": [
+        269216,
+        498540,
+        528657,
+        554571,
+        579771,
+        605671,
+        1761001,
+        2849982,
+        3068193,
+        3307848,
+        3511923,
+        7432869,
+        9045912,
+        9199243,
+        9325226,
+        9648268,
+        10030276,
+        10036457,
+        10122322,
+        10141505,
+        10168908,
+        10188311,
+        10391083,
+        10807987,
+        10808901,
+        10821164,
+        10829729,
+        10859112,
+        10868282,
+        10875174,
+        10881295,
+        10892205,
+        10899761,
+        10910645,
+        10917079,
+        10924210,
+        10934417,
+        10967934,
+        11000019,
+        11007710,
+        11017893,
+        11032262,
+        11062552,
+        11072199,
+        11089626,
+        11100547,
+        11109403,
+        11123268,
+        11135954,
+        11149509,
+        11155398,
+        11164322,
+        11177294,
+        11196547,
+        11202706,
+        11237113,
+        11267474,
+        11276528,
+        11317579,
+        11326831,
+        11343392,
+        11348629,
+        11358988,
+        11365011,
+        11374692,
+        11397604,
+        11407738,
+        11415174,
+        11428993,
+        11437949,
+        11450984,
+        11463830,
+        11470940,
+        11482301,
+        11491797,
+        11500141,
+        11509811,
+        11516051,
+        11546653,
+        11559182
+      ]
+    },
+    "gzip": {
+      "count": 2,
+      "offsets": [
+        21814909,
+        35426248
+      ]
+    },
+    "xz": {
+      "count": 0,
+      "offsets": []
+    },
+    "squashfs": {
+      "count": 0,
+      "offsets": []
+    },
+    "romfs": {
+      "count": 2,
+      "offsets": [
+        85673,
+        98872
+      ]
+    },
+    "elf": {
+      "count": 0,
+      "offsets": []
+    },
+    "ttf": {
+      "count": 39,
+      "offsets": [
+        43183,
+        53115,
+        59356,
+        98637,
+        98749,
+        98753,
+        111464,
+        111524,
+        111560,
+        111572,
+        116235,
+        125843,
+        126012,
+        126036,
+        126111,
+        126128,
+        126144,
+        126239,
+        127687,
+        127759,
+        127779,
+        127791,
+        127803,
+        146191,
+        10808831,
+        12852253,
+        12852657,
+        12852926,
+        12853337,
+        12853769,
+        12854179,
+        12854268,
+        12854594,
+        12854609,
+        12855029,
+        12855475,
+        12855883,
+        12856283,
+        21424713
+      ]
+    },
+    "otf": {
+      "count": 0,
+      "offsets": []
+    },
+    "woff": {
+      "count": 0,
+      "offsets": []
+    },
+    "ttc": {
+      "count": 0,
+      "offsets": []
+    },
+    "png": {
+      "count": 0,
+      "offsets": []
+    }
+  },
+  "resource_strings": [
+    {
+      "offset": 0,
+      "text": "`ZZ~1.6.161"
+    },
+    {
+      "offset": 2156,
+      "text": "1.6.161"
+    },
+    {
+      "offset": 2220,
+      "text": "CONBINE_LTALM035_T1.6.161_04260028"
+    },
+    {
+      "offset": 53210,
+      "text": "    %s buffer, total %d, pending %d"
+    },
+    {
+      "offset": 57814,
+      "text": "Total Size"
+    },
+    {
+      "offset": 57825,
+      "text": "Total Blks"
+    },
+    {
+      "offset": 58080,
+      "text": "chip/bes_irq.c"
+    },
+    {
+      "offset": 58134,
+      "text": "chip/bes_serial.c"
+    },
+    {
+      "offset": 58201,
+      "text": "bes_dmarxfree"
+    },
+    {
+      "offset": 58292,
+      "text": "chip/bes_tickless.c"
+    },
+    {
+      "offset": 58312,
+      "text": "chip/bes_tickless_alarm.c"
+    },
+    {
+      "offset": 58384,
+      "text": "chip/bes_oneshot.c"
+    },
+    {
+      "offset": 58403,
+      "text": "chip/bes_freerun.c"
+    },
+    {
+      "offset": 58521,
+      "text": "OTA REBOOT happens!!!"
+    },
+    {
+      "offset": 58584,
+      "text": "Crash happened from bes m33 wdt!!!"
+    },
+    {
+      "offset": 58620,
+      "text": "Crash happened from bes a7 wdt!!!"
+    },
+    {
+      "offset": 58752,
+      "text": "chip/bes_rtc.c"
+    },
+    {
+      "offset": 58952,
+      "text": "chip/bes_flash.c"
+    },
+    {
+      "offset": 59068,
+      "text": "/dev/bes_flash"
+    },
+    {
+      "offset": 59364,
+      "text": "flash_ota"
+    },
+    {
+      "offset": 59659,
+      "text": "chip/bes_flash_sec.c"
+    },
+    {
+      "offset": 59788,
+      "text": "/dev/bes_flash_sec"
+    },
+    {
+      "offset": 60032,
+      "text": "%s: ### bes_nand_bread blk:[%d] page:[%d] correct_cnt[%d]"
+    },
+    {
+      "offset": 60233,
+      "text": "%s: ### bes_nand_isbad block_no [%lld][%d]"
+    },
+    {
+      "offset": 60277,
+      "text": "%s: ### bes_nand_markbad block_no [%lld][%d]"
+    },
+    {
+      "offset": 60339,
+      "text": "bes_nand%d"
+    },
+    {
+      "offset": 60350,
+      "text": "bes_nand_sectorerase"
+    },
+    {
+      "offset": 60371,
+      "text": "bes_nand_bread"
+    },
+    {
+      "offset": 60386,
+      "text": "bes_nand_bwrite"
+    },
+    {
+      "offset": 60402,
+      "text": "bes_nand_isbad"
+    },
+    {
+      "offset": 60417,
+      "text": "bes_nand_markbad"
+    },
+    {
+      "offset": 60434,
+      "text": "bes_nand_bread"
+    },
+    {
+      "offset": 60449,
+      "text": "bes_nand_bwrite"
+    },
+    {
+      "offset": 64915,
+      "text": "ota_gui thread run"
+    },
+    {
+      "offset": 65093,
+      "text": "ota_gui progress %lu"
+    },
+    {
+      "offset": 65115,
+      "text": "/system/image/ota/percent.bin"
+    },
+    {
+      "offset": 65145,
+      "text": "/system/image/ota/num1.bin"
+    },
+    {
+      "offset": 65172,
+      "text": "/system/image/ota/num0.bin"
+    },
+    {
+      "offset": 65199,
+      "text": "/system/image/ota/update_ok_zh.bin"
+    },
+    {
+      "offset": 65234,
+      "text": "/system/image/ota/update_ok_ft.bin"
+    },
+    {
+      "offset": 65269,
+      "text": "/system/image/ota/update_ok_en.bin"
+    },
+    {
+      "offset": 65304,
+      "text": "/system/image/ota/updateing_zh.bin"
+    },
+    {
+      "offset": 65339,
+      "text": "/system/image/ota/updateing_ft.bin"
+    },
+    {
+      "offset": 65374,
+      "text": "/system/image/ota/updateing_en.bin"
+    },
+    {
+      "offset": 65409,
+      "text": "ota_gui thread create"
+    },
+    {
+      "offset": 65466,
+      "text": "ota_thread create failed"
+    },
+    {
+      "offset": 65492,
+      "text": "ota_gui"
+    },
+    {
+      "offset": 65500,
+      "text": "/system/image/ota/num2.bin"
+    },
+    {
+      "offset": 65527,
+      "text": "/system/image/ota/num3.bin"
+    },
+    {
+      "offset": 65554,
+      "text": "/system/image/ota/num4.bin"
+    },
+    {
+      "offset": 65581,
+      "text": "/system/image/ota/num5.bin"
+    },
+    {
+      "offset": 65608,
+      "text": "/system/image/ota/num6.bin"
+    },
+    {
+      "offset": 65635,
+      "text": "/system/image/ota/num7.bin"
+    },
+    {
+      "offset": 65662,
+      "text": "/system/image/ota/num8.bin"
+    },
+    {
+      "offset": 65689,
+      "text": "/system/image/ota/num9.bin"
+    },
+    {
+      "offset": 65787,
+      "text": "total progress %ld%%"
+    },
+    {
+      "offset": 66055,
+      "text": "vela_ap.bin"
+    },
+    {
+      "offset": 66134,
+      "text": "vela_bl.bin"
+    },
+    {
+      "offset": 66196,
+      "text": "vela_sensor.bin"
+    },
+    {
+      "offset": 66521,
+      "text": "/system/font/dynamic_font.res"
+    },
+    {
+      "offset": 66551,
+      "text": "/system/font/static_font.res"
+    },
+    {
+      "offset": 66708,
+      "text": "ota start ....."
+    },
+    {
+      "offset": 66750,
+      "text": "**Partition[%s] Total Size:%ld KB Free Size:%ld KB"
+    },
+    {
+      "offset": 66802,
+      "text": "****************Ota start!****************"
+    },
+    {
+      "offset": 66846,
+      "text": "**Software Version ota:[%s] ap:[%s]"
+    },
+    {
+      "offset": 67037,
+      "text": "**Crash Version ota:[%s] ap:[%s]"
+    },
+    {
+      "offset": 87786,
+      "text": "ntotal"
+    },
+    {
+      "offset": 98829,
+      "text": "/dev/bes_nand"
+    },
+    {
+      "offset": 98843,
+      "text": "bes_board_nand_initialize"
+    },
+    {
+      "offset": 116350,
+      "text": "Pkt Total Received [%d]"
+    },
+    {
+      "offset": 121799,
+      "text": "Please change the FLASH_SIZE in common.mk to 0x%x to enable the OTA feature."
+    },
+    {
+      "offset": 121917,
+      "text": "bes_chip_flash_init"
+    },
+    {
+      "offset": 121957,
+      "text": "bes_main"
+    },
+    {
+      "offset": 121985,
+      "text": "[%d] ota system reboot"
+    },
+    {
+      "offset": 122027,
+      "text": "[%d] ota_upgrade_target(%d) cb is null(0x%lx, 0x%lx)"
+    },
+    {
+      "offset": 122081,
+      "text": "[%d] ota_upgrade_target start type:%d"
+    },
+    {
+      "offset": 122120,
+      "text": "[%d] ota_upgrade_target failed(%ld) retry(%d)"
+    },
+    {
+      "offset": 122827,
+      "text": "/data/ota/b621_ota.bin"
+    },
+    {
+      "offset": 122873,
+      "text": "[%d] ota packet file size: %d"
+    },
+    {
+      "offset": 123463,
+      "text": "[%d] ota_unpacket_file_save error %s"
+    },
+    {
+      "offset": 123529,
+      "text": "/data/ota"
+    },
+    {
+      "offset": 123618,
+      "text": "/data/ota/ota_temp.bin"
+    },
+    {
+      "offset": 123762,
+      "text": "[%d] warning: unpacket size=%ld > total_size=%ld"
+    },
+    {
+      "offset": 124922,
+      "text": "[%d] ota start:"
+    },
+    {
+      "offset": 124939,
+      "text": "[%d] ota process start:"
+    },
+    {
+      "offset": 125184,
+      "text": "[%d] ota get free space error %d"
+    },
+    {
+      "offset": 125326,
+      "text": "[%d] ota_upgrade start 0x%x"
+    },
+    {
+      "offset": 125355,
+      "text": "[%d] ota_upgrade_rollback start 0x%x"
+    },
+    {
+      "offset": 125393,
+      "text": "[%d] ota_upgrade_rollback failed type:%d"
+    },
+    {
+      "offset": 125457,
+      "text": "[%d] ota update failed!"
+    },
+    {
+      "offset": 125482,
+      "text": "/data/ota/vela_ota.bin"
+    },
+    {
+      "offset": 125533,
+      "text": "[%d] ota update success!"
+    },
+    {
+      "offset": 447277,
+      "text": "CHIP=best1502x"
+    },
+    {
+      "offset": 447524,
+      "text": "OTA_CODE_OFFSET=0x80000"
+    },
+    {
+      "offset": 447580,
+      "text": "REV_INFO=00b2b58-dirty:nx_bestbsp_ota"
+    },
+    {
+      "offset": 447638,
+      "text": "{EZZZ~1.6.161"
+    },
+    {
+      "offset": 447732,
+      "text": "/data/ota/tp/tp_tm_firmware.bin"
+    },
+    {
+      "offset": 447860,
+      "text": "/data/ota/tp/icnt8918_vxn.bin"
+    },
+    {
+      "offset": 447988,
+      "text": "/data/ota/tp/hyn_vxn_firmware.bin"
+    },
+    {
+      "offset": 448116,
+      "text": "/data/ota/tp/icnt8918_tm.bin"
+    },
+    {
+      "offset": 448244,
+      "text": "/data/ota/sensorhub/vela_audio.bin"
+    },
+    {
+      "offset": 448372,
+      "text": "/data/ota/sensorhub/vela_sensor.bin"
+    },
+    {
+      "offset": 448500,
+      "text": "/data/ota/gps/bream.patch"
+    },
+    {
+      "offset": 448628,
+      "text": "/data/ota/boot/vela_bl.bin"
+    },
+    {
+      "offset": 448756,
+      "text": "/data/ota/nfc/sn100.esfwu"
+    },
+    {
+      "offset": 448884,
+      "text": "/data/ota/app/vela_ap.bin"
+    },
+    {
+      "offset": 449012,
+      "text": "/data/ota/app/vela_factory.bin"
+    },
+    {
+      "offset": 449140,
+      "text": "/system/watchface/365130001/resource.bin"
+    },
+    {
+      "offset": 449268,
+      "text": "/system/watchface/365170009/resource.bin"
+    },
+    {
+      "offset": 449396,
+      "text": "/system/watchface/365110003/resource.bin"
+    },
+    {
+      "offset": 449524,
+      "text": "/system/watchface/365130004/resource.bin"
+    },
+    {
+      "offset": 449652,
+      "text": "/system/watchface/aod/365150005/resource.bin"
+    },
+    {
+      "offset": 449780,
+      "text": "/system/watchface/aod/365150001/resource.bin"
+    },
+    {
+      "offset": 449908,
+      "text": "/system/watchface/aod/365150003/resource.bin"
+    },
+    {
+      "offset": 450036,
+      "text": "/system/watchface/aod/365150002/resource.bin"
+    },
+    {
+      "offset": 450164,
+      "text": "/system/watchface/aod/365150004/resource.bin"
+    },
+    {
+      "offset": 450292,
+      "text": "/system/watchface/365130002/resource.bin"
+    },
+    {
+      "offset": 450420,
+      "text": "/system/watchface/365130005/resource.bin"
+    },
+    {
+      "offset": 486260,
+      "text": "/system/image/miui_logo.bin"
+    },
+    {
+      "offset": 490612,
+      "text": "/system/image/ota.res"
+    },
+    {
+      "offset": 493556,
+      "text": "/system/image/factory/qige.bin"
+    },
+    {
+      "offset": 493684,
+      "text": "/system/image/factory/tplcd012.bin"
+    },
+    {
+      "offset": 493812,
+      "text": "/system/image/factory/btn_bg.bin"
+    },
+    {
+      "offset": 493940,
+      "text": "/system/image/factory/tplcd011.bin"
+    },
+    {
+      "offset": 494068,
+      "text": "/system/image/factory/tplcd03.bin"
+    },
+    {
+      "offset": 494196,
+      "text": "/system/image/factory/warn.bin"
+    },
+    {
+      "offset": 494324,
+      "text": "/system/image/factory/tplcd01.bin"
+    },
+    {
+      "offset": 494452,
+      "text": "/system/image/factory/instruction.bin"
+    },
+    {
+      "offset": 494580,
+      "text": "/system/image/factory/tplcd07.bin"
+    },
+    {
+      "offset": 494708,
+      "text": "/system/image/factory/tplcd02.bin"
+    },
+    {
+      "offset": 494836,
+      "text": "/system/image/factory/tplcd010.bin"
+    },
+    {
+      "offset": 494964,
+      "text": "/system/image/factory/tplcd08.bin"
+    },
+    {
+      "offset": 495092,
+      "text": "/system/image/factory/true_btn.bin"
+    },
+    {
+      "offset": 495220,
+      "text": "/system/image/factory/tplcd05.bin"
+    },
+    {
+      "offset": 495348,
+      "text": "/system/image/factory/tplcd013.bin"
+    },
+    {
+      "offset": 495476,
+      "text": "/system/image/factory/tplcd06.bin"
+    },
+    {
+      "offset": 495604,
+      "text": "/system/image/factory/tplcd09.bin"
+    },
+    {
+      "offset": 495732,
+      "text": "/system/image/factory/false_btn.bin"
+    },
+    {
+      "offset": 495860,
+      "text": "/system/image/ota/update_ok_ft.bin"
+    },
+    {
+      "offset": 495988,
+      "text": "/system/image/ota/num0.bin"
+    },
+    {
+      "offset": 496116,
+      "text": "/system/image/ota/num6.bin"
+    },
+    {
+      "offset": 496244,
+      "text": "/system/image/ota/num5.bin"
+    },
+    {
+      "offset": 496372,
+      "text": "/system/image/ota/num3.bin"
+    },
+    {
+      "offset": 496500,
+      "text": "/system/image/ota/num7.bin"
+    },
+    {
+      "offset": 496628,
+      "text": "/system/image/ota/num9.bin"
+    },
+    {
+      "offset": 496756,
+      "text": "/system/image/ota/num1.bin"
+    },
+    {
+      "offset": 496884,
+      "text": "/system/image/ota/num8.bin"
+    },
+    {
+      "offset": 497012,
+      "text": "/system/image/ota/update_ok_en.bin"
+    },
+    {
+      "offset": 497140,
+      "text": "/system/image/ota/updateing_en.bin"
+    },
+    {
+      "offset": 497268,
+      "text": "/system/image/ota/percent.bin"
+    },
+    {
+      "offset": 497396,
+      "text": "/system/image/ota/updateing_zh.bin"
+    },
+    {
+      "offset": 497524,
+      "text": "/system/image/ota/updateing_ft.bin"
+    },
+    {
+      "offset": 497652,
+      "text": "/system/image/ota/num4.bin"
+    },
+    {
+      "offset": 497780,
+      "text": "/system/image/ota/num2.bin"
+    },
+    {
+      "offset": 497908,
+      "text": "/system/image/ota/update_ok_zh.bin"
+    },
+    {
+      "offset": 498036,
+      "text": "/system/zoneinfo/zoneinfo.img"
+    },
+    {
+      "offset": 498164,
+      "text": "/system/font/MiSansW_Regular.ttf"
+    },
+    {
+      "offset": 498292,
+      "text": "/system/font/MiSansW_Demibold.ttf"
+    },
+    {
+      "offset": 498420,
+      "text": "/system/font/MiSansW_Medium.ttf"
+    },
+    {
+      "offset": 498570,
+      "text": "tp_tm_firmware.binUT"
+    },
+    {
+      "offset": 528589,
+      "text": "tp_tm_firmware.binUT"
+    },
+    {
+      "offset": 528687,
+      "text": "icnt8918_vxn.binUT"
+    },
+    {
+      "offset": 554505,
+      "text": "icnt8918_vxn.binUT"
+    },
+    {
+      "offset": 554601,
+      "text": "hyn_vxn_firmware.binUT"
+    },
+    {
+      "offset": 579701,
+      "text": "hyn_vxn_firmware.binUT"
+    },
+    {
+      "offset": 579801,
+      "text": "icnt8918_tm.binUT"
+    },
+    {
+      "offset": 605606,
+      "text": "icnt8918_tm.binUT"
+    },
+    {
+      "offset": 605701,
+      "text": "vela_audio.binUT"
+    },
+    {
+      "offset": 1760937,
+      "text": "vela_audio.binUT"
+    },
+    {
+      "offset": 1761031,
+      "text": "vela_sensor.binUT"
+    },
+    {
+      "offset": 2849917,
+      "text": "vela_sensor.binUT"
+    },
+    {
+      "offset": 3068223,
+      "text": "vela_bl.binUT"
+    },
+    {
+      "offset": 3307787,
+      "text": "vela_bl.binUT"
+    },
+    {
+      "offset": 3511953,
+      "text": "vela_ap.binUT"
+    },
+    {
+      "offset": 7432808,
+      "text": "vela_ap.binUT"
+    },
+    {
+      "offset": 7432899,
+      "text": "vela_factory.binUT"
+    },
+    {
+      "offset": 8579857,
+      "text": ",tNwotaPlc"
+    },
+    {
+      "offset": 9045846,
+      "text": "vela_factory.binUT"
+    },
+    {
+      "offset": 9045942,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 9199181,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 9199273,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 9325164,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 9325256,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 9648206,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 9648298,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10030214,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10030306,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10036395,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10036487,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10122260,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10122352,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10141443,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10141535,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10168846,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10168938,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10188249,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10188341,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10391021,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10391113,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 10807925,
+      "text": "resource.binUT"
+    },
+    {
+      "offset": 12316380,
+      "text": "n65Y%)"
+    },
+    {
+      "offset": 21424670,
+      "text": "1.6.161"
+    },
+    {
+      "offset": 21828085,
+      "text": "BeSo`2"
+    },
+    {
+      "offset": 22145053,
+      "text": "bESMMM"
+    },
+    {
+      "offset": 22153982,
+      "text": "miui_logo.binUT"
+    },
+    {
+      "offset": 22155294,
+      "text": "miui_logo.binUT"
+    },
+    {
+      "offset": 26178323,
+      "text": "ota.resUT"
+    },
+    {
+      "offset": 26180299,
+      "text": "ota.resUT"
+    },
+    {
+      "offset": 32150609,
+      "text": "e-n65)"
+    },
+    {
+      "offset": 33164152,
+      "text": "CepS^BESu"
+    },
+    {
+      "offset": 36900566,
+      "text": "Bes||;z"
+    },
+    {
+      "offset": 39265783,
+      "text": "x,xBEs"
+    },
+    {
+      "offset": 40527987,
+      "text": "qige.binUT"
+    },
+    {
+      "offset": 40533137,
+      "text": "qige.binUT"
+    },
+    {
+      "offset": 40533225,
+      "text": "tplcd012.binUT"
+    },
+    {
+      "offset": 40537599,
+      "text": "tplcd012.binUT"
+    },
+    {
+      "offset": 40537691,
+      "text": "btn_bg.binUT"
+    },
+    {
+      "offset": 40538198,
+      "text": "btn_bg.binUT"
+    },
+    {
+      "offset": 40538288,
+      "text": "tplcd011.binUT"
+    },
+    {
+      "offset": 40542875,
+      "text": "tplcd011.binUT"
+    },
+    {
+      "offset": 40542967,
+      "text": "tplcd03.binUT"
+    },
+    {
+      "offset": 40573516,
+      "text": "tplcd03.binUT"
+    },
+    {
+      "offset": 40573607,
+      "text": "warn.binUT"
+    },
+    {
+      "offset": 40574543,
+      "text": "warn.binUT"
+    },
+    {
+      "offset": 40574631,
+      "text": "tplcd01.binUT"
+    },
+    {
+      "offset": 40582132,
+      "text": "tplcd01.binUT"
+    },
+    {
+      "offset": 40582223,
+      "text": "instruction.binUT"
+    },
+    {
+      "offset": 40582916,
+      "text": "instruction.binUT"
+    },
+    {
+      "offset": 40583011,
+      "text": "tplcd07.binUT"
+    },
+    {
+      "offset": 40748605,
+      "text": "tplcd07.binUT"
+    },
+    {
+      "offset": 40748696,
+      "text": "tplcd02.binUT"
+    },
+    {
+      "offset": 40922302,
+      "text": "tplcd02.binUT"
+    },
+    {
+      "offset": 40922393,
+      "text": "tplcd010.binUT"
+    },
+    {
+      "offset": 40926966,
+      "text": "tplcd010.binUT"
+    },
+    {
+      "offset": 40927058,
+      "text": "tplcd08.binUT"
+    },
+    {
+      "offset": 40936834,
+      "text": "tplcd08.binUT"
+    },
+    {
+      "offset": 40936925,
+      "text": "true_btn.binUT"
+    },
+    {
+      "offset": 40937872,
+      "text": "true_btn.binUT"
+    },
+    {
+      "offset": 40937964,
+      "text": "tplcd05.binUT"
+    },
+    {
+      "offset": 41378953,
+      "text": "tplcd05.binUT"
+    },
+    {
+      "offset": 41379044,
+      "text": "tplcd013.binUT"
+    },
+    {
+      "offset": 41382157,
+      "text": "tplcd013.binUT"
+    },
+    {
+      "offset": 41382249,
+      "text": "tplcd06.binUT"
+    },
+    {
+      "offset": 41385808,
+      "text": "tplcd06.binUT"
+    },
+    {
+      "offset": 41385899,
+      "text": "tplcd09.binUT"
+    },
+    {
+      "offset": 41504191,
+      "text": "tplcd09.binUT"
+    },
+    {
+      "offset": 41504282,
+      "text": "false_btn.binUT"
+    },
+    {
+      "offset": 41505104,
+      "text": "false_btn.binUT"
+    },
+    {
+      "offset": 41505197,
+      "text": "update_ok_ft.binUT"
+    },
+    {
+      "offset": 41510926,
+      "text": "update_ok_ft.binUT"
+    },
+    {
+      "offset": 41511022,
+      "text": "num0.binUT"
+    },
+    {
+      "offset": 41511732,
+      "text": "num0.binUT"
+    },
+    {
+      "offset": 41511820,
+      "text": "num6.binUT"
+    },
+    {
+      "offset": 41512530,
+      "text": "num6.binUT"
+    },
+    {
+      "offset": 41512618,
+      "text": "num5.binUT"
+    },
+    {
+      "offset": 41513321,
+      "text": "num5.binUT"
+    },
+    {
+      "offset": 41513409,
+      "text": "num3.binUT"
+    },
+    {
+      "offset": 41514039,
+      "text": "num3.binUT"
+    },
+    {
+      "offset": 41514127,
+      "text": "num7.binUT"
+    },
+    {
+      "offset": 41514503,
+      "text": "num7.binUT"
+    },
+    {
+      "offset": 41514591,
+      "text": "num9.binUT"
+    },
+    {
+      "offset": 41515285,
+      "text": "num9.binUT"
+    },
+    {
+      "offset": 41515373,
+      "text": "num1.binUT"
+    },
+    {
+      "offset": 41515664,
+      "text": "num1.binUT"
+    },
+    {
+      "offset": 41515752,
+      "text": "num8.binUT"
+    },
+    {
+      "offset": 41516553,
+      "text": "num8.binUT"
+    },
+    {
+      "offset": 41516641,
+      "text": "update_ok_en.binUT"
+    },
+    {
+      "offset": 41520301,
+      "text": "update_ok_en.binUT"
+    },
+    {
+      "offset": 41520397,
+      "text": "updateing_en.binUT"
+    },
+    {
+      "offset": 41522305,
+      "text": "updateing_en.binUT"
+    },
+    {
+      "offset": 41522401,
+      "text": "percent.binUT"
+    },
+    {
+      "offset": 41523000,
+      "text": "percent.binUT"
+    },
+    {
+      "offset": 41523091,
+      "text": "updateing_zh.binUT"
+    },
+    {
+      "offset": 41525204,
+      "text": "updateing_zh.binUT"
+    },
+    {
+      "offset": 41525300,
+      "text": "updateing_ft.binUT"
+    },
+    {
+      "offset": 41527963,
+      "text": "updateing_ft.binUT"
+    },
+    {
+      "offset": 41528059,
+      "text": "num4.binUT"
+    },
+    {
+      "offset": 41528530,
+      "text": "num4.binUT"
+    },
+    {
+      "offset": 41528618,
+      "text": "num2.binUT"
+    },
+    {
+      "offset": 41529242,
+      "text": "num2.binUT"
+    },
+    {
+      "offset": 41529330,
+      "text": "update_ok_zh.binUT"
+    },
+    {
+      "offset": 41534624,
+      "text": "update_ok_zh.binUT"
+    },
+    {
+      "offset": 41534720,
+      "text": "zoneinfo.imgUT"
+    },
+    {
+      "offset": 41670754,
+      "text": "zoneinfo.imgUT"
+    },
+    {
+      "offset": 41670846,
+      "text": "MiSansW_Regular.ttfUT"
+    },
+    {
+      "offset": 42499487,
+      "text": "]6OTA^H"
+    },
+    {
+      "offset": 47121773,
+      "text": "MiSansW_Regular.ttfUT"
+    },
+    {
+      "offset": 47121872,
+      "text": "MiSansW_Demibold.ttfUT"
+    },
+    {
+      "offset": 47135943,
+      "text": "MiSansW_Demibold.ttfUT"
+    },
+    {
+      "offset": 47136043,
+      "text": "MiSansW_Medium.ttfUT"
+    },
+    {
+      "offset": 49027765,
+      "text": "YBJwtota"
+    },
+    {
+      "offset": 49440176,
+      "text": "eBeS1:"
+    },
+    {
+      "offset": 52605955,
+      "text": "MiSansW_Medium.ttfUT"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "target": "outputs\\接手续办_20261201\\local_key_signed\\n65_1.6.161_hangul_rotate180_refresh_fix.bin.LOCAL_KEY_SIGNED_NOT_DEVICE_VERIFIED",
+  "target_sha256": "e5e3bb9a8b8babbb70ae529b7bace124866be681e58fbd6bcdf07cb0d614b679",
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "item": "镜像 SHA-256",
+      "passed": true,
+      "detail": "e5e3bb9a8b8babbb70ae529b7bace124866be681e58fbd6bcdf07cb0d614b679"
+    },
+    {
+      "item": "镜像大小",
+      "passed": true,
+      "detail": "53047840"
+    },
+    {
+      "item": "原厂基线 SHA-256",
+      "passed": true,
+      "detail": "9fd4c84674c968640bb5f95c563f5232a4649ebacbab90597adfd74c9351a9c2"
+    },
+    {
+      "item": "公钥 DER 与 v4 一致",
+      "passed": true,
+      "detail": "5dfe10cdd90db25565840d604676be22636ee9e4b9657c7e2195f82260384467"
+    },
+    {
+      "item": "签名长度",
+      "passed": true,
+      "detail": "256"
+    },
+    {
+      "item": "签名槽非空",
+      "passed": true,
+      "detail": "nonzero=256/256"
+    },
+    {
+      "item": "外层魔数",
+      "passed": true,
+      "detail": "605a5a7e"
+    },
+    {
+      "item": "容器条目数",
+      "passed": true,
+      "detail": "397"
+    },
+    {
+      "item": "bootstrap CRC",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "item": "bootstrap 公钥模数已替换",
+      "passed": true,
+      "detail": "differs from stock"
+    },
+    {
+      "item": "bootstrap 指令区未改",
+      "passed": true,
+      "detail": "identical except 512-byte modulus"
+    },
+    {
+      "item": "397 条目 ZIP/CRC 全通过",
+      "passed": true,
+      "detail": "397"
+    },
+    {
+      "item": "空间字段一致",
+      "passed": true,
+      "detail": "26954882"
+    },
+    {
+      "item": "仅 2 个资源改动",
+      "passed": true,
+      "detail": "/data/ota/app/vela_ap.bin, /system/font/MiSansW_Regular.ttf"
+    },
+    {
+      "item": "AP 解压哈希",
+      "passed": true,
+      "detail": "fb3f93bfe608e3637dcfcd7365447e050b6f8d3be2d226cfd1db9593bc5a3088"
+    },
+    {
+      "item": "字体解压哈希",
+      "passed": true,
+      "detail": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882"
+    },
+    {
+      "item": "AP 5 段差分重建一致",
+      "passed": true,
+      "detail": "5 deltas verified"
+    },
+    {
+      "item": "现代韩文音节覆盖",
+      "passed": true,
+      "detail": "11172/11172"
+    },
+    {
+      "item": "兼容字母覆盖",
+      "passed": true,
+      "detail": "93/93"
+    },
+    {
+      "item": "中文基本区保留",
+      "passed": true,
+      "detail": "20976/20992"
+    },
+    {
+      "item": "字体映射总数",
+      "passed": true,
+      "detail": "40679"
+    },
+    {
+      "item": "本地研究密钥验签",
+      "passed": true,
+      "detail": "Verified OK"
+    },
+    {
+      "item": "原厂公钥验签（预期失败）",
+      "passed": true,
+      "detail": "rejected as expected"
+    },
+    {
+      "item": "单字节篡改拒止",
+      "passed": true,
+      "detail": "rejected"
+    }
+  ],
+  "signing_scope_note": "本地研究密钥验签通过仅证明镜像完整性与电脑端可核验；手表 OTA 信任内置厂商公钥，本地密钥不在其信任链内。",
+  "device_tested": false,
+  "safe_to_flash_confirmed": false
+}

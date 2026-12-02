@@ -1,0 +1,211 @@
+{
+  "date": "2026-10-21",
+  "scope": "Static comparison of saved original/candidate fonts and stock firmware configuration. No device access.",
+  "user_report": {
+    "firmware_install_succeeded": true,
+    "hangul_notifications_display": true,
+    "emoji_boxes_also_present_on_original_firmware": true,
+    "candidate_identity": "User-reported installation; no device firmware hash read"
+  },
+  "image_observations": {
+    "phone": "Snowflake at end of notification title; orange heart in the separate body text",
+    "watch": "Korean notification title readable; two outlined missing-glyph boxes at snowflake position",
+    "limitation": "Raster images do not reveal exact notification code points"
+  },
+  "fonts": [
+    {
+      "file": "work\\extracted_fonts\\MiSansW_Regular.ttf",
+      "sha256": "f9cdfc0152ccb644e0a6a38bbfcd869a079065eb56152ff03b3661a8af8f8551",
+      "cmap_formats": [
+        4,
+        6,
+        12
+      ],
+      "coverage": {
+        "U+2744": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+FE0F": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+FE0E": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+2764": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+1F9E1": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+1F600": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+1F44D": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+200D": {
+          "mapped": false,
+          "glyph": null
+        }
+      }
+    },
+    {
+      "file": "outputs\\韩文离线候选\\MiSansW_Regular.hangul.compact.experimental.ttf",
+      "sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882",
+      "cmap_formats": [
+        4,
+        6,
+        12
+      ],
+      "coverage": {
+        "U+2744": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+FE0F": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+FE0E": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+2764": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+1F9E1": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+1F600": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+1F44D": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+200D": {
+          "mapped": false,
+          "glyph": null
+        }
+      }
+    },
+    {
+      "file": "work\\extracted_fonts\\MiSansW_Medium.ttf",
+      "sha256": "2f9098ebe0064989ec924ae2d8f0db45ffa2ce6fa287ca61e7944c85b4565494",
+      "cmap_formats": [
+        4,
+        6,
+        12
+      ],
+      "coverage": {
+        "U+2744": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+FE0F": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+FE0E": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+2764": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+1F9E1": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+1F600": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+1F44D": {
+          "mapped": false,
+          "glyph": null
+        },
+        "U+200D": {
+          "mapped": false,
+          "glyph": null
+        }
+      }
+    }
+  ],
+  "original_mappings_removed": 0,
+  "original_mappings_changed": 0,
+  "embedded_font_config": {
+    "emoji-list": [
+      {
+        "font-name": "Emoji_Local",
+        "path": "/resource/system/emoji/",
+        "ext": ".bin",
+        "match-size": {
+          "min": 30,
+          "max": 40
+        },
+        "unicode-range": {
+          "begin": 40960,
+          "end": 41060
+        }
+      }
+    ],
+    "font-family": [
+      {
+        "font-name": "MiSansW_Demibold",
+        "fallback": [
+          "MiSansW_Regular",
+          "Emoji_Local"
+        ]
+      },
+      {
+        "font-name": "MiSansW_Semibold",
+        "fallback": [
+          "MiSansW_Regular",
+          "Emoji_Local"
+        ]
+      },
+      {
+        "font-name": "MiSansW_Medium",
+        "fallback": [
+          "MiSansW_Regular",
+          "Emoji_Local"
+        ]
+      },
+      {
+        "font-name": "MiSansW_Regular",
+        "fallback": [
+          "Emoji_Local"
+        ]
+      }
+    ]
+  },
+  "container_entries_with_emoji_in_name": [],
+  "unicode_reference": {
+    "url": "https://www.unicode.org/Public/emoji/15.1/emoji-test.txt",
+    "snowflake_emoji_sequence": [
+      "U+2744",
+      "U+FE0F"
+    ],
+    "snowflake_text_codepoint": "U+2744"
+  },
+  "interpretation": "Pre-existing emoji limitation confirmed by user. Missing base glyph plus separately handled variation selector is a candidate explanation for two boxes; actual received text and full notification fallback path have not been captured or emulated.",
+  "not_established": [
+    "No conclusion that all emoji fail",
+    "No conclusion that two boxes necessarily mean a UTF-16 surrogate-pair bug",
+    "Embedded Emoji_Local range does not establish any upstream remapping behavior",
+    "No claim of device repair or verified recovery"
+  ],
+  "device_commands_sent": false
+}

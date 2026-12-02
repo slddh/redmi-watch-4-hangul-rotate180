@@ -1,0 +1,634 @@
+{
+  "scope": "Execute actual firmware LVGL FreeType init, font creation, cache and glyph descriptor callback instructions. FreeType library and rasterizer code execute from the stock AP. Only allocator, environment, file syscalls and logging/assert primitives are hooked. No physical device or GPU calls.",
+  "limits": [
+    "Selected characters and four sizes only",
+    "The two standalone font runs are not a full notification application, font-family fallback-chain integration or multi-task memory-pressure test",
+    "Original device allocator overhead, other tasks, RAM availability, GPU drawing and display composition not modeled"
+  ],
+  "results": [
+    {
+      "file": "MiSansW_Regular.ttf",
+      "sha256": "f9cdfc0152ccb644e0a6a38bbfcd869a079065eb56152ff03b3661a8af8f8551",
+      "firmware_lvgl_freetype_init_return": 1,
+      "cache_parameters_from_actual_call_site": {
+        "max_faces": 8,
+        "max_sizes": 8,
+        "max_bytes": 786432,
+        "caller_raw_offset": "0x2d9d0"
+      },
+      "glyph_callback_results": [
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+0041",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000000c000c000e00000000000800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+4E2D",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "0000000012000e0012000200feff0800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+6587",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001200100012000100feff0800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+AC00",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000000b00090010000100ffff1800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+D55C",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000000b00090010000100ffff1800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+AE00",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000000b00090010000100ffff1800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+D7A3",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000000b00090010000100ffff1800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+3131",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000000b00090010000100ffff1800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+0041",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "00000000100010001200000000000800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+4E2D",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001800140017000200feff0800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+6587",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001800160017000100feff0800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+AC00",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000000e000c0015000100ffff1800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+D55C",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000000e000c0015000100ffff1800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+AE00",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000000e000c0015000100ffff1800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+D7A3",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000000e000c0015000100ffff1800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+3131",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000000e000c0015000100ffff1800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+0041",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "00000000150015001800000000000800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+4E2D",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "0000000020001a001f000300fdff0800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+6587",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "0000000020001c001f000200fdff0800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+AC00",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "0000000013000f001b000200ffff1800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+D55C",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "0000000013000f001b000200ffff1800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+AE00",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "0000000013000f001b000200ffff1800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+D7A3",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "0000000013000f001b000200ffff1800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+3131",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "0000000013000f001b000200ffff1800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+0041",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001b001b001e00000000000800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+4E2D",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000002800200025000400fdff0800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+6587",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000002800240025000200fdff0800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+AC00",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000001800120023000300feff1800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+D55C",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000001800120023000300feff1800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+AE00",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000001800120023000300feff1800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+D7A3",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000001800120023000300feff1800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+3131",
+          "callback_return": 1,
+          "glyph_missing": true,
+          "dsc_hex": "000000001800120023000300feff1800"
+        }
+      ],
+      "hooked_allocation_peak_bytes": 557179,
+      "hook_calls": {
+        "malloc": 465,
+        "getenv": 1,
+        "lv_malloc": 11,
+        "open": 4,
+        "seek": 188,
+        "read": 264,
+        "free": 180,
+        "realloc": 45
+      }
+    },
+    {
+      "file": "MiSansW_Regular.hangul.compact.experimental.ttf",
+      "sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882",
+      "firmware_lvgl_freetype_init_return": 1,
+      "cache_parameters_from_actual_call_site": {
+        "max_faces": 8,
+        "max_sizes": 8,
+        "max_bytes": 786432,
+        "caller_raw_offset": "0x2d9d0"
+      },
+      "glyph_callback_results": [
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+0041",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000000c000c000e00000000000800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+4E2D",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "0000000012000e0012000200feff0800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+6587",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001200100012000100feff0800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+AC00",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001100100011000100feff0800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+D55C",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001100110011000000feff0800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+AE00",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001100110011000000feff0800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+D7A3",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "0000000011000f0013000100fcff0800"
+        },
+        {
+          "lvgl_line_height": 24,
+          "lvgl_base_line": 6,
+          "pixel_size": 18,
+          "codepoint": "U+3131",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "00000000110009000900040002000800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+0041",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "00000000100010001200000000000800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+4E2D",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001800140017000200feff0800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+6587",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001800160017000100feff0800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+AC00",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001700160017000100fdff0800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+D55C",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001700160016000100feff0800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+AE00",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001700160017000000fdff0800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+D7A3",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001700140018000100fbff0800"
+        },
+        {
+          "lvgl_line_height": 32,
+          "lvgl_base_line": 7,
+          "pixel_size": 24,
+          "codepoint": "U+3131",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "0000000017000c000b00050003000800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+0041",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "00000000150015001800000000000800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+4E2D",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "0000000020001a001f000300fdff0800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+6587",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "0000000020001c001f000200fdff0800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+AC00",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001e001d001f000100fcff0800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+D55C",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001e001d001e000100fdff0800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+AE00",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001e001e001d000000fdff0800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+D7A3",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001e0019001f000200faff0800"
+        },
+        {
+          "lvgl_line_height": 42,
+          "lvgl_base_line": 10,
+          "pixel_size": 32,
+          "codepoint": "U+3131",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001e0010000f00070004000800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+0041",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000001b001b001e00000000000800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+4E2D",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000002800200025000400fdff0800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+6587",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000002800240025000200fdff0800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+AC00",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000002600230026000200fcff0800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+D55C",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000002600240026000100fcff0800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+AE00",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000002600240025000100fcff0800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+D7A3",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "000000002600200027000200f9ff0800"
+        },
+        {
+          "lvgl_line_height": 53,
+          "lvgl_base_line": 12,
+          "pixel_size": 40,
+          "codepoint": "U+3131",
+          "callback_return": 1,
+          "glyph_missing": false,
+          "dsc_hex": "00000000260014001200090005000800"
+        }
+      ],
+      "hooked_allocation_peak_bytes": 1007655,
+      "hook_calls": {
+        "malloc": 577,
+        "getenv": 1,
+        "lv_malloc": 11,
+        "open": 4,
+        "seek": 388,
+        "read": 432,
+        "free": 240,
+        "realloc": 94
+      }
+    }
+  ]
+}

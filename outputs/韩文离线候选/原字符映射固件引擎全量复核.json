@@ -1,0 +1,23 @@
+{
+  "scope": "Actual firmware FreeType initialization, font open and FT_Get_Char_Index for all original Unicode cmap entries. No desktop renderer substitutes. File IO/allocator/environment hooked.",
+  "results": [
+    {
+      "font": "MiSansW_Regular.ttf",
+      "sha256": "f9cdfc0152ccb644e0a6a38bbfcd869a079065eb56152ff03b3661a8af8f8551",
+      "original_characters_checked": 29414,
+      "mismatches": [],
+      "actual_firmware_freetype_functions_executed": true
+    },
+    {
+      "font": "MiSansW_Regular.hangul.compact.experimental.ttf",
+      "sha256": "ffdee5f5b455f4f9bca5934fb591bf8c8052a03da15df5c14e9890f3830de882",
+      "original_characters_checked": 29414,
+      "mismatches": [],
+      "actual_firmware_freetype_functions_executed": true
+    }
+  ],
+  "limitations": [
+    "Mapping only, not an exhaustive firmware-rendered comparison for all original characters",
+    "Does not execute a complete notification or hardware renderer"
+  ]
+}

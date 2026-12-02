@@ -1,0 +1,30 @@
+{
+  "status": "LOCAL_RESEARCH_KEY_SIGNED_NOT_DEVICE_VERIFIED_DO_NOT_FLASH_WITHOUT_APPROVAL",
+  "scheme": "same_as_v4: replace bootstrap RSA modulus + full-image RSA2048 PKCS1v15 SHA256 signature",
+  "source_image": "outputs\\韩文离线候选\\n65_1.6.161_hangul_rotate180_refresh_fix.bin.UNSIGNED_DO_NOT_FLASH",
+  "source_sha256": "3628a9592664a5d9115c8e2ad0c2ad7427312c80c91d9d35fb0bbf7b384f0c1d",
+  "output_image": "outputs\\接手续办_20261201\\local_key_signed\\n65_1.6.161_hangul_rotate180_refresh_fix.bin.LOCAL_KEY_SIGNED_NOT_DEVICE_VERIFIED",
+  "output_sha256": "e5e3bb9a8b8babbb70ae529b7bace124866be681e58fbd6bcdf07cb0d614b679",
+  "output_size_bytes": 53047840,
+  "public_key": "outputs\\接手续办_20261201\\local_key_signed\\local_research_public.pem",
+  "signature": "outputs\\接手续办_20261201\\local_key_signed\\local_research_signature.bin",
+  "signature_length_bytes": 256,
+  "algorithm": "RSA2048_PKCS1v15_SHA256",
+  "local_key_signature_pass": true,
+  "local_key_negative_control_rejected": true,
+  "manufacturer_signature_pass": false,
+  "bootstrap_instructions_changed": false,
+  "bootstrap_public_modulus_changed": true,
+  "bootstrap_crc_updated": true,
+  "local_public_key_der_sha256": "5dfe10cdd90db25565840d604676be22636ee9e4b9657c7e2195f82260384467",
+  "same_local_key_as_v4": true,
+  "changed_resources_vs_stock": [
+    "/data/ota/app/vela_ap.bin",
+    "/system/font/MiSansW_Regular.ttf"
+  ],
+  "resources_verified": 397,
+  "unchanged_compressed_resources": 395,
+  "device_tested": false,
+  "safe_to_flash_confirmed": false,
+  "note": "本地研究密钥验签通过仅证明电脑端用该密钥可核验镜像完整性；手表 OTA 信任的是其内置厂商公钥，本地密钥不在其信任链内。v4 曾实机刷入成功但没有实机验签日志；本镜像改动主程序，风险更高。无已验证的失败恢复途径。刷写须由用户单独批准并自担风险。"
+}

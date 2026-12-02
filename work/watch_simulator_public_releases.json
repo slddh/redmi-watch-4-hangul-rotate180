@@ -1,0 +1,14 @@
+[
+  {
+    "tag": "v1.0",
+    "url": "https://github.com/m0tral/MiWatchEmulator/releases/tag/v1.0",
+    "assets": [
+      {
+        "name": "MiWatchEmulator.zip",
+        "size": 733139307,
+        "digest": null,
+        "url": "https://github.com/m0tral/MiWatchEmulator/releases/download/v1.0/MiWatchEmulator.zip"
+      }
+    ]
+  }
+]

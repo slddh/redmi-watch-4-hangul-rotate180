@@ -1,0 +1,53 @@
+{
+  "status": "OFFLINE_ROTATE180_CANDIDATE_FRAMEBUFFER_REUSE_FAILURE_REPRODUCED",
+  "file": "n65_1.6.161_hangul_v5_rotate180.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED",
+  "size_bytes": 53051625,
+  "sha256": "74de191cc5da1eedf4e50a6a61f11c205beb94b5e0e8f43641ab84caf71d351d",
+  "base_candidate": "n65_1.6.161_hangul_v4_compact.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED",
+  "base_v4_sha256": "e3ba9a487c44d8fe49b9919c73693a6c3750f51f8e5647dce01a380edbd6d11c",
+  "target_resource": "/data/ota/app/vela_ap.bin",
+  "patch": {
+    "raw_offset": "0x0426a8",
+    "old_instruction": "movw r0, #0x4108",
+    "new_instruction": "movw r0, #0x412c",
+    "meaning_from_lvgl_8_3_11_layout": "enable sw_rotate and set rotated=LV_DISP_ROT_180 while preserving antialiasing and dpi bits",
+    "instruction_bytes_changed": 1
+  },
+  "changed_unpacked_resources_vs_v4": [
+    "/data/ota/app/vela_ap.bin"
+  ],
+  "korean_font_unchanged_vs_v4": true,
+  "local_signature_valid": true,
+  "factory_signature_valid": false,
+  "crc_checks": {
+    "all_397_entry_zip_and_external_crc": true,
+    "directory_crc": true,
+    "inner_container_crc": true,
+    "bootstrap_crc": true
+  },
+  "touch_mapping_verified_in_isolation": true,
+  "device_rotation_tested": false,
+  "device_flash_authorized_or_performed": false,
+  "safe_to_flash": false,
+  "limitation": "The v5 AP produced the wrong pixels after a partial redraw in an isolated buffer-reuse scenario. The full device, panel transfer, refresh scheduling and physical touch remain unverified.",
+  "framebuffer_reuse_evidence": {
+    "verification_script": "work/check_rotate180_framebuffer.py",
+    "candidate_display_flags_after_fbdev_init": "0x2d",
+    "candidate_reverses_pixels_in_place": true,
+    "frame_dimensions": [4, 3],
+    "differing_pixels_after_partial_redraw": 11,
+    "touch_points_checked_per_orientation": 12,
+    "panel_callback_executed": false,
+    "controls": ["v4 unrotated refresh", "v5 rotated refresh after full redraw"]
+  },
+  "touch_mapping_static_evidence": {
+    "input_handler_matches_lvgl_8_3_11": true,
+    "rotation_flag_test_raw_offset": "0x01535a",
+    "rotation_180_mask": "0x20",
+    "branch_to_mapping_raw_offset": "0x01535e",
+    "mapping_code_raw_offsets": ["0x01543c", "0x01543e", "0x015442", "0x01544e", "0x015450", "0x015452"],
+    "formula": "x'=hor_res-1-x; y'=ver_res-1-y",
+    "device_execution_tested": false
+  },
+  "superseded_filename": "n65_1.6.161_hangul_v5_rotate180_screen_only.bin.LOCAL_KEY_NOT_DEVICE_VERIFIED_TOUCH_UNMAPPED"
+}
